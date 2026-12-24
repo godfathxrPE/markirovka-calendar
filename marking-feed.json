@@ -1,34 +1,361 @@
 {
   "schema": 1,
-  "revision": 40,
+  "revision": 41,
   "checkedAt": "2026-12-24",
   "calendarAsOf": "2026-12-24",
   "news": [
     {
-      "id": "lecture-526420",
+      "id": "one-c-74b02ba86a3087dcff36",
       "published": "2026-12-24",
-      "kind": "Вебинар ЦРПТ",
-      "title": "Подготовка к обязательной маркировке полуфабрикатов и замороженной продукции",
-      "body": "Онлайн-встреча 21.01.2027 в 11:00 МСК. Спикер — Екатерина Лапардина.",
-      "publisher": "Программа и регистрация",
-      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526420",
-      "eventDate": "2027-01-21",
-      "eventTime": "11:00",
+      "kind": "1С · торговля",
+      "title": "Как исправить расхождения в учете маркированного табака",
+      "body": "Правительство России определило, как продавцам табачной и никотинсодержащей продукции вернуть в оборот коды идентификации при расхождении в учете.",
+      "publisher": "1С",
+      "url": "https://torg.1c.ru/news/kak-ispravit-raskhozhdeniya-v-uchete-markirovannogo-tabaka/",
+      "addedAt": "2026-12-24",
+      "topic": "Решения и рынок"
+    },
+    {
+      "body": "Онлайн-встреча 27.01.2027 в 10:00 МСК. Спикер — Алексей Родин.",
       "dateType": "event",
+      "eventDate": "2027-01-27",
+      "eventTime": "10:00",
+      "id": "lecture-526864",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-24",
+      "publisher": "Программа и регистрация",
+      "title": "Открытый микрофон по вопросам маркировки игр и игрушек",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526864",
       "addedAt": "2026-12-24",
       "topic": "Мероприятия"
     },
     {
-      "id": "lecture-526369",
-      "published": "2026-12-23",
+      "body": "Онлайн-встреча 20.01.2027 в 10:00 МСК. Спикер — Алексей Родин.",
+      "dateType": "event",
+      "eventDate": "2027-01-20",
+      "eventTime": "10:00",
+      "id": "lecture-526860",
       "kind": "Вебинар ЦРПТ",
-      "title": "Бицерба. Решения для работы в рамках партионного учёта",
-      "body": "Онлайн-встреча 22.01.2027 в 10:00 МСК. Спикер — Дмитрий Корчагин.",
+      "published": "2026-12-24",
       "publisher": "Программа и регистрация",
-      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526369",
+      "title": "Открытый микрофон по вопросам маркировки игр и игрушек",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526860",
+      "addedAt": "2026-12-24",
+      "topic": "Мероприятия"
+    },
+    {
+      "body": "Онлайн-встреча 13.01.2027 в 10:00 МСК. Спикер — Алексей Родин.",
+      "dateType": "event",
+      "eventDate": "2027-01-13",
+      "eventTime": "10:00",
+      "id": "lecture-526856",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-24",
+      "publisher": "Программа и регистрация",
+      "title": "Открытый микрофон по вопросам маркировки игр и игрушек",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526856",
+      "addedAt": "2026-12-24",
+      "topic": "Мероприятия"
+    },
+    {
+      "body": "Онлайн-встреча 27.01.2027 в 11:00 МСК. Спикер — Дмитрий Воробьев.",
+      "dateType": "event",
+      "eventDate": "2027-01-27",
+      "eventTime": "11:00",
+      "id": "lecture-526852",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-24",
+      "publisher": "Программа и регистрация",
+      "title": "Открытый микрофон. Работа с маркируемым товаром в 1С",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526852",
+      "addedAt": "2026-12-24",
+      "topic": "Мероприятия"
+    },
+    {
+      "body": "Онлайн-встреча 20.01.2027 в 11:00 МСК. Спикер — Дмитрий Воробьев.",
+      "dateType": "event",
+      "eventDate": "2027-01-20",
+      "eventTime": "11:00",
+      "id": "lecture-526848",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-24",
+      "publisher": "Программа и регистрация",
+      "title": "Открытый микрофон. Маркировка строительных материалов, общие вопросы",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526848",
+      "addedAt": "2026-12-24",
+      "topic": "Мероприятия"
+    },
+    {
+      "body": "Онлайн-встреча 22.01.2027 в 11:00 МСК. Спикер — Вильнур Шагиахметов.",
+      "dateType": "event",
+      "eventDate": "2027-01-22",
+      "eventTime": "11:00",
+      "id": "lecture-526842",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-24",
+      "publisher": "Программа и регистрация",
+      "title": "Работа ветеринарных аптек и ветеринарных клиник. Оператор ЦРПТ — СоюзФарма",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526842",
+      "addedAt": "2026-12-24",
+      "topic": "Мероприятия"
+    },
+    {
+      "body": "Онлайн-встреча 20.01.2027 в 11:00 МСК. Спикер — Петр Новиков.",
+      "dateType": "event",
+      "eventDate": "2027-01-20",
+      "eventTime": "11:00",
+      "id": "lecture-526838",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-24",
+      "publisher": "Программа и регистрация",
+      "title": "Работа с маркированной продукцией. Медицинские изделия: вопросы и ответы",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526838",
+      "addedAt": "2026-12-24",
+      "topic": "Мероприятия"
+    },
+    {
+      "body": "Онлайн-встреча 20.01.2027 в 11:00 МСК. Спикер — Александр Филиппов.",
+      "dateType": "event",
+      "eventDate": "2027-01-20",
+      "eventTime": "11:00",
+      "id": "lecture-526834",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-24",
+      "publisher": "Программа и регистрация",
+      "title": "Корма для животных: Технические решения по агрегации продукции",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526834",
+      "addedAt": "2026-12-24",
+      "topic": "Мероприятия"
+    },
+    {
+      "body": "Онлайн-встреча 21.01.2027 в 11:00 МСК. Спикер — Екатерина Лапардина.",
+      "dateType": "event",
+      "eventDate": "2027-01-21",
+      "eventTime": "11:00",
+      "id": "lecture-526420",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-24",
+      "publisher": "Программа и регистрация",
+      "title": "Подготовка к обязательной маркировке полуфабрикатов и замороженной продукции",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526420",
+      "addedAt": "2026-12-24",
+      "topic": "Мероприятия"
+    },
+    {
+      "id": "crpt-kb-fb32cdaef8f512d9b1b2",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Возможен ли реэкспорт ЛП после 331/332/333/335(40)/341/342 схемы?",
+      "body": "Реэкспорт по схеме 335 (Регистрация сведений о результатах таможенного оформления) с типом 31 возможен для лекарственных препаратов в следующих статусах: Ввезен на территорию РФ (arrived) - после акцептования схемы 331/332 или после схемы 333; Задекларирован (declared) - после схемы 335 с…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/vozmozhen-li-reeksport-lp-posle-331-332-333-335-40-341-342-skhemy",
+      "addedAt": "2026-12-24",
+      "topic": "Практика",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-f12122f8c376e1146c0c",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Схема 254 - Регистрация сведений о корректировке",
+      "body": "Схема 254 - Регистрация сведений о корректировке применяется для корректировок информации при передаче лекарственных препаратов в схемах с акцептом (подтверждением сведений): 415, 416, 417, 471, 472, 473.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/skhema-254-registratsiya-svedeniy-o-korrektirovke",
+      "addedAt": "2026-12-24",
+      "changedAt": "2026-12-24",
+      "topic": "Сервисы ЦРПТ",
+      "series": "МДЛП · Оборот лекарств"
+    },
+    {
+      "id": "crpt-kb-e416e539fe347883a591",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Если организация находится в труднодоступной и отдаленной от интернет сетей местности, каким образом регистрировать сведения о движении лекарственных препаратов?",
+      "body": "Если организация (в том числе ФАП - фельдшерско-акушерский пункт) находится в труднодоступной, но не в отдаленной от сетей местности - организация отчитывается онлайн о движении лекарственных препаратов (ЛП) (в том числе производит отпуск ЛП при помощи регистратора выбытия). 2.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/esli-organizatsiya-nakhoditsya-v-trudnodostupnoy-i-otdalennoy-ot-internet-setey-mestnosti",
+      "addedAt": "2026-12-24",
+      "topic": "Сервисы ЦРПТ",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-d3c501ebc26b365655e8",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Почему после выбытия лекарственных препаратов можно вернуть только с типом \"Ненадлежащего качества\"?",
+      "body": "Надлежащее качество: Возврат приобретенных лекарственных препаратов надлежащего качества в аптеку невозможен.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/pochemu-posle-vybytiya-lekarstvennykh-preparatov-mozhno-vernut-tolko-s-tipom-nenadlezhashchego-kachestva",
+      "addedAt": "2026-12-24",
+      "topic": "Практика",
+      "series": "МДЛП · Оборот лекарств"
+    },
+    {
+      "id": "crpt-kb-ca6c13db788eb531260e",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Необходимо отгрузить маркированные ЛП другой организации для производства БАДов, какой схемой необходимо производить вывод маркированных препаратов из оборота?",
+      "body": "Если необходимо отгрузить маркированные ЛП для производства БАД и получатель не зарегистрирован в системе маркировки Честный знак для лекарственных препаратов, т.к.у него нет лицензии ни на один из видов деятельности (на производство лекарственных средств, на фармацевтическую…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/uchastniku-neobkhodimo-otgruzit-markirovannye-lp-drugoy-organizatsii-dlya-proizvodstva-badov-kakoy-skhemoy-neobkhodimo-proizvodit-vyvod-markirovannykh-preparatov-iz-oborota",
+      "addedAt": "2026-12-24",
+      "topic": "Практика",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-c18a868b4b64759dd3fd",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Импорт бакалейной продукции на территорию РФ из Республики Армения (Бакалейная продукция)",
+      "body": "В соответствии с ППРФ от 30.11.2024 №1682 ввод в оборот бакалейной продукции без нанесения на нее средств идентификации (СИ) и представления в информационную систему мониторинга сведений о маркировке бакалейной продукции СИ допускается до наступления соответствующих дат, установленных…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/bakaleinaya-produkciya/import-bakaleynoy-produktsii-na-territoriyu-rf-iz-respubliki-armeniya",
+      "addedAt": "2026-12-24",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-bd13fcc8ba0b265e2ca9",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Инвентаризация. Как производить, что делать в случае нахождения расхождений?",
+      "body": "Инвентаризация является внутренним процессом Вашей организации и не регламентируется системой маркировки.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/inventarizatsiya-kak-proizvodit-chto-delat-v-sluchae-nakhozhdeniya-raskhozhdeniy",
+      "addedAt": "2026-12-24",
+      "topic": "Практика",
+      "series": "МДЛП · Оборот лекарств"
+    },
+    {
+      "id": "crpt-kb-aac7b76ced5bcaddff25",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Внесение изменений в обязательные атрибуты карточек товаров в КМТ",
+      "body": "Для внесения изменений в карточки просьба направить на адрес службы технической поддержки (support@crpt.ru) следующую информацию: Причину внесения изменений; Вариант оборота товаров: Товары подлежат ввозу в РФ / Товары произведены в РФ / Остатки; Заполнить шаблон excel-файл (вкладку «Внесение изменений»).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/obschie-voprosy-gis/vnesenie-izmeneniy-v-atributy-kartochek-tovarov-v-kmt",
+      "addedAt": "2026-12-24",
+      "changedAt": "2026-12-24",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-957766210d74c0043c9d",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Схема 441 - Отгрузка на незарегистрированное место деятельности",
+      "body": "Отгрузка маркированного товара на незарегистрированное место деятельности при помощи схемы 441 — \"Регистрация сведений об отгрузке лекарственных препаратов на незарегистрированное место деятельности\" может быть осуществлена в адрес организации, не подлежащей регистрации в системе…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/skhema-441-otgruzka-na-nezaregistrirovannoe-mesto-deyatelnosti",
+      "addedAt": "2026-12-16",
+      "changedAt": "2026-12-24",
+      "topic": "Практика",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-93b47ead5fbc46365661",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Импорт бакалейной продукции на территорию РФ из Республики Беларусь, Казахстана, Кыргызстана (Бакалейная продукция)",
+      "body": "Соглашение о маркировке товаров средствами идентификации в Евразийском экономическом союзе (ЕАЭС), ратифицированное всеми государствами-членами союза, 29 марта 2019 года вступило в законную силу.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/bakaleinaya-produkciya/import-bakaleynoy-produktsii-na-territoriyu-rf-iz-respubliki-belarus",
+      "addedAt": "2026-12-24",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-8a1729bff8c96dd8ac52",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Статусная модель - Иностранное производство лекарственных препаратов и маркировка упаковок препаратов в зоне таможенного контроля (на таможенном складе)",
+      "body": "Статусная модель движения лекарственных препаратов при иностранном производстве и маркировке упаковок лекарственных препаратов в зоне таможенного контроля (на таможенном складе).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/poleznaya-info-mdlp/statusnaya-model-inostrannoe-proizvodstvo-lekarstvennykh-preparatov-i-markirovka-upakovok-preparatov-v-zone-tamozhennogo-kontrolya",
+      "addedAt": "2026-12-16",
+      "changedAt": "2026-12-24",
+      "topic": "Практика",
+      "series": "МДЛП · Справочные материалы"
+    },
+    {
+      "id": "crpt-kb-7fbbbec653c5593bafe0",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Каким образом работать аптеке/медицинской организации в упрощенном режиме системы маркировки Честный знак для лекарственных препаратов при прямом порядке акцептования?",
+      "body": "Последовательность передачи сведений в упрощённом режиме работы системы маркировки Честный знак для лекарственных препаратов при прямом порядке: 1.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/kakim-obrazom-rabotat-apteke-meditsinskoy-organizatsii-v-uproshchennom-rezhime-sistemy-markirovki-chestnyy-znak-dlya-lekarstvennykh-preparatov-pri-pryamom-poryadke-aktseptovaniya",
+      "addedAt": "2026-12-24",
+      "topic": "Практика",
+      "series": "МДЛП · Оборот лекарств"
+    },
+    {
+      "id": "crpt-kb-7c16585cf1a17c63cfb5",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "С 1 сентября 2023 года аптекам нужно вносить реквизиты рецепта при реализации рецептурных ЛП. Где просмотреть инструкцию?",
+      "body": "Рекомендации добавлены в приложение №3 Паспортов процессов.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/s-1-sentyabrya-2023-goda-aptekam-nuzhno-vnosit-rekvizity-retsepta-pri-realizatsii-retsepturnykh-lp-gde-prosmotret-instruktsiyu",
+      "addedAt": "2026-12-24",
+      "topic": "Практика",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-49b80cde8aad3d270002",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Схемы 541, 542 - Передача лекарственных препаратов на уничтожение, уничтожение лекарственных препаратов",
+      "body": "Недоброкачественные, контрафактные, фальсифицированные и просроченные лекарственные препараты (ЛП) подлежат изъятию, вывозу и уничтожению по решению их владельца или решению Росздравнадзора.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/skhemy-541-542-peredacha-lp-na-unichtozhenie-unichtozhenie-lp",
+      "addedAt": "2026-12-24",
+      "topic": "Практика",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-47426b54d7e35d9e682f",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Схема 220 - Запрос информации об иерархии вложенности SSCC. И результат - схема 221. Получение информации о вложенности SSCC посредством схемы",
+      "body": "Чтобы получить сведения о содержимом третичной упаковки (код транспортной упаковки - SSCC), можно использовать схему 220 - Запрос информации об иерархии вложенности SSCC.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/agregirovaniye-mdlp/skhema-220-zapros-informatsii-ob-ierarkhii-vlozhennosti-sscc-i-rezultat-skhema-221-poluchenie-informatsii-o-vlozhennosti-sscc-posredstvom-skhemy",
+      "addedAt": "2026-12-24",
+      "topic": "Практика",
+      "series": "МДЛП · Инструкции по работе с лекарствами"
+    },
+    {
+      "id": "crpt-kb-1f225e9135a049e1c677",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как получить справку / подтверждение о регистрации в личном кабинете системы маркировки для получения лицензии на торговлю табачной продукцией? (Табак)",
+      "body": "В личном кабинете отсутствует документ, подтверждающий регистрацию в системе маркировки «Честный Знак».",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/tabachniye-izdeliya/kak-poluchit-spravku-podtverzhdenie-o-registratsii-v-lichnom-kabinete-sistemy-markirovki-dlya-poluch",
+      "addedAt": "2026-12-24",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-10977fa94b84815850e4",
+      "published": "2026-12-24",
+      "kind": "База знаний ЦРПТ",
+      "title": "Алгоритм действий при контрактном производстве",
+      "body": "Данный порядок производства осуществляется по алгоритму: - Партнер-производитель лекарственных препаратов наносит коды маркировки, отправляет отчет 10311 (Регистрация сведений о завершении этапа окончательной упаковки), затем отправляет лекарственные препараты владельцу по 314-й схеме…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/zakaz-kodov-mdlp/algoritm-deystviy-pri-kontraktnom-proizvodstve",
+      "addedAt": "2026-12-24",
+      "topic": "Практика",
+      "series": "МДЛП · Заказ кодов"
+    },
+    {
+      "body": "Онлайн-встреча 22.01.2027 в 10:00 МСК. Спикер — Дмитрий Корчагин.",
+      "dateType": "event",
       "eventDate": "2027-01-22",
       "eventTime": "10:00",
-      "dateType": "event",
+      "id": "lecture-526369",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-23",
+      "publisher": "Программа и регистрация",
+      "title": "Бицерба. Решения для работы в рамках партионного учёта",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526369",
       "addedAt": "2026-12-23",
       "topic": "Мероприятия"
     },
@@ -110,18 +437,6 @@
       "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/photoapparati/organizatsiya-priobretet-tovar-dlya-sobstvennykh-nuzhd-dolzhna-li-ona-registrirovatsya-i-vyvodit-tov-photo",
       "addedAt": "2026-12-24",
       "topic": "Практика"
-    },
-    {
-      "id": "crpt-kb-f12122f8c376e1146c0c",
-      "published": "2026-12-23",
-      "kind": "База знаний ЦРПТ",
-      "title": "Схема 254 - Регистрация сведений о корректировке",
-      "body": "Схема 254 - Регистрация сведений о корректировке применяется для корректировок информации при передаче лекарственных препаратов в схемах с акцептом (подтверждением сведений): 415, 416, 417, 471, 472, 473.",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/skhema-254-registratsiya-svedeniy-o-korrektirovke",
-      "addedAt": "2026-12-24",
-      "topic": "Сервисы ЦРПТ",
-      "series": "МДЛП · Оборот лекарств"
     },
     {
       "id": "crpt-kb-e9926ebcb90bd9377934",
@@ -368,17 +683,6 @@
       "publisher": "Честный знак",
       "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/veterinarniye-preparaty/v-kakom-sluchae-mozhno-proizvesti-peremarkirovku-veterinarnykh-preparatov",
       "addedAt": "2026-12-18",
-      "topic": "Практика"
-    },
-    {
-      "id": "crpt-kb-aac7b76ced5bcaddff25",
-      "published": "2026-12-23",
-      "kind": "База знаний ЦРПТ",
-      "title": "Внесение изменений в обязательные атрибуты карточек товаров в КМТ",
-      "body": "Для внесения изменений в карточки просьба направить на адрес службы технической поддержки (support@crpt.ru) следующую информацию: Причину внесения изменений; Вариант оборота товаров: Товары подлежат ввозу в РФ / Товары произведены в РФ / Остатки; Заполнить шаблон excel-файл (вкладку «Внесение изменений»).",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/obschie-voprosy-gis/vnesenie-izmeneniy-v-atributy-kartochek-tovarov-v-kmt",
-      "addedAt": "2026-12-24",
       "topic": "Практика"
     },
     {
@@ -753,58 +1057,58 @@
       "topic": "Решения и рынок"
     },
     {
-      "id": "lecture-526175",
-      "published": "2026-12-22",
-      "kind": "Вебинар ЦРПТ",
-      "title": "Маркировка игр и игрушек. Подготовка 1 марта 2027",
       "body": "Онлайн-встреча 19.01.2027 в 11:00 МСК. Спикер — Алена Лифанова.",
-      "publisher": "Программа и регистрация",
-      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526175",
+      "dateType": "event",
       "eventDate": "2027-01-19",
       "eventTime": "11:00",
-      "dateType": "event",
+      "id": "lecture-526175",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-22",
+      "publisher": "Программа и регистрация",
+      "title": "Маркировка игр и игрушек. Подготовка 1 марта 2027",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526175",
       "addedAt": "2026-12-22",
       "topic": "Мероприятия"
     },
     {
-      "id": "lecture-526168",
-      "published": "2026-12-22",
-      "kind": "Вебинар ЦРПТ",
-      "title": "Базовые принципы маркировки. Печатная продукция",
       "body": "Онлайн-встреча 22.01.2027 в 13:00 МСК. Спикер — Игорь Горелов.",
-      "publisher": "Программа и регистрация",
-      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526168",
+      "dateType": "event",
       "eventDate": "2027-01-22",
       "eventTime": "13:00",
-      "dateType": "event",
+      "id": "lecture-526168",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-22",
+      "publisher": "Программа и регистрация",
+      "title": "Базовые принципы маркировки. Печатная продукция",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526168",
       "addedAt": "2026-12-22",
       "topic": "Мероприятия"
     },
     {
-      "id": "lecture-525997",
-      "published": "2026-12-22",
-      "kind": "Вебинар ЦРПТ",
-      "title": "Новые требования к продаже маркированных товаров — ТС ПИоТ",
       "body": "Онлайн-встреча 28.01.2027 в 10:00 МСК. Спикер — Алексей Пронин.",
-      "publisher": "Программа и регистрация",
-      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=525997",
+      "dateType": "event",
       "eventDate": "2027-01-28",
       "eventTime": "10:00",
-      "dateType": "event",
+      "id": "lecture-525997",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-22",
+      "publisher": "Программа и регистрация",
+      "title": "Новые требования к продаже маркированных товаров — ТС ПИоТ",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=525997",
       "addedAt": "2026-12-22",
       "topic": "Мероприятия"
     },
     {
-      "id": "lecture-522571",
-      "published": "2026-12-22",
-      "kind": "Запись ЦРПТ",
-      "title": "Маркировка и учёт товаров легкой промышленности",
       "body": "Запись встречи от 22.12.2026. Спикер — Валерий Гостюшев.",
-      "publisher": "Смотреть запись",
-      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/videoarhiv/?ELEMENT_ID=522571&STREAM=1",
+      "dateType": "event",
       "eventDate": "2026-12-22",
       "eventTime": "",
-      "dateType": "event",
+      "id": "lecture-522571",
+      "kind": "Запись ЦРПТ",
+      "published": "2026-12-22",
+      "publisher": "Смотреть запись",
+      "title": "Маркировка и учёт товаров легкой промышленности",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/videoarhiv/?ELEMENT_ID=522571&STREAM=1",
       "addedAt": "2026-12-24",
       "topic": "Мероприятия"
     },
@@ -1286,30 +1590,30 @@
       "topic": "Решения и рынок"
     },
     {
-      "id": "lecture-520887",
-      "published": "2026-12-21",
-      "kind": "Запись ЦРПТ",
-      "title": "Процессы и этапы маркировки товаров. Особенности",
       "body": "Запись встречи от 21.12.2026. Спикер — Владимир Боряев.",
-      "publisher": "Смотреть запись",
-      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/videoarhiv/?ELEMENT_ID=520887&STREAM=1",
+      "dateType": "event",
       "eventDate": "2026-12-21",
       "eventTime": "",
-      "dateType": "event",
+      "id": "lecture-520887",
+      "kind": "Запись ЦРПТ",
+      "published": "2026-12-21",
+      "publisher": "Смотреть запись",
+      "title": "Процессы и этапы маркировки товаров. Особенности",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/videoarhiv/?ELEMENT_ID=520887&STREAM=1",
       "addedAt": "2026-12-16",
       "topic": "Мероприятия"
     },
     {
-      "id": "lecture-520790",
-      "published": "2026-12-21",
-      "kind": "Запись ЦРПТ",
-      "title": "Маркировка остатков в системе маркировки участниками оборота пожарной безопасности",
       "body": "Запись встречи от 21.12.2026. Спикер — Вячеслав Василенко.",
-      "publisher": "Смотреть запись",
-      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/videoarhiv/?ELEMENT_ID=520790&STREAM=1",
+      "dateType": "event",
       "eventDate": "2026-12-21",
       "eventTime": "",
-      "dateType": "event",
+      "id": "lecture-520790",
+      "kind": "Запись ЦРПТ",
+      "published": "2026-12-21",
+      "publisher": "Смотреть запись",
+      "title": "Маркировка остатков в системе маркировки участниками оборота пожарной безопасности",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/videoarhiv/?ELEMENT_ID=520790&STREAM=1",
       "addedAt": "2026-12-16",
       "topic": "Мероприятия"
     },
@@ -3197,16 +3501,16 @@
       "topic": "Законодательство"
     },
     {
-      "id": "lecture-522607",
-      "published": "2026-12-16",
-      "kind": "Вебинар ЦРПТ",
-      "title": "Доступная аналитика (базовая/расширенная) в соответствии с ППР № 1955",
       "body": "Онлайн-встреча 27.01.2027 в 11:00 МСК. Спикер — Татьяна Самохвалова.",
-      "publisher": "Программа и регистрация",
-      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=522607",
+      "dateType": "event",
       "eventDate": "2027-01-27",
       "eventTime": "11:00",
-      "dateType": "event",
+      "id": "lecture-522607",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-16",
+      "publisher": "Программа и регистрация",
+      "title": "Доступная аналитика (базовая/расширенная) в соответствии с ППР № 1955",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=522607",
       "addedAt": "2026-12-16",
       "topic": "Мероприятия"
     },
@@ -5281,18 +5585,6 @@
       "addedAt": "2026-12-16",
       "topic": "Практика",
       "series": "МДЛП · Регистратор выбытия"
-    },
-    {
-      "id": "crpt-kb-957766210d74c0043c9d",
-      "published": "2026-12-14",
-      "kind": "База знаний ЦРПТ",
-      "title": "Схема 441 - Отгрузка на незарегистрированное место деятельности",
-      "body": "Отгрузка маркированного товара на незарегистрированное место деятельности при помощи схемы 441 — \"Регистрация сведений об отгрузке лекарственных препаратов на незарегистрированное место деятельности\" может быть осуществлена в адрес организации, не подлежащей регистрации в системе…",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/skhema-441-otgruzka-na-nezaregistrirovannoe-mesto-deyatelnosti",
-      "addedAt": "2026-12-16",
-      "topic": "Практика",
-      "series": "МДЛП · Вывод из оборота"
     },
     {
       "id": "crpt-kb-903533106ec4034c7b3f",
@@ -7868,18 +8160,6 @@
       "series": "МДЛП · Справочные материалы"
     },
     {
-      "id": "crpt-kb-8a1729bff8c96dd8ac52",
-      "published": "2026-12-08",
-      "kind": "База знаний ЦРПТ",
-      "title": "Статусная модель - Иностранное производство лекарственных препаратов и маркировка упаковок препаратов в зоне таможенного контроля (на таможенном складе)",
-      "body": "Статусная модель движения лекарственных препаратов при иностранном производстве и маркировке упаковок лекарственных препаратов в зоне таможенного контроля (на таможенном складе).",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/lekarstva/poleznaya-info-mdlp/statusnaya-model-inostrannoe-proizvodstvo-lekarstvennykh-preparatov-i-markirovka-upakovok-preparatov-v-zone-tamozhennogo-kontrolya",
-      "addedAt": "2026-12-16",
-      "topic": "Практика",
-      "series": "МДЛП · Справочные материалы"
-    },
-    {
       "id": "crpt-kb-7bc0d505057d513f8240",
       "published": "2026-12-08",
       "kind": "База знаний ЦРПТ",
@@ -9287,9 +9567,8 @@
           "lawCheck": {
             "identity": "2025-10-01",
             "point": "ПП РФ № 1458, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202509230032&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps1458/",
+            "state": "matched"
           }
         },
         {
@@ -9300,9 +9579,8 @@
           "lawCheck": {
             "identity": "2027-02-28",
             "point": "ПП РФ № 1458, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202509230032&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps1458/",
+            "state": "matched"
           }
         },
         {
@@ -9313,9 +9591,8 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1374, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202610230044&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1374/",
+            "state": "matched"
           }
         },
         {
@@ -9326,9 +9603,8 @@
           "lawCheck": {
             "identity": "2027-04-01",
             "point": "ПП РФ № 1374, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202610230044&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1374/",
+            "state": "matched"
           }
         },
         {
@@ -9339,9 +9615,8 @@
           "lawCheck": {
             "identity": "2027-10-01",
             "point": "ПП РФ № 1374, п. 6",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202610230044&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1374/",
+            "state": "matched"
           }
         },
         {
@@ -9352,9 +9627,8 @@
           "lawCheck": {
             "identity": "2028-06-01",
             "point": "ПП РФ № 1374, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202610230044&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1374/",
+            "state": "matched"
           }
         },
         {
@@ -9366,9 +9640,8 @@
           "lawCheck": {
             "identity": "2028-07-31",
             "point": "ПП РФ № 1374, п. 3, 6",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202610230044&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1374/",
+            "state": "matched"
           }
         }
       ],
@@ -9393,9 +9666,8 @@
           "lawCheck": {
             "identity": "2025-11-24",
             "point": "ПП РФ № 1823, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202511190031&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps1823/",
+            "state": "matched"
           }
         },
         {
@@ -9407,9 +9679,8 @@
           "lawCheck": {
             "identity": "2027-02-28",
             "point": "ПП РФ № 1823, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202511190031&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps1823/",
+            "state": "matched"
           }
         },
         {
@@ -9659,9 +9930,8 @@
           "lawCheck": {
             "identity": "2021-06-01",
             "point": "ПП РФ № 2099, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202012180005&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/20ps2099/",
+            "state": "matched"
           }
         },
         {
@@ -9672,9 +9942,8 @@
           "lawCheck": {
             "identity": "2021-09-01",
             "point": "ПП РФ № 2099, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202012180005&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/20ps2099/",
+            "state": "matched"
           }
         },
         {
@@ -9685,9 +9954,8 @@
           "lawCheck": {
             "identity": "2021-12-01",
             "point": "ПП РФ № 2099, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202012180005&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/20ps2099/",
+            "state": "matched"
           }
         },
         {
@@ -9722,9 +9990,8 @@
           "lawCheck": {
             "identity": "2027-02-01",
             "point": "ПП РФ № 2099, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202012180005&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/20ps2099/",
+            "state": "matched"
           }
         },
         {
@@ -9735,9 +10002,8 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 2099, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202012180005&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/20ps2099/",
+            "state": "matched"
           }
         },
         {
@@ -9830,9 +10096,8 @@
           "lawCheck": {
             "identity": "2024-10-01",
             "point": "ПП РФ № 674, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310046&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0674/",
+            "state": "review"
           }
         },
         {
@@ -9843,9 +10108,8 @@
           "lawCheck": {
             "identity": "2025-03-01",
             "point": "ПП РФ № 674, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310046&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0674/",
+            "state": "review"
           }
         },
         {
@@ -9856,9 +10120,8 @@
           "lawCheck": {
             "identity": "2025-09-01",
             "point": "ПП РФ № 674, п. 88",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310046&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0674/",
+            "state": "review"
           }
         },
         {
@@ -9886,14 +10149,17 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1632, п. 604, 1122",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300114&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1632/",
+            "state": "matched"
           }
         }
       ],
       "catalogName": "Корма для домашних животных",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/pet_food/"
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/pet_food/",
+      "lawWarnings": [
+        "ПП РФ № 674, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 674, п. 88 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ]
     },
     {
       "name": "Консервы",
@@ -9913,9 +10179,8 @@
           "lawCheck": {
             "identity": "2024-12-01",
             "point": "ПП РФ № 677, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310030&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0677/",
+            "state": "matched"
           }
         },
         {
@@ -9926,9 +10191,8 @@
           "lawCheck": {
             "identity": "2025-03-01",
             "point": "ПП РФ № 677, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310030&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0677/",
+            "state": "matched"
           }
         },
         {
@@ -9939,9 +10203,8 @@
           "lawCheck": {
             "identity": "2026-10-01",
             "point": "ПП РФ № 677, п. 88",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310030&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0677/",
+            "state": "matched"
           }
         },
         {
@@ -9969,9 +10232,8 @@
           "lawCheck": {
             "identity": "2027-10-01",
             "point": "ПП РФ № 677, п. 88",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310030&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0677/",
+            "state": "matched"
           }
         }
       ],
@@ -10062,9 +10324,8 @@
           "lawCheck": {
             "identity": "2026-03-01",
             "point": "ПП РФ № 818, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202505310035&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0818/",
+            "state": "matched"
           }
         },
         {
@@ -10075,9 +10336,8 @@
           "lawCheck": {
             "identity": "2026-05-01",
             "point": "ПП РФ № 818, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202505310035&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0818/",
+            "state": "matched"
           }
         },
         {
@@ -10088,9 +10348,8 @@
           "lawCheck": {
             "identity": "2026-07-01",
             "point": "ПП РФ № 818, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202505310035&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0818/",
+            "state": "matched"
           }
         },
         {
@@ -10101,9 +10360,8 @@
           "lawCheck": {
             "identity": "2027-07-01",
             "point": "ПП РФ № 818, п. 92",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202505310035&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0818/",
+            "state": "matched"
           }
         },
         {
@@ -10114,9 +10372,8 @@
           "lawCheck": {
             "identity": "2028-12-01",
             "point": "ПП РФ № 818, п. 92",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202505310035&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0818/",
+            "state": "matched"
           }
         }
       ],
@@ -10141,9 +10398,8 @@
           "lawCheck": {
             "identity": "2024-10-01",
             "point": "ПП РФ № 676, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310031&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0676/",
+            "state": "matched"
           }
         },
         {
@@ -10154,9 +10410,8 @@
           "lawCheck": {
             "identity": "2025-02-01",
             "point": "ПП РФ № 676, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310031&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0676/",
+            "state": "matched"
           }
         },
         {
@@ -10167,9 +10422,8 @@
           "lawCheck": {
             "identity": "2025-11-01",
             "point": "ПП РФ № 676, п. 30",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310031&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0676/",
+            "state": "matched"
           }
         },
         {
@@ -10180,9 +10434,8 @@
           "lawCheck": {
             "identity": "2026-11-01",
             "point": "ПП РФ № 676, п. 32",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310031&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0676/",
+            "state": "matched"
           }
         }
       ],
@@ -10287,9 +10540,8 @@
           "lawCheck": {
             "identity": "2021-12-01",
             "point": "ПП РФ № 841, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202106020026&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/21ps0841/",
+            "state": "matched"
           }
         },
         {
@@ -10300,9 +10552,8 @@
           "lawCheck": {
             "identity": "2022-03-01",
             "point": "ПП РФ № 841, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202106020026&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/21ps0841/",
+            "state": "matched"
           }
         },
         {
@@ -10313,9 +10564,8 @@
           "lawCheck": {
             "identity": "2022-11-01",
             "point": "ПП РФ № 841, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202106020026&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/21ps0841/",
+            "state": "matched"
           }
         },
         {
@@ -10326,9 +10576,8 @@
           "lawCheck": {
             "identity": "2023-03-01",
             "point": "ПП РФ № 841, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202106020026&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/21ps0841/",
+            "state": "matched"
           }
         },
         {
@@ -10339,9 +10588,8 @@
           "lawCheck": {
             "identity": "2024-03-01",
             "point": "ПП РФ № 841, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202106020026&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/21ps0841/",
+            "state": "matched"
           }
         },
         {
@@ -10352,9 +10600,8 @@
           "lawCheck": {
             "identity": "2025-03-01",
             "point": "ПП РФ № 841, п. 27",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202106020026&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/21ps0841/",
+            "state": "matched"
           }
         }
       ],
@@ -10379,9 +10626,8 @@
           "lawCheck": {
             "identity": "2023-12-01",
             "point": "ПП РФ № 887, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202306010033&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps0887/",
+            "state": "matched"
           }
         },
         {
@@ -10392,9 +10638,8 @@
           "lawCheck": {
             "identity": "2024-03-01",
             "point": "ПП РФ № 887, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202306010033&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps0887/",
+            "state": "matched"
           }
         },
         {
@@ -10405,9 +10650,8 @@
           "lawCheck": {
             "identity": "2024-06-01",
             "point": "ПП РФ № 887, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202306010033&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps0887/",
+            "state": "matched"
           }
         },
         {
@@ -10418,9 +10662,8 @@
           "lawCheck": {
             "identity": "2024-11-05",
             "point": "ПП РФ № 887, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202306010033&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps0887/",
+            "state": "matched"
           }
         },
         {
@@ -10431,9 +10674,8 @@
           "lawCheck": {
             "identity": "2025-09-01",
             "point": "ПП РФ № 887, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202306010033&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps0887/",
+            "state": "matched"
           }
         },
         {
@@ -10444,9 +10686,8 @@
           "lawCheck": {
             "identity": "2026-03-01",
             "point": "ПП РФ № 887, п. 28",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202306010033&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps0887/",
+            "state": "matched"
           }
         }
       ],
@@ -10472,9 +10713,8 @@
           "lawCheck": {
             "identity": "2023-04-01",
             "point": "ПП РФ № 2173, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202211300039&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/22ps2173/",
+            "state": "matched"
           }
         },
         {
@@ -10485,9 +10725,8 @@
           "lawCheck": {
             "identity": "2023-10-01",
             "point": "ПП РФ № 2173, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202211300039&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/22ps2173/",
+            "state": "matched"
           }
         },
         {
@@ -10498,9 +10737,8 @@
           "lawCheck": {
             "identity": "2024-01-15",
             "point": "ПП РФ № 2173, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202211300039&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/22ps2173/",
+            "state": "matched"
           }
         },
         {
@@ -10511,9 +10749,8 @@
           "lawCheck": {
             "identity": "2025-03-01",
             "point": "ПП РФ № 2173, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202211300039&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/22ps2173/",
+            "state": "matched"
           }
         },
         {
@@ -10530,9 +10767,8 @@
           "lawCheck": {
             "identity": "2025-09-01",
             "point": "ПП РФ № 2173, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202211300039&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/22ps2173/",
+            "state": "matched"
           }
         },
         {
@@ -10563,9 +10799,8 @@
           "lawCheck": {
             "identity": "2024-10-01",
             "point": "ПП РФ № 678, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310038&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0678/",
+            "state": "matched"
           }
         },
         {
@@ -10576,9 +10811,8 @@
           "lawCheck": {
             "identity": "2025-04-01",
             "point": "ПП РФ № 678, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310038&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0678/",
+            "state": "matched"
           }
         },
         {
@@ -10589,9 +10823,8 @@
           "lawCheck": {
             "identity": "2026-03-01",
             "point": "ПП РФ № 678, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310038&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0678/",
+            "state": "matched"
           }
         }
       ],
@@ -10616,9 +10849,8 @@
           "lawCheck": {
             "identity": "2024-05-01",
             "point": "ПП РФ № 2028, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202311300055&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps2028/",
+            "state": "matched"
           }
         },
         {
@@ -10629,9 +10861,8 @@
           "lawCheck": {
             "identity": "2025-04-01",
             "point": "ПП РФ № 2028, п. 88",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202311300055&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps2028/",
+            "state": "matched"
           }
         },
         {
@@ -10642,9 +10873,8 @@
           "lawCheck": {
             "identity": "2026-06-01",
             "point": "ПП РФ № 2028, п. 88",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202311300055&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps2028/",
+            "state": "matched"
           }
         },
         {
@@ -10686,9 +10916,8 @@
           "lawCheck": {
             "identity": "2025-05-01",
             "point": "ПП РФ № 1681, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300053&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1681/",
+            "state": "matched"
           }
         },
         {
@@ -10699,9 +10928,8 @@
           "lawCheck": {
             "identity": "2025-07-01",
             "point": "ПП РФ № 1681, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300053&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1681/",
+            "state": "matched"
           }
         },
         {
@@ -10712,9 +10940,8 @@
           "lawCheck": {
             "identity": "2025-10-01",
             "point": "ПП РФ № 1681, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300053&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1681/",
+            "state": "matched"
           }
         },
         {
@@ -10725,9 +10952,8 @@
           "lawCheck": {
             "identity": "2026-07-01",
             "point": "ПП РФ № 1681, п. 118",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300053&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1681/",
+            "state": "matched"
           }
         },
         {
@@ -10738,9 +10964,8 @@
           "lawCheck": {
             "identity": "2030-07-01",
             "point": "ПП РФ № 1681, п. 118",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300053&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1681/",
+            "state": "matched"
           }
         }
       ],
@@ -10764,9 +10989,8 @@
           "lawCheck": {
             "identity": "2025-12-01",
             "point": "ПП РФ № 1681, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300053&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1681/",
+            "state": "matched"
           }
         },
         {
@@ -10778,9 +11002,8 @@
           "lawCheck": {
             "identity": "2027-01-31",
             "point": "ПП РФ № 1681, п. 6",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300053&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1681/",
+            "state": "matched"
           }
         },
         {
@@ -10791,9 +11014,8 @@
           "lawCheck": {
             "identity": "2027-02-01",
             "point": "ПП РФ № 1681, п. 118",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300053&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1681/",
+            "state": "matched"
           }
         },
         {
@@ -10804,9 +11026,8 @@
           "lawCheck": {
             "identity": "2030-07-01",
             "point": "ПП РФ № 1681, п. 118",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300053&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1681/",
+            "state": "matched"
           }
         }
       ],
@@ -10830,9 +11051,8 @@
           "lawCheck": {
             "identity": "2026-10-01",
             "point": "ПП РФ № 1681, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300053&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1681/",
+            "state": "matched"
           }
         },
         {
@@ -10843,9 +11063,8 @@
           "lawCheck": {
             "identity": "2027-10-01",
             "point": "ПП РФ № 1681, п. 118",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300053&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1681/",
+            "state": "matched"
           }
         },
         {
@@ -10856,9 +11075,8 @@
           "lawCheck": {
             "identity": "2030-07-01",
             "point": "ПП РФ № 1681, п. 118",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300053&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1681/",
+            "state": "matched"
           }
         }
       ],
@@ -10882,9 +11100,8 @@
           "lawCheck": {
             "identity": "2025-12-01",
             "point": "ПП РФ № 819, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202505310037&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0819/",
+            "state": "matched"
           }
         },
         {
@@ -10896,9 +11113,8 @@
           "lawCheck": {
             "identity": "2027-02-28",
             "point": "ПП РФ № 819, п. 3, 7",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202505310037&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0819/",
+            "state": "matched"
           }
         },
         {
@@ -10910,9 +11126,8 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 819, п. 3, 90",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202505310037&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0819/",
+            "state": "matched"
           }
         }
       ],
@@ -10936,9 +11151,8 @@
           "lawCheck": {
             "identity": "2025-10-01",
             "point": "ПП РФ № 811, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202505310018&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0811/",
+            "state": "matched"
           }
         },
         {
@@ -10949,9 +11163,8 @@
           "lawCheck": {
             "identity": "2026-03-01",
             "point": "ПП РФ № 811, п. 29",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202505310018&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0811/",
+            "state": "matched"
           }
         },
         {
@@ -10962,9 +11175,8 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 811, п. 3, 29",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202505310018&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0811/",
+            "state": "matched"
           }
         }
       ],
@@ -10988,9 +11200,8 @@
           "lawCheck": {
             "identity": "2026-11-01",
             "point": "ПП РФ № 682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202606020069&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps0682/",
+            "state": "matched"
           }
         },
         {
@@ -11001,9 +11212,8 @@
           "lawCheck": {
             "identity": "2027-04-01",
             "point": "ПП РФ № 682, п. 5",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202606020069&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps0682/",
+            "state": "matched"
           }
         },
         {
@@ -11014,9 +11224,8 @@
           "lawCheck": {
             "identity": "2027-11-01",
             "point": "ПП РФ № 682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202606020069&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps0682/",
+            "state": "matched"
           }
         }
       ],
@@ -11040,9 +11249,8 @@
           "lawCheck": {
             "identity": "2025-10-01",
             "point": "ПП РФ № 820, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202505310032&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0820/",
+            "state": "matched"
           }
         },
         {
@@ -11053,9 +11261,8 @@
           "lawCheck": {
             "identity": "2025-12-01",
             "point": "ПП РФ № 820, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202505310032&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0820/",
+            "state": "matched"
           }
         },
         {
@@ -11066,9 +11273,8 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 820, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202505310032&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0820/",
+            "state": "matched"
           }
         }
       ],
@@ -11093,9 +11299,8 @@
           "lawCheck": {
             "identity": "2026-05-01",
             "point": "ПП РФ № 1954, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202511290036&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps1954/",
+            "state": "review"
           }
         },
         {
@@ -11106,9 +11311,8 @@
           "lawCheck": {
             "identity": "2026-12-01",
             "point": "ПП РФ № 1954, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202511290036&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps1954/",
+            "state": "review"
           }
         },
         {
@@ -11119,9 +11323,8 @@
           "lawCheck": {
             "identity": "2027-02-28",
             "point": "ПП РФ № 1954, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202511290036&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps1954/",
+            "state": "review"
           }
         },
         {
@@ -11132,14 +11335,16 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1954, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202511290036&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps1954/",
+            "state": "review"
           }
         }
       ],
       "catalogName": "Радиоэлектронная продукция",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/radioelectronics/"
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/radioelectronics/",
+      "lawWarnings": [
+        "ПП РФ № 1954, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ]
     },
     {
       "name": "Многоразовые электронные испарители",
@@ -11158,9 +11363,8 @@
           "lawCheck": {
             "identity": "2026-09-01",
             "point": "ПП РФ № 1954, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202511290036&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps1954/",
+            "state": "review"
           }
         },
         {
@@ -11171,9 +11375,8 @@
           "lawCheck": {
             "identity": "2026-12-01",
             "point": "ПП РФ № 1954, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202511290036&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps1954/",
+            "state": "review"
           }
         },
         {
@@ -11185,9 +11388,8 @@
           "lawCheck": {
             "identity": "2027-02-28",
             "point": "ПП РФ № 1954, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202511290036&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps1954/",
+            "state": "review"
           }
         },
         {
@@ -11198,9 +11400,8 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1954, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202511290036&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps1954/",
+            "state": "review"
           }
         },
         {
@@ -11212,9 +11413,8 @@
           "lawCheck": {
             "identity": "2027-11-30",
             "point": "ПП РФ № 1954, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202511290036&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps1954/",
+            "state": "review"
           }
         },
         {
@@ -11225,14 +11425,17 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1954, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202511290036&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps1954/",
+            "state": "review"
           }
         }
       ],
       "catalogName": "Радиоэлектронная продукция. Электронные системы доставки никотина",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/electronic_cigarettes/"
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/electronic_cigarettes/",
+      "lawWarnings": [
+        "ПП РФ № 1954, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 1954, п. 2 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ]
     },
     {
       "name": "Моторные масла и спецжидкости",
@@ -11252,9 +11455,8 @@
           "lawCheck": {
             "identity": "2025-09-01",
             "point": "ПП РФ № 1683, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300044&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1683/",
+            "state": "matched"
           }
         },
         {
@@ -11265,9 +11467,8 @@
           "lawCheck": {
             "identity": "2026-04-01",
             "point": "ПП РФ № 1683, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300044&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1683/",
+            "state": "matched"
           }
         },
         {
@@ -11343,9 +11544,8 @@
           "lawCheck": {
             "identity": "2024-09-01",
             "point": "ПП РФ № 645, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405240046&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0645/",
+            "state": "matched"
           }
         },
         {
@@ -11356,9 +11556,8 @@
           "lawCheck": {
             "identity": "2025-03-01",
             "point": "ПП РФ № 645, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405240046&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0645/",
+            "state": "matched"
           }
         }
       ],
@@ -11383,9 +11582,8 @@
           "lawCheck": {
             "identity": "2021-01-01",
             "point": "ПП РФ № 1956, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202001090015&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/19ps1956/",
+            "state": "matched"
           }
         },
         {
@@ -11402,9 +11600,8 @@
           "lawCheck": {
             "identity": "2022-01-01",
             "point": "ПП РФ № 1956, п. 15",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202001090015&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/19ps1956/",
+            "state": "matched"
           }
         },
         {
@@ -11415,9 +11612,8 @@
           "lawCheck": {
             "identity": "2024-04-01",
             "point": "ПП РФ № 1956, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202001090015&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/19ps1956/",
+            "state": "matched"
           }
         },
         {
@@ -11428,9 +11624,8 @@
           "lawCheck": {
             "identity": "2025-03-01",
             "point": "ПП РФ № 1956, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202001090015&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/19ps1956/",
+            "state": "matched"
           }
         },
         {
@@ -11455,9 +11650,8 @@
           "lawCheck": {
             "identity": "2026-11-30",
             "point": "ПП РФ № 1956, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202001090015&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/19ps1956/",
+            "state": "matched"
           }
         }
       ],
@@ -11482,9 +11676,8 @@
           "lawCheck": {
             "identity": "2020-07-01",
             "point": "ПП РФ № 860, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001201907080024&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/19ps0860/",
+            "state": "matched"
           }
         },
         {
@@ -11495,9 +11688,8 @@
           "lawCheck": {
             "identity": "2020-07-01",
             "point": "ПП РФ № 860, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001201907080024&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/19ps0860/",
+            "state": "matched"
           }
         },
         {
@@ -11540,9 +11732,8 @@
           "lawCheck": {
             "identity": "2021-03-01",
             "point": "ПП РФ № 1958, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202001100001&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/19ps1958/",
+            "state": "matched"
           }
         }
       ],
@@ -11567,9 +11758,8 @@
           "lawCheck": {
             "identity": "2020-10-01",
             "point": "ПП РФ № 1957, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202001100009&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/19ps1957/",
+            "state": "matched"
           }
         },
         {
@@ -11580,9 +11770,8 @@
           "lawCheck": {
             "identity": "2020-10-01",
             "point": "ПП РФ № 1957, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202001100009&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/19ps1957/",
+            "state": "matched"
           }
         }
       ],
@@ -11607,9 +11796,8 @@
           "lawCheck": {
             "identity": "2020-10-01",
             "point": "ПП РФ № 1953, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202001090002&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/19ps1953/",
+            "state": "matched"
           }
         },
         {
@@ -11620,9 +11808,8 @@
           "lawCheck": {
             "identity": "2020-10-01",
             "point": "ПП РФ № 1953, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202001090002&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/19ps1953/",
+            "state": "matched"
           }
         }
       ],
@@ -11653,9 +11840,8 @@
           "lawCheck": {
             "identity": "2026-03-01",
             "point": "ПП РФ № 75, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202602030026&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps0075/",
+            "state": "matched"
           }
         },
         {
@@ -11666,9 +11852,8 @@
           "lawCheck": {
             "identity": "2026-03-01",
             "point": "ПП РФ № 75, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202602030026&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps0075/",
+            "state": "matched"
           }
         },
         {
@@ -11679,9 +11864,8 @@
           "lawCheck": {
             "identity": "2026-07-01",
             "point": "ПП РФ № 75, п. 5",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202602030026&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps0075/",
+            "state": "matched"
           }
         },
         {
@@ -11692,9 +11876,8 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 75, п. 5",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202602030026&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps0075/",
+            "state": "matched"
           }
         }
       ],
@@ -11726,7 +11909,7 @@
             "identity": "2020-07-01",
             "point": "ПП РФ № 224, п. 5",
             "text": "https://www.alta.ru/tamdoc/19ps0224/",
-            "state": "review"
+            "state": "matched"
           }
         },
         {
@@ -11816,10 +11999,7 @@
         }
       ],
       "catalogName": "Табачная продукция",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/tobacco/",
-      "lawWarnings": [
-        "ПП РФ № 224, п. 5 · Текст постановления недоступен. Срок требует сверки."
-      ]
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/tobacco/"
     },
     {
       "name": "Лекарства для человека",
@@ -11845,9 +12025,8 @@
           "lawCheck": {
             "identity": "2020-07-01",
             "point": "ПП РФ № 1556, п. 13",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001201812240049&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/18ps1556/",
+            "state": "matched"
           }
         },
         {
@@ -11858,9 +12037,8 @@
           "lawCheck": {
             "identity": "2020-07-01",
             "point": "ПП РФ № 1556, п. 11",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001201812240049&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/18ps1556/",
+            "state": "matched"
           }
         }
       ],
@@ -11885,9 +12063,8 @@
           "lawCheck": {
             "identity": "2024-10-01",
             "point": "ПП РФ № 675, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310045&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0675/",
+            "state": "matched"
           }
         },
         {
@@ -11898,9 +12075,8 @@
           "lawCheck": {
             "identity": "2025-03-01",
             "point": "ПП РФ № 675, п. 30",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310045&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0675/",
+            "state": "matched"
           }
         },
         {
@@ -11923,9 +12099,8 @@
           "lawCheck": {
             "identity": "2026-09-01",
             "point": "ПП РФ № 675, п. 30",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310045&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0675/",
+            "state": "matched"
           }
         },
         {
@@ -11951,9 +12126,8 @@
           "lawCheck": {
             "identity": "2026-12-01",
             "point": "ПП РФ № 675, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310045&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0675/",
+            "state": "matched"
           }
         },
         {
@@ -11965,9 +12139,8 @@
           "lawCheck": {
             "identity": "2026-12-31",
             "point": "ПП РФ № 675, п. 212",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310045&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0675/",
+            "state": "matched"
           }
         },
         {
@@ -11979,9 +12152,8 @@
           "lawCheck": {
             "identity": "2026-12-31",
             "point": "ПП РФ № 675, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310045&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0675/",
+            "state": "matched"
           }
         },
         {
@@ -11993,9 +12165,8 @@
           "lawCheck": {
             "identity": "2027-04-01",
             "point": "ПП РФ № 1597, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611270034&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1597/",
+            "state": "matched"
           }
         },
         {
@@ -12007,9 +12178,8 @@
           "lawCheck": {
             "identity": "2027-06-30",
             "point": "ПП РФ № 1597, п. 212",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611270034&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1597/",
+            "state": "matched"
           }
         }
       ],
@@ -12034,9 +12204,8 @@
           "lawCheck": {
             "identity": "2023-10-01",
             "point": "ПП РФ № 886, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202306010037&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps0886/",
+            "state": "matched"
           }
         },
         {
@@ -12047,9 +12216,8 @@
           "lawCheck": {
             "identity": "2024-05-01",
             "point": "ПП РФ № 886, п. 28",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202306010037&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps0886/",
+            "state": "matched"
           }
         },
         {
@@ -12066,9 +12234,8 @@
           "lawCheck": {
             "identity": "2025-09-01",
             "point": "ПП РФ № 886, п. 28",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202306010037&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps0886/",
+            "state": "matched"
           }
         },
         {
@@ -12116,9 +12283,8 @@
           "lawCheck": {
             "identity": "2023-10-01",
             "point": "ПП РФ № 870, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202306010038&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps0870/",
+            "state": "review"
           }
         },
         {
@@ -12129,9 +12295,8 @@
           "lawCheck": {
             "identity": "2024-05-01",
             "point": "ПП РФ № 870, п. 28",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202306010038&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps0870/",
+            "state": "review"
           }
         },
         {
@@ -12160,14 +12325,17 @@
           "lawCheck": {
             "identity": "2026-03-01",
             "point": "ПП РФ № 870, п. 28",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202306010038&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps0870/",
+            "state": "review"
           }
         }
       ],
       "catalogName": "Антисептики и дезинфицирующие средства",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/antiseptic/"
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/antiseptic/",
+      "lawWarnings": [
+        "ПП РФ № 870, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 870, п. 28 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ]
     },
     {
       "name": "Медицинские изделия",
@@ -12188,7 +12356,7 @@
             "identity": "2023-10-01",
             "point": "ПП РФ № 894, п. 3",
             "text": "https://www.alta.ru/tamdoc/23ps0894/",
-            "state": "review"
+            "state": "matched"
           }
         },
         {
@@ -12200,7 +12368,7 @@
             "identity": "2024-03-01",
             "point": "ПП РФ № 894, п. 3",
             "text": "https://www.alta.ru/tamdoc/23ps0894/",
-            "state": "review"
+            "state": "matched"
           }
         },
         {
@@ -12212,7 +12380,7 @@
             "identity": "2025-03-01",
             "point": "ПП РФ № 894, п. 3",
             "text": "https://www.alta.ru/tamdoc/23ps0894/",
-            "state": "review"
+            "state": "matched"
           }
         },
         {
@@ -12224,7 +12392,7 @@
             "identity": "2025-09-01",
             "point": "ПП РФ № 894, п. 28",
             "text": "https://www.alta.ru/tamdoc/23ps0894/",
-            "state": "review"
+            "state": "matched"
           }
         },
         {
@@ -12236,7 +12404,7 @@
             "identity": "2026-03-01",
             "point": "ПП РФ № 894, п. 28",
             "text": "https://www.alta.ru/tamdoc/23ps0894/",
-            "state": "review"
+            "state": "matched"
           }
         },
         {
@@ -12248,7 +12416,7 @@
             "identity": "2026-09-01",
             "point": "ПП РФ № 894, п. 3",
             "text": "https://www.alta.ru/tamdoc/23ps0894/",
-            "state": "review"
+            "state": "matched"
           }
         },
         {
@@ -12260,7 +12428,7 @@
             "identity": "2027-03-01",
             "point": "ПП РФ № 894, п. 28",
             "text": "https://www.alta.ru/tamdoc/23ps0894/",
-            "state": "review"
+            "state": "matched"
           }
         },
         {
@@ -12290,16 +12458,12 @@
             "identity": "2027-09-01",
             "point": "ПП РФ № 894, п. 28",
             "text": "https://www.alta.ru/tamdoc/23ps0894/",
-            "state": "review"
+            "state": "matched"
           }
         }
       ],
       "catalogName": "Медицинские изделия",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/medical_devices/",
-      "lawWarnings": [
-        "ПП РФ № 894, п. 28 · Текст постановления недоступен. Срок требует сверки.",
-        "ПП РФ № 894, п. 3 · Текст постановления недоступен. Срок требует сверки."
-      ]
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/medical_devices/"
     },
     {
       "name": "Кресла-коляски",
@@ -12319,9 +12483,8 @@
           "lawCheck": {
             "identity": "2023-10-01",
             "point": "ПП РФ № 885, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202306010039&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps0885/",
+            "state": "matched"
           }
         },
         {
@@ -12332,9 +12495,8 @@
           "lawCheck": {
             "identity": "2024-09-01",
             "point": "ПП РФ № 885, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202306010039&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps0885/",
+            "state": "matched"
           }
         }
       ],
@@ -12359,9 +12521,8 @@
           "lawCheck": {
             "identity": "2024-10-01",
             "point": "ПП РФ № 744, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310134&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0744/",
+            "state": "matched"
           }
         },
         {
@@ -12372,9 +12533,8 @@
           "lawCheck": {
             "identity": "2025-03-01",
             "point": "ПП РФ № 744, п. 29",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310134&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0744/",
+            "state": "matched"
           }
         },
         {
@@ -12385,9 +12545,8 @@
           "lawCheck": {
             "identity": "2025-09-01",
             "point": "ПП РФ № 744, п. 29",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405310134&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0744/",
+            "state": "matched"
           }
         },
         {
@@ -12423,9 +12582,8 @@
           "lawCheck": {
             "identity": "2024-04-01",
             "point": "ПП РФ № 373, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202403270019&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0373/",
+            "state": "matched"
           }
         },
         {
@@ -12436,9 +12594,8 @@
           "lawCheck": {
             "identity": "2027-02-28",
             "point": "ПП РФ № 373, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202403270019&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0373/",
+            "state": "matched"
           }
         },
         {
@@ -12528,9 +12685,8 @@
           "lawCheck": {
             "identity": "2024-05-20",
             "point": "ПП РФ № 582, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405060019&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0582/",
+            "state": "matched"
           }
         },
         {
@@ -12541,9 +12697,8 @@
           "lawCheck": {
             "identity": "2027-02-28",
             "point": "ПП РФ № 582, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405060019&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0582/",
+            "state": "matched"
           }
         },
         {
@@ -12633,9 +12788,8 @@
           "lawCheck": {
             "identity": "2023-12-01",
             "point": "ПП РФ № 1929, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202311170027&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps1929/",
+            "state": "matched"
           }
         },
         {
@@ -12646,9 +12800,8 @@
           "lawCheck": {
             "identity": "2027-02-28",
             "point": "ПП РФ № 1929, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202311170027&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps1929/",
+            "state": "matched"
           }
         },
         {
@@ -12659,9 +12812,8 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1634, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1634/",
+            "state": "matched"
           }
         },
         {
@@ -12672,9 +12824,8 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1634, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1634/",
+            "state": "matched"
           }
         },
         {
@@ -12686,9 +12837,8 @@
           "lawCheck": {
             "identity": "2027-08-31",
             "point": "ПП РФ № 1634, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1634/",
+            "state": "matched"
           }
         },
         {
@@ -12699,9 +12849,8 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1634, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1634/",
+            "state": "matched"
           }
         },
         {
@@ -12713,9 +12862,8 @@
           "lawCheck": {
             "identity": "2028-02-29",
             "point": "ПП РФ № 1634, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1634/",
+            "state": "matched"
           }
         },
         {
@@ -12726,9 +12874,8 @@
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1634, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1634/",
+            "state": "matched"
           }
         }
       ],
@@ -12752,9 +12899,8 @@
           "lawCheck": {
             "identity": "2024-10-25",
             "point": "ПП РФ № 1424, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202410250063&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1424/",
+            "state": "matched"
           }
         },
         {
@@ -12765,9 +12911,8 @@
           "lawCheck": {
             "identity": "2027-02-28",
             "point": "ПП РФ № 1424, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202410250063&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1424/",
+            "state": "matched"
           }
         },
         {
@@ -12778,9 +12923,8 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1627, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300123&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1627/",
+            "state": "matched"
           }
         },
         {
@@ -12791,9 +12935,8 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1627, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300123&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1627/",
+            "state": "matched"
           }
         },
         {
@@ -12804,9 +12947,8 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1627, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300123&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1627/",
+            "state": "matched"
           }
         },
         {
@@ -12817,9 +12959,8 @@
           "lawCheck": {
             "identity": "2028-06-01",
             "point": "ПП РФ № 1627, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300123&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1627/",
+            "state": "matched"
           }
         },
         {
@@ -12831,9 +12972,8 @@
           "lawCheck": {
             "identity": "2028-08-31",
             "point": "ПП РФ № 1627, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300123&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1627/",
+            "state": "matched"
           }
         },
         {
@@ -12844,9 +12984,8 @@
           "lawCheck": {
             "identity": "2028-09-01",
             "point": "ПП РФ № 1627, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300123&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1627/",
+            "state": "matched"
           }
         }
       ],
@@ -12870,9 +13009,8 @@
           "lawCheck": {
             "identity": "2024-07-01",
             "point": "ПП РФ № 867, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202406280024&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0867/",
+            "state": "matched"
           }
         },
         {
@@ -12883,9 +13021,8 @@
           "lawCheck": {
             "identity": "2027-02-28",
             "point": "ПП РФ № 867, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202406280024&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0867/",
+            "state": "matched"
           }
         },
         {
@@ -12896,9 +13033,8 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1631, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300127&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1631/",
+            "state": "matched"
           }
         },
         {
@@ -12909,9 +13045,8 @@
           "lawCheck": {
             "identity": "2027-08-01",
             "point": "ПП РФ № 1631, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300127&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1631/",
+            "state": "matched"
           }
         },
         {
@@ -12922,9 +13057,8 @@
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1631, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300127&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1631/",
+            "state": "matched"
           }
         },
         {
@@ -12936,9 +13070,8 @@
           "lawCheck": {
             "identity": "2028-06-30",
             "point": "ПП РФ № 1631, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300127&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1631/",
+            "state": "matched"
           }
         }
       ],
@@ -12962,9 +13095,8 @@
           "lawCheck": {
             "identity": "2024-07-01",
             "point": "ПП РФ № 867, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202406280024&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0867/",
+            "state": "matched"
           }
         },
         {
@@ -12975,9 +13107,8 @@
           "lawCheck": {
             "identity": "2027-02-28",
             "point": "ПП РФ № 867, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202406280024&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0867/",
+            "state": "matched"
           }
         },
         {
@@ -12988,9 +13119,8 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1629, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300116&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1629/",
+            "state": "matched"
           }
         },
         {
@@ -13001,9 +13131,8 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1629, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300116&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1629/",
+            "state": "matched"
           }
         },
         {
@@ -13015,9 +13144,8 @@
           "lawCheck": {
             "identity": "2028-03-31",
             "point": "ПП РФ № 1629, п. 3, 6",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300116&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1629/",
+            "state": "matched"
           }
         },
         {
@@ -13028,9 +13156,8 @@
           "lawCheck": {
             "identity": "2028-05-01",
             "point": "ПП РФ № 1629, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300116&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1629/",
+            "state": "matched"
           }
         }
       ],
@@ -13054,9 +13181,8 @@
           "lawCheck": {
             "identity": "2025-02-25",
             "point": "ПП РФ № 202, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202502240011&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0202/",
+            "state": "matched"
           }
         },
         {
@@ -13067,9 +13193,8 @@
           "lawCheck": {
             "identity": "2027-02-28",
             "point": "ПП РФ № 202, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202502240011&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps0202/",
+            "state": "matched"
           }
         }
       ],
@@ -13093,9 +13218,8 @@
           "lawCheck": {
             "identity": "2026-11-01",
             "point": "ПП РФ № 1347, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202610150029&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1347/",
+            "state": "matched"
           }
         },
         {
@@ -13106,9 +13230,8 @@
           "lawCheck": {
             "identity": "2027-08-31",
             "point": "ПП РФ № 1347, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202610150029&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1347/",
+            "state": "matched"
           }
         }
       ],
@@ -13132,9 +13255,8 @@
           "lawCheck": {
             "identity": "2024-09-01",
             "point": "ПП РФ № 620, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405240051&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0620/",
+            "state": "matched"
           }
         },
         {
@@ -13157,9 +13279,8 @@
           "lawCheck": {
             "identity": "2027-02-28",
             "point": "ПП РФ № 620, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405240051&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0620/",
+            "state": "matched"
           }
         }
       ],
@@ -13183,9 +13304,8 @@
           "lawCheck": {
             "identity": "2024-07-01",
             "point": "ПП РФ № 585, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405150036&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0585/",
+            "state": "matched"
           }
         },
         {
@@ -13196,9 +13316,8 @@
           "lawCheck": {
             "identity": "2027-02-28",
             "point": "ПП РФ № 585, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202405150036&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0585/",
+            "state": "matched"
           }
         }
       ],
@@ -13228,9 +13347,8 @@
           "lawCheck": {
             "identity": "2026-10-31",
             "point": "ПП РФ № 2189, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202512300115&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps2189/",
+            "state": "matched"
           }
         }
       ],
@@ -13254,9 +13372,8 @@
           "lawCheck": {
             "identity": "2024-04-01",
             "point": "ПП РФ № 218, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202403010027&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0218/",
+            "state": "matched"
           }
         },
         {
@@ -13267,9 +13384,8 @@
           "lawCheck": {
             "identity": "2025-08-31",
             "point": "ПП РФ № 218, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202403010027&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps0218/",
+            "state": "matched"
           }
         }
       ],
@@ -13294,9 +13410,8 @@
           "lawCheck": {
             "identity": "2023-09-01",
             "point": "ПП РФ № 1084, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202307030036&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps1084/",
+            "state": "matched"
           }
         },
         {
@@ -13307,9 +13422,8 @@
           "lawCheck": {
             "identity": "2024-03-31",
             "point": "ПП РФ № 1084, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202307030036&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps1084/",
+            "state": "matched"
           }
         }
       ],
@@ -13335,7 +13449,7 @@
             "identity": "2020-07-01",
             "point": "ПП РФ № 224, п. 9",
             "text": "https://www.alta.ru/tamdoc/19ps0224/",
-            "state": "review"
+            "state": "matched"
           }
         },
         {
@@ -13353,7 +13467,7 @@
             "identity": "2022-03-15",
             "point": "ПП РФ № 224, п. 6(1)",
             "text": "https://www.alta.ru/tamdoc/19ps0224/",
-            "state": "review"
+            "state": "matched"
           }
         },
         {
@@ -13443,11 +13557,7 @@
         }
       ],
       "catalogName": "Табачная продукция",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/tobacco/",
-      "lawWarnings": [
-        "ПП РФ № 224, п. 9 · Текст постановления недоступен. Срок требует сверки.",
-        "ПП РФ № 224, п. 6(1) · Текст постановления недоступен. Срок требует сверки."
-      ]
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/tobacco/"
     },
     {
       "name": "Жидкости для электронных сигарет",
@@ -13468,7 +13578,7 @@
             "identity": "2022-12-15",
             "point": "ПП РФ № 224, п. 9",
             "text": "https://www.alta.ru/tamdoc/19ps0224/",
-            "state": "review"
+            "state": "matched"
           }
         },
         {
@@ -13486,7 +13596,7 @@
             "identity": "2023-12-01",
             "point": "ПП РФ № 224, п. 10",
             "text": "https://www.alta.ru/tamdoc/19ps0224/",
-            "state": "review"
+            "state": "matched"
           }
         },
         {
@@ -13559,11 +13669,7 @@
         }
       ],
       "catalogName": "Табачная продукция",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/tobacco/",
-      "lawWarnings": [
-        "ПП РФ № 224, п. 9 · Текст постановления недоступен. Срок требует сверки.",
-        "ПП РФ № 224, п. 10 · Текст постановления недоступен. Срок требует сверки."
-      ]
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/tobacco/"
     },
     {
       "name": "Фармацевтическое сырьё, лекарственные средства",
@@ -13583,9 +13689,8 @@
           "lawCheck": {
             "identity": "2023-12-29",
             "point": "ПП РФ № 2261, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202312270071&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps2261/",
+            "state": "matched"
           }
         },
         {
@@ -13597,9 +13702,8 @@
           "lawCheck": {
             "identity": "2025-08-31",
             "point": "ПП РФ № 2261, п. 1",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202312270071&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/23ps2261/",
+            "state": "matched"
           }
         },
         {
@@ -13618,9 +13722,8 @@
           "lawCheck": {
             "identity": "2025-10-15",
             "point": "ПП РФ № 1462, п. 42",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202509260026&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/25ps1462/",
+            "state": "matched"
           }
         },
         {
@@ -13632,9 +13735,8 @@
           "lawCheck": {
             "identity": "2026-12-01",
             "point": "ПП РФ № 1587, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611270024&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1587/",
+            "state": "matched"
           }
         },
         {
@@ -13646,9 +13748,8 @@
           "lawCheck": {
             "identity": "2027-02-01",
             "point": "ПП РФ № 1587, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611270024&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1587/",
+            "state": "matched"
           }
         }
       ],
@@ -19263,236 +19364,149 @@
   },
   "catalogueAudit": {
     "checkedAt": "2026-12-24",
-    "available": true,
+    "available": false,
     "projects": 53,
-    "mapped": 53
+    "mapped": 53,
+    "attemptedAt": "2026-12-24"
   },
   "deadlineAudit": {
     "schema": 3,
     "documents": {
       "18ps1556": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001201812240049",
-        "edition": 501064,
-        "editionDate": "20261201"
+        "source": "alta",
+        "mode": "text"
+      },
+      "19ps0224": {
+        "source": "alta",
+        "mode": "text"
       },
       "19ps0860": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001201907080024",
-        "edition": 491706,
-        "editionDate": "20260706"
+        "source": "alta",
+        "mode": "text"
       },
       "19ps1953": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202001090002",
-        "edition": 486432,
-        "editionDate": "20260301"
+        "source": "alta",
+        "mode": "text"
       },
       "19ps1956": {
-        "source": "pravo",
-        "mode": "amendments",
-        "publication": "0001202001090015",
-        "edition": 491705,
-        "editionDate": "20260706"
+        "source": "alta",
+        "mode": "text"
       },
       "19ps1957": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202001100009",
-        "edition": 491704,
-        "editionDate": "20260706"
+        "source": "alta",
+        "mode": "text"
       },
       "19ps1958": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202001100001",
-        "edition": 491703,
-        "editionDate": "20260706"
+        "source": "alta",
+        "mode": "text"
       },
       "20ps2099": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202012180005",
-        "edition": 493642,
-        "editionDate": "20260901"
+        "source": "alta",
+        "mode": "text"
       },
       "21ps0841": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202106020026",
-        "edition": 474360,
-        "editionDate": "20250901"
+        "source": "alta",
+        "mode": "text"
       },
       "22ps2173": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202211300039",
-        "edition": 479460,
-        "editionDate": "20250913"
+        "source": "alta",
+        "mode": "text"
       },
       "23ps0870": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202306010038",
-        "edition": 499020,
-        "editionDate": "20261201"
+        "source": "alta",
+        "mode": "text"
       },
       "23ps0885": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202306010039",
-        "edition": 464230,
-        "editionDate": "20250301"
+        "source": "alta",
+        "mode": "text"
       },
       "23ps0886": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202306010037",
-        "edition": 491702,
-        "editionDate": "20260706"
+        "source": "alta",
+        "mode": "text"
       },
       "23ps0887": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202306010033",
-        "edition": 486417,
-        "editionDate": "20260301"
+        "source": "alta",
+        "mode": "text"
+      },
+      "23ps0894": {
+        "source": "alta",
+        "mode": "text"
       },
       "23ps1084": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202307030036",
-        "edition": 430395,
-        "editionDate": "20230630"
+        "source": "alta",
+        "mode": "text"
       },
       "23ps1929": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202311170027",
-        "edition": 496759,
-        "editionDate": "20260831"
+        "source": "alta",
+        "mode": "text"
       },
       "23ps2028": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202311300055",
-        "edition": 486414,
-        "editionDate": "20260301"
+        "source": "alta",
+        "mode": "text"
       },
       "23ps2261": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202312270071",
-        "edition": 475634,
-        "editionDate": "20250630"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps0218": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202403010027",
-        "edition": 449328,
-        "editionDate": "20240228"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps0373": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202403270019",
-        "edition": 496758,
-        "editionDate": "20260831"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps0582": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202405060019",
-        "edition": 496756,
-        "editionDate": "20260831"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps0585": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202405150036",
-        "edition": 496755,
-        "editionDate": "20260831"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps0620": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202405240051",
-        "edition": 496754,
-        "editionDate": "20260831"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps0645": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202405240046",
-        "edition": 486410,
-        "editionDate": "20260301"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps0674": {
-        "source": "pravo",
-        "mode": "amendments",
-        "publication": "0001202405310046",
-        "edition": 501455,
-        "editionDate": "20261130"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps0675": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202405310045",
-        "edition": 501041,
-        "editionDate": "20261201"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps0676": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202405310031",
-        "edition": 486408,
-        "editionDate": "20260301"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps0677": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202405310030",
-        "edition": 486407,
-        "editionDate": "20260301"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps0678": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202405310038",
-        "edition": 488521,
-        "editionDate": "20260301"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps0744": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202405310134",
-        "edition": 483048,
-        "editionDate": "20260201"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps0867": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202406280024",
-        "edition": 496752,
-        "editionDate": "20260831"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps1424": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202410250063",
-        "edition": 496750,
-        "editionDate": "20260831"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps1681": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202411300053",
-        "edition": 492824,
-        "editionDate": "20260901"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps1682": {
         "source": "pravo",
@@ -19502,137 +19516,80 @@
         "editionDate": "20260818"
       },
       "24ps1683": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202411300044",
-        "edition": 498416,
-        "editionDate": "20261023"
+        "source": "alta",
+        "mode": "text"
       },
       "25ps0202": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202502240011",
-        "edition": 496749,
-        "editionDate": "20260831"
+        "source": "alta",
+        "mode": "text"
       },
       "25ps0811": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202505310018",
-        "edition": 483044,
-        "editionDate": "20251122"
+        "source": "alta",
+        "mode": "text"
       },
       "25ps0818": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202505310035",
-        "edition": 496303,
-        "editionDate": "20260814"
+        "source": "alta",
+        "mode": "text"
       },
       "25ps0819": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202505310037",
-        "edition": 496782,
-        "editionDate": "20260901"
+        "source": "alta",
+        "mode": "text"
       },
       "25ps0820": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202505310032",
-        "edition": 496302,
-        "editionDate": "20260814"
+        "source": "alta",
+        "mode": "text"
       },
       "25ps1458": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202509230032",
-        "edition": 496747,
-        "editionDate": "20260831"
+        "source": "alta",
+        "mode": "text"
       },
       "25ps1462": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202509260026",
-        "edition": 501033,
-        "editionDate": "20261201"
+        "source": "alta",
+        "mode": "text"
       },
       "25ps1823": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202511190031",
-        "edition": 496699,
-        "editionDate": "20260829"
+        "source": "alta",
+        "mode": "text"
       },
       "25ps1954": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202511290036",
-        "edition": 501384,
-        "editionDate": "20261201"
+        "source": "alta",
+        "mode": "text"
       },
       "25ps2189": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202512300115",
-        "edition": 486152,
-        "editionDate": "20251229"
+        "source": "alta",
+        "mode": "text"
       },
       "26ps0075": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202602030026",
-        "edition": 487247,
-        "editionDate": "20260301"
+        "source": "alta",
+        "mode": "text"
       },
       "26ps0682": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202606020069",
-        "edition": 492791,
-        "editionDate": "20260901"
+        "source": "alta",
+        "mode": "text"
       },
       "26ps1347": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202610150029",
-        "edition": 498061,
-        "editionDate": "20261014"
+        "source": "alta",
+        "mode": "text"
       },
       "26ps1374": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202610230044",
-        "edition": 498383,
-        "editionDate": "20270301"
+        "source": "alta",
+        "mode": "text"
       },
       "26ps1587": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202611270024",
-        "edition": 500957,
-        "editionDate": "20261201"
+        "source": "alta",
+        "mode": "text"
       },
       "26ps1597": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202611270034",
-        "edition": 500916,
-        "editionDate": "20261201"
+        "source": "alta",
+        "mode": "text"
       },
       "26ps1627": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202611300123",
-        "edition": 501099,
-        "editionDate": "20270301"
+        "source": "alta",
+        "mode": "text"
       },
       "26ps1629": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202611300116",
-        "edition": 501097,
-        "editionDate": "20261130"
+        "source": "alta",
+        "mode": "text"
       },
       "26ps1630": {
         "source": "pravo",
@@ -19642,18 +19599,12 @@
         "editionDate": "20270301"
       },
       "26ps1631": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202611300127",
-        "edition": 501095,
-        "editionDate": "20270301"
+        "source": "alta",
+        "mode": "text"
       },
       "26ps1632": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202611300114",
-        "edition": 501094,
-        "editionDate": "20261130"
+        "source": "alta",
+        "mode": "text"
       },
       "26ps1633": {
         "source": "pravo",
@@ -19663,11 +19614,8 @@
         "editionDate": "20270301"
       },
       "26ps1634": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202611300125",
-        "edition": 501092,
-        "editionDate": "20270301"
+        "source": "alta",
+        "mode": "text"
       },
       "26ps1646": {
         "source": "pravo",
@@ -19678,35 +19626,36 @@
       }
     },
     "sourceCounts": {
-      "pravo": 58
+      "alta": 56,
+      "pravo": 4
     },
     "totalGroups": 57,
     "futureTotal": 115,
     "futureBound": 115,
-    "futureMatched": 90,
+    "futureMatched": 86,
     "checkedAt": "2026-12-16",
     "attemptedAt": "2026-12-24",
-    "documentsRead": 58,
+    "documentsRead": 60,
     "documentsTotal": 60,
     "rules": 225,
     "groups": 57,
-    "matched": 212,
+    "matched": 209,
     "history": {},
     "warnings": {
-      "Медицинские изделия": [
-        "ПП РФ № 894, п. 28 · Текст постановления недоступен. Срок требует сверки.",
-        "ПП РФ № 894, п. 3 · Текст постановления недоступен. Срок требует сверки."
+      "Радиоэлектроника": [
+        "ПП РФ № 1954, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
       ],
-      "Табак · сигареты и папиросы": [
-        "ПП РФ № 224, п. 5 · Текст постановления недоступен. Срок требует сверки."
+      "Многоразовые электронные испарители": [
+        "ПП РФ № 1954, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 1954, п. 2 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
       ],
-      "Табачная продукция · другие виды": [
-        "ПП РФ № 224, п. 9 · Текст постановления недоступен. Срок требует сверки.",
-        "ПП РФ № 224, п. 6(1) · Текст постановления недоступен. Срок требует сверки."
+      "Корма для животных": [
+        "ПП РФ № 674, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 674, п. 88 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
       ],
-      "Жидкости для электронных сигарет": [
-        "ПП РФ № 224, п. 9 · Текст постановления недоступен. Срок требует сверки.",
-        "ПП РФ № 224, п. 10 · Текст постановления недоступен. Срок требует сверки."
+      "Антисептики и дезсредства": [
+        "ПП РФ № 870, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 870, п. 28 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
       ]
     },
     "openActs": {},
@@ -19730,16 +19679,29 @@
     },
     "webinars": {
       "checkedAt": "2026-12-24",
-      "available": true
+      "available": true,
+      "mode": "snapshot"
     },
     "videos": {
       "checkedAt": "2026-12-24",
-      "available": true
+      "available": true,
+      "mode": "snapshot"
     },
     "federal": {
       "checkedAt": "2026-12-21",
       "available": false,
       "attemptedAt": "2026-12-24"
+    },
+    "operator": {
+      "available": true,
+      "checkedAt": "2026-12-24",
+      "mode": "snapshot",
+      "attemptedAt": "2026-12-24"
+    },
+    "info": {
+      "checkedAt": "2026-12-24",
+      "available": true,
+      "mode": "snapshot"
     }
   },
   "knowledgeNews": {
@@ -19748,34 +19710,52 @@
     "available": true,
     "seen": {
       "8c41f87e3f487679a0c5": "2026-12-21T12:25:19+03:00",
+      "afe5d0bcd2e00b690767": "2026-12-23T15:41:41+03:00",
       "06ca5628daa949400138": "2026-12-22T09:38:49+03:00",
       "65cebe485318942bb052": "2026-12-21T08:41:00+03:00",
       "24f1377d5a23de92d04c": "2026-12-21T12:02:58+03:00",
+      "7a1393c3faccf8958b01": "2026-12-23T15:31:43+03:00",
+      "fa6a058b38d7c8e27d6d": "2026-12-23T14:34:06+03:00",
       "5c9096d6faa74f73dbca": "2026-12-21T15:16:59+03:00",
       "4a512b11d29a3e062787": "2026-12-21T13:28:13+03:00",
       "4f9b995e10308d621a84": "2026-12-22T13:35:28+03:00",
       "3d495732a65baeeab272": "2026-12-21T12:13:19+03:00",
+      "8bf42d701a8b2d3f5a31": "2026-12-23T14:08:30+03:00",
       "1553cb80395fd0ce378b": "2026-12-21T08:55:45+03:00",
+      "39c0105a880770cebd53": "2026-12-23T14:38:29+03:00",
       "af61a79039b18065d88e": "2026-12-21T12:58:43+03:00",
       "f6d957823a42c0e4fdc9": "2026-12-22T14:45:31+03:00",
       "b4c3ef6f9b2242b72e9c": "2026-12-21T12:32:21+03:00",
       "3ca8daec89ee2025ba0e": "2026-12-21T11:56:41+03:00",
       "d044e9371e2b65bf82da": "2026-12-21T13:35:25+03:00",
       "3639f67f5e31172539d9": "2026-12-21T13:22:08+03:00",
+      "8e1d7b5c2b8198bc5015": "2026-12-23T13:50:10+03:00",
       "9dab6017f6076e61392d": "2026-12-21T09:37:19+03:00",
       "c166426cf820f9cc321e": "2026-12-21T12:52:04+03:00",
       "a6b8d07e6c412eab8e9a": "2026-12-21T08:49:14+03:00",
       "a5e00992b08859ff258c": "2026-12-21T09:06:38+03:00",
       "6bce39ff7ea46ba90e8b": "2026-12-21T08:30:38+03:00",
+      "da9a82e4871adf1020b4": "2026-12-23T15:11:55+03:00",
+      "f5d08f460676401cf3b6": "2026-12-23T15:54:00+03:00",
+      "c5ac5ac29dcc5b6825f7": "2026-12-23T15:24:10+03:00",
+      "462c740676eeff787707": "2026-12-23T16:38:45+03:00",
       "ad1f757ea7ed4d462fe2": "2026-12-21T13:16:51+03:00",
+      "028cb2b49acecc487f69": "2026-12-23T14:52:19+03:00",
+      "e9926ebcb90bd9377934": "2026-12-23T15:48:13+03:00",
+      "c29ca59f26f8ffd7bf70": "2026-12-23T15:13:27+03:00",
       "38abf4cc6d1f4f72a243": "2026-12-21T12:15:47+03:00",
       "35ddee4f0aa39b4e9f5b": "2026-12-21T13:24:31+03:00",
       "e636c25835481e182f53": "2026-12-21T12:06:53+03:00",
       "a4d37ad6f6f608f6df0e": "2026-12-21T14:33:33+03:00",
       "888c9daf94a2d92e9df9": "2026-12-21T14:44:39+03:00",
+      "0d78824862ab9eba98a3": "2026-12-23T13:39:22+03:00",
+      "cf5f6677b652eca4cdb9": "2026-12-23T11:21:59+03:00",
       "ea25059bf3ad1ba26cc4": "2026-12-21T09:31:30+03:00",
+      "12992b276fd752814285": "2026-12-23T10:54:16+03:00",
+      "e20f614714d3691d01e5": "2026-12-23T15:56:22+03:00",
       "26bc22677b8d5da9092a": "2026-12-21T15:33:35+03:00",
       "0c4cd0f7af097063fe78": "2026-12-22T11:44:07+03:00",
+      "0e84bfbe3d539388774a": "2026-12-23T11:32:39+03:00",
       "4f548161e9c846dd0544": "2026-12-22T11:06:03+03:00",
       "83dec40bacda7be30829": "2026-12-22T08:18:21+03:00",
       "cb277bd5b2fba82c7365": "2026-12-21T17:05:13+03:00",
@@ -19786,8 +19766,10 @@
       "1c14c49dd6033efccb3f": "2026-12-22T11:07:22+03:00",
       "f293927580d7ac898bc7": "2026-12-22T10:59:52+03:00",
       "60d2be8099e3bf939c9a": "2026-12-22T11:42:06+03:00",
+      "0a7b714b25030abf8b2c": "2026-12-23T11:33:18+03:00",
       "ec0fdd3bbc9cc336dc26": "2026-12-22T11:05:49+03:00",
       "ccfec1da3ba2edd256d9": "2026-12-21T17:18:18+03:00",
+      "c64904c089fa00d686e6": "2026-12-23T11:25:22+03:00",
       "7c45f4c10b710f0a723e": "2026-12-21T11:59:49+03:00",
       "d8aaa2699c36c502872e": "2026-12-21T09:10:42+03:00",
       "b6bd00d64633542418ce": "2026-12-22T11:04:21+03:00",
@@ -19799,27 +19781,35 @@
       "08ffb909dca69b927a2c": "2026-12-21T08:05:08+03:00",
       "707c5cf711a9bcc5ac5f": "2026-12-21T17:10:55+03:00",
       "12cc82700624b7d4db22": "2026-12-21T08:52:12+03:00",
+      "65da4e9d52b8c38461ce": "2026-12-23T11:28:13+03:00",
       "c2e71235f030c13ad38e": "2026-12-21T08:02:50+03:00",
       "bd88c94005ad9da0c713": "2026-12-23T09:46:47+03:00",
       "6d9f38618b56a1c1ae7e": "2026-12-21T11:54:27+03:00",
       "3e27ce22c624b91c4188": "2026-12-21T17:18:55+03:00",
       "c6af7c389273a50b7e37": "2026-12-21T08:51:01+03:00",
+      "feb12b208abe32ed7d9b": "2026-12-23T11:27:54+03:00",
       "bc2c2d526389fcc38f28": "2026-12-21T11:40:22+03:00",
       "77826f28259a6683aacf": "2026-12-21T11:27:52+03:00",
       "4ca7b7071c64d0ba34de": "2026-12-22T08:08:51+03:00",
+      "62a39c5d689ecf372e11": "2026-12-23T10:49:29+03:00",
       "05c7e7ca2523341e5732": "2026-12-21T17:18:44+03:00",
       "a3808c211f1eaf9139e8": "2026-12-21T08:50:00+03:00",
+      "8346fe5a9d55ac6a346f": "2026-12-23T11:29:18+03:00",
       "5aa869101573f5335347": "2026-12-21T15:56:20+03:00",
       "38e2783330077f1d419e": "2026-12-21T11:49:39+03:00",
       "65ab28785f1e9c37c729": "2026-12-21T17:09:56+03:00",
       "864fb921a93990f16953": "2026-12-21T08:49:00+03:00",
+      "c8779a943e3440f2e844": "2026-12-23T11:28:59+03:00",
       "25aef51decc0dcaa5f04": "2026-12-22T08:30:08+03:00",
       "0b7be50f6fe5cc02f69a": "2026-12-21T08:45:13+03:00",
+      "f181f59e8bcc0da08c1e": "2026-12-23T11:28:34+03:00",
       "b02eb4c06526dec06430": "2026-12-21T15:59:03+03:00",
+      "13c55a0e853c5c951868": "2026-12-23T11:24:30+03:00",
       "79160666f7772b478af7": "2026-12-21T08:42:46+03:00",
       "46c35a00951dd12d3441": "2026-12-21T17:18:07+03:00",
       "ffa89298b3487772680a": "2026-12-21T08:02:16+03:00",
       "b011fc929f1083872f45": "2026-12-21T12:01:23+03:00",
+      "10c622dc0eed758ebb1e": "2026-12-23T10:49:49+03:00",
       "ac55716782ef4d9d3806": "2026-12-21T15:32:11+03:00",
       "989f033a7e2c721a58aa": "2026-12-21T17:17:31+03:00",
       "89666cb51bd7f092e418": "2026-12-21T08:38:57+03:00",
@@ -19827,24 +19817,29 @@
       "1647ed7d24b3cbc4e620": "2026-12-21T15:36:03+03:00",
       "8c10b89de77d691a36bf": "2026-12-22T08:00:43+03:00",
       "ed39ecbb44bd39d98780": "2026-12-21T08:35:34+03:00",
+      "e559e3571fa7052353ba": "2026-12-23T11:31:02+03:00",
       "a74adb5830fe49800211": "2026-12-23T10:05:48+03:00",
       "314900228eec596cd4d7": "2026-12-21T08:01:55+03:00",
       "92f07ea0771c0ea7ebae": "2026-12-23T09:55:26+03:00",
       "00724988f5a3adab5518": "2026-12-21T12:03:56+03:00",
       "2d631a5a05f643b17596": "2026-12-21T08:32:47+03:00",
+      "00f1335f537ed8939109": "2026-12-23T11:37:17+03:00",
       "067f2870c71c0d503274": "2026-12-21T09:46:06+03:00",
       "fe80ada1d1f68d8c59d1": "2026-12-21T09:38:58+03:00",
       "db41bcfed4264d5070d5": "2026-12-21T17:16:08+03:00",
       "8581e2aaf0397ac88e03": "2026-12-21T08:29:51+03:00",
+      "bdbca56d7de2f027290d": "2026-12-23T11:30:44+03:00",
       "97fe384fc2fe46107432": "2026-12-23T10:06:19+03:00",
       "c7a568c9d5c60519dab2": "2026-12-21T10:04:04+03:00",
       "75a03e79730c270db782": "2026-12-23T09:56:05+03:00",
       "297c48923dfe12001418": "2026-12-21T08:27:29+03:00",
       "22862589b3fa2073f249": "2026-12-21T15:41:14+03:00",
+      "cd5aae8e7fbfb01b467f": "2026-12-23T11:33:40+03:00",
       "ab93a3f280711a11b48b": "2026-12-22T08:25:28+03:00",
       "7828d3b03278f98b55e9": "2026-12-22T11:41:47+03:00",
       "8cf242820adbcc87acbf": "2026-12-22T10:06:59+03:00",
       "445784beb485322899bf": "2026-12-21T11:05:30+03:00",
+      "104819e655bd86a0e7b6": "2026-12-23T11:27:06+03:00",
       "80dfad99ab5b95a21524": "2026-12-22T11:44:23+03:00",
       "4f97b86c6294717a27a4": "2026-12-22T08:28:12+03:00",
       "f364f93b1406f56e04be": "2026-12-22T11:07:10+03:00",
@@ -19855,7 +19850,9 @@
       "9fa1cdbc184ffb89c9aa": "2026-12-21T15:53:29+03:00",
       "8b24d609a8247130290e": "2026-12-22T08:37:23+03:00",
       "48b1d29d173968a3e1ee": "2026-12-23T09:23:02+03:00",
+      "e6f7100e93c4eb02c987": "2026-12-23T10:43:45+03:00",
       "031bbe558fbc0077a2e9": "2026-12-21T11:31:27+03:00",
+      "3871659e03495f14f0a9": "2026-12-23T11:37:00+03:00",
       "c052d90500f04f21c4ce": "2026-12-23T10:03:35+03:00",
       "ec4c0fefb80fab6c896d": "2026-12-21T11:34:38+03:00",
       "26add756d6bcff89f076": "2026-12-23T10:40:37+03:00",
@@ -19863,35 +19860,44 @@
       "a517a31b2d20d206fe1f": "2026-12-21T09:20:28+03:00",
       "74f8d927389b842e19bf": "2026-12-21T15:20:25+03:00",
       "a9729f7cbc72158d0e56": "2026-12-21T16:21:37+03:00",
+      "f4067deae3e4bba559ae": "2026-12-23T11:36:20+03:00",
       "2cd603fe836b4a8feaf0": "2026-12-21T15:51:16+03:00",
       "cabfcd7dfdaf44abf1f4": "2026-12-23T10:32:31+03:00",
       "ab29ede4b019fa4e2d7b": "2026-12-23T10:09:40+03:00",
       "ff3e95522a2aab213d43": "2026-12-22T07:59:38+03:00",
       "faf4c3ad0b679fe701aa": "2026-12-21T08:14:01+03:00",
+      "7ddfaa5bfe6ebf2377fb": "2026-12-23T11:34:25+03:00",
       "4539aef055e636470b3f": "2026-12-21T15:45:12+03:00",
       "42f3af21c38922bbb19c": "2026-12-22T08:04:15+03:00",
       "75b68a3255cccfeff73a": "2026-12-22T11:42:49+03:00",
       "9cceb129dfbe3a8fdd70": "2026-12-22T11:38:24+03:00",
       "2c5798739336aefaeb7a": "2026-12-21T11:03:37+03:00",
+      "74dc1f8b4c48c3996e16": "2026-12-23T11:37:32+03:00",
       "8df8ed91ea8177f5e496": "2026-12-21T15:49:57+03:00",
       "0548dacda97699d916fc": "2026-12-21T11:04:23+03:00",
+      "e27b786aa376f61c2696": "2026-12-23T11:39:22+03:00",
       "a8a840c2c510a4f11d60": "2026-12-21T17:19:09+03:00",
       "787fbbb88e0950c88d6e": "2026-12-21T11:50:51+03:00",
       "0976c07b05359bdb9b62": "2026-12-21T11:03:11+03:00",
+      "63abdc2dc172b18ca59e": "2026-12-23T11:34:53+03:00",
       "af83afd646a7216d0c4e": "2026-12-22T11:03:50+03:00",
       "ff151a0fb4235353c7c6": "2026-12-22T11:40:17+03:00",
       "46bcfe4731fd6c9483ae": "2026-12-21T15:48:16+03:00",
       "b77d4da7ccff88f44700": "2026-12-23T09:28:43+03:00",
+      "f5511c7f8315d91f4271": "2026-12-23T10:44:38+03:00",
       "5c66cf6819ed5837ab28": "2026-12-21T16:17:02+03:00",
       "7ce43c5797a7a767f791": "2026-12-21T13:19:00+03:00",
+      "95ca85969611a44e3c1d": "2026-12-23T11:34:05+03:00",
       "f35e05ba0e82603ab013": "2026-12-21T15:42:17+03:00",
       "a38c3a83e1e18ba91f59": "2026-12-22T08:27:01+03:00",
+      "9064af4ebc7a09e297f4": "2026-12-23T11:39:00+03:00",
       "cc722162b3cd24b057a1": "2026-12-21T17:20:09+03:00",
       "9c78cd5e853cb090d0b1": "2026-12-22T11:04:41+03:00",
       "188ecc9429639d198641": "2026-12-22T11:43:13+03:00",
       "475b9866c2d748fd1fc8": "2026-12-21T11:51:59+03:00",
       "d75c77e907e2795f4a8b": "2026-12-21T11:02:02+03:00",
       "0608a26df2f2698a122c": "2026-12-21T11:01:40+03:00",
+      "b48d6516d239789d0e85": "2026-12-23T11:39:40+03:00",
       "59421f29e563eeab74ef": "2026-12-21T17:19:03+03:00",
       "3ce135b1566056771907": "2026-12-21T11:52:55+03:00",
       "3a4e6368a44e5c3906c9": "2026-12-22T08:34:44+03:00",
@@ -19901,64 +19907,35 @@
       "aec2e210d34f51908756": "2026-12-21T11:36:38+03:00",
       "18347653673d3f48aa8f": "2026-12-22T11:45:05+03:00",
       "e551b1cbb40d0f8830a0": "2026-12-21T13:25:43+03:00",
+      "d066bf59e1e03c9df544": "2026-12-23T15:49:34+03:00",
+      "f2fd5b734ce2c48865cd": "2026-12-23T15:52:42+03:00",
       "239b2f2fd075c58c9a93": "2026-12-22T08:36:25+03:00",
       "54576f0933ad8d485a53": "2026-12-22T08:32:08+03:00",
+      "63a28238a2aa24c8ddbf": "2026-12-23T10:45:13+03:00",
       "2e764547c76c85b00259": "2026-12-21T15:25:42+03:00",
+      "5ec710d8540bb9a165b4": "2026-12-23T15:43:03+03:00",
+      "d1389e4aa9a9bb0ebf25": "2026-12-23T15:59:06+03:00",
       "250090c7d0cedfd4cf57": "2026-12-21T11:24:01+03:00",
       "e786b3f0b6498120939a": "2026-12-22T16:39:11+03:00",
       "c441f1467f6a5acb3c6b": "2026-12-21T10:25:44+03:00",
       "2a673c514180f4b2c7e9": "2026-12-22T16:38:04+03:00",
-      "afe5d0bcd2e00b690767": "2026-12-23T15:41:41+03:00",
-      "7a1393c3faccf8958b01": "2026-12-23T15:31:43+03:00",
-      "fa6a058b38d7c8e27d6d": "2026-12-23T14:34:06+03:00",
-      "f12122f8c376e1146c0c": "2026-12-23T15:57:51+03:00",
-      "8bf42d701a8b2d3f5a31": "2026-12-23T14:08:30+03:00",
-      "39c0105a880770cebd53": "2026-12-23T14:38:29+03:00",
-      "8e1d7b5c2b8198bc5015": "2026-12-23T13:50:10+03:00",
-      "da9a82e4871adf1020b4": "2026-12-23T15:11:55+03:00",
-      "f5d08f460676401cf3b6": "2026-12-23T15:54:00+03:00",
-      "c5ac5ac29dcc5b6825f7": "2026-12-23T15:24:10+03:00",
-      "462c740676eeff787707": "2026-12-23T16:38:45+03:00",
-      "028cb2b49acecc487f69": "2026-12-23T14:52:19+03:00",
-      "e9926ebcb90bd9377934": "2026-12-23T15:48:13+03:00",
-      "c29ca59f26f8ffd7bf70": "2026-12-23T15:13:27+03:00",
-      "0d78824862ab9eba98a3": "2026-12-23T13:39:22+03:00",
-      "cf5f6677b652eca4cdb9": "2026-12-23T11:21:59+03:00",
-      "12992b276fd752814285": "2026-12-23T10:54:16+03:00",
-      "aac7b76ced5bcaddff25": "2026-12-23T14:32:59+03:00",
-      "e20f614714d3691d01e5": "2026-12-23T15:56:22+03:00",
-      "0e84bfbe3d539388774a": "2026-12-23T11:32:39+03:00",
-      "0a7b714b25030abf8b2c": "2026-12-23T11:33:18+03:00",
-      "c64904c089fa00d686e6": "2026-12-23T11:25:22+03:00",
-      "65da4e9d52b8c38461ce": "2026-12-23T11:28:13+03:00",
-      "feb12b208abe32ed7d9b": "2026-12-23T11:27:54+03:00",
-      "62a39c5d689ecf372e11": "2026-12-23T10:49:29+03:00",
-      "8346fe5a9d55ac6a346f": "2026-12-23T11:29:18+03:00",
-      "c8779a943e3440f2e844": "2026-12-23T11:28:59+03:00",
-      "f181f59e8bcc0da08c1e": "2026-12-23T11:28:34+03:00",
-      "13c55a0e853c5c951868": "2026-12-23T11:24:30+03:00",
-      "10c622dc0eed758ebb1e": "2026-12-23T10:49:49+03:00",
-      "e559e3571fa7052353ba": "2026-12-23T11:31:02+03:00",
-      "00f1335f537ed8939109": "2026-12-23T11:37:17+03:00",
-      "bdbca56d7de2f027290d": "2026-12-23T11:30:44+03:00",
-      "cd5aae8e7fbfb01b467f": "2026-12-23T11:33:40+03:00",
-      "104819e655bd86a0e7b6": "2026-12-23T11:27:06+03:00",
-      "e6f7100e93c4eb02c987": "2026-12-23T10:43:45+03:00",
-      "3871659e03495f14f0a9": "2026-12-23T11:37:00+03:00",
-      "f4067deae3e4bba559ae": "2026-12-23T11:36:20+03:00",
-      "7ddfaa5bfe6ebf2377fb": "2026-12-23T11:34:25+03:00",
-      "74dc1f8b4c48c3996e16": "2026-12-23T11:37:32+03:00",
-      "e27b786aa376f61c2696": "2026-12-23T11:39:22+03:00",
-      "63abdc2dc172b18ca59e": "2026-12-23T11:34:53+03:00",
-      "f5511c7f8315d91f4271": "2026-12-23T10:44:38+03:00",
-      "95ca85969611a44e3c1d": "2026-12-23T11:34:05+03:00",
-      "9064af4ebc7a09e297f4": "2026-12-23T11:39:00+03:00",
-      "b48d6516d239789d0e85": "2026-12-23T11:39:40+03:00",
-      "d066bf59e1e03c9df544": "2026-12-23T15:49:34+03:00",
-      "f2fd5b734ce2c48865cd": "2026-12-23T15:52:42+03:00",
-      "63a28238a2aa24c8ddbf": "2026-12-23T10:45:13+03:00",
-      "5ec710d8540bb9a165b4": "2026-12-23T15:43:03+03:00",
-      "d1389e4aa9a9bb0ebf25": "2026-12-23T15:59:06+03:00"
+      "10977fa94b84815850e4": "2026-12-24T15:50:16+03:00",
+      "47426b54d7e35d9e682f": "2026-12-24T15:45:48+03:00",
+      "f12122f8c376e1146c0c": "2026-12-24T09:21:10+03:00",
+      "bd13fcc8ba0b265e2ca9": "2026-12-24T16:01:06+03:00",
+      "7fbbbec653c5593bafe0": "2026-12-24T15:39:24+03:00",
+      "d3c501ebc26b365655e8": "2026-12-24T13:18:51+03:00",
+      "49b80cde8aad3d270002": "2026-12-24T15:30:39+03:00",
+      "957766210d74c0043c9d": "2026-12-24T10:01:15+03:00",
+      "e416e539fe347883a591": "2026-12-24T13:14:46+03:00",
+      "7c16585cf1a17c63cfb5": "2026-12-24T10:18:48+03:00",
+      "fb32cdaef8f512d9b1b2": "2026-12-24T09:34:48+03:00",
+      "ca6c13db788eb531260e": "2026-12-24T16:28:21+03:00",
+      "8a1729bff8c96dd8ac52": "2026-12-24T09:31:25+03:00",
+      "aac7b76ced5bcaddff25": "2026-12-24T16:57:12+03:00",
+      "1f225e9135a049e1c677": "2026-12-24T16:51:49+03:00",
+      "93b47ead5fbc46365661": "2026-12-24T12:19:34+03:00",
+      "c18a868b4b64759dd3fd": "2026-12-24T12:20:01+03:00"
     },
     "retry": {}
   }
