@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 43,
+  "revision": 44,
   "checkedAt": "2026-12-25",
   "calendarAsOf": "2026-12-25",
   "news": [
@@ -18,6 +18,31 @@
       "topic": "Практика"
     },
     {
+      "id": "crpt-kb-f2857e10aaa7806795e7",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Сроки и этапы маркировки молочной продукции (Молочная продукция)",
+      "body": "В соответствии с ПП РФ от 15 декабря 2020 г. №2099 : с 20 января 2021 г. — старт добровольного периода маркировки молочной продукции; с 1 июня 2021 г. — маркировка становится обязательной для категорий «мороженое» (за исключением мороженого без молочного жира и/или молочного белка) и…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/molochnaya-produkciya/kogda-nachnetsya-obyazatelnaya-markirovka-molochnoy-produktsii-sroki-i-etapy-markirovki-moloka",
+      "sourceModified": "2026-12-25T11:07:23+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Товарные группы"
+    },
+    {
+      "id": "crpt-kb-eeca34b264b6c4ac94d1",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "В каких случаях производить вывод товара из оборота? (Электронные системы доставки никотина)",
+      "body": "В соответствии с ППРФ от 28.11.2025 № 1954 вывод из оборота радиоэлектронной продукции должен производиться в следующих случаях : реализация (продажа) или иная передача маркированных товаров физическому лицу для личного потребления на основании договоров, предусматривающих переход права…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronnaya-produkciya-elektronnye-sistemy-dostavki-nikotina/v-kakikh-sluchayakh-proizvodit-vyvod-tovara-iz-oborota-elektronnye-sistemy-dostavki-nikotina",
+      "sourceModified": "2026-12-25T13:50:39+03:00",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
       "id": "crpt-kb-d9ec4d0ba26420de5caf",
       "published": "2026-12-25",
       "kind": "База знаний ЦРПТ",
@@ -29,6 +54,46 @@
       "indexedChange": "2026-12-25",
       "addedAt": "2026-12-25",
       "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-d419ec5fdd79592990cd",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как вывести вакцину от COVID-19, если она испорчена, разбита или истек срок годности, по схеме 552 с типом 13 или схемам 541 (передача на уничтожение) и 542 (уничтожение)?",
+      "body": "Если вакцина от COVID-19 испорчена, разбита, то произвести вывод из оборота можно как через списание препарата по схеме 552 (вывод из оборота по различным причинам) с типом 13 – \"списание без передачи на уничтожение\", так и по схемам 541 (передача на уничтожение) и 542 (уничтожение).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/kak-vyvesti-vaktsinu-ot-covid-19-esli-ona-isporchena-razbita-ili-istek-srok-godnosti",
+      "sourceModified": "2026-12-25T09:11:22+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Товарные группы",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-cafb5c486a0b974a8f5c",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "После завершения этапа окончательной упаковки (после 10311 схемы) препараты перемещаются на другой карантинный склад. Как это отразить в системе маркировки Честный знак для лекарственных препаратов?",
+      "body": "В системе маркировки Честный знак для лекарственных препаратов, находящихся в статусе \"Ожидает выпуска\" (marked), доступно перемещение между различными местами деятельности организации.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vvod-v-obolot-mdlp/posle-zaversheniya-etapa-okonchatelnoy-upakovki-posle-10311-skhemy-preparaty-peremeshchayutsya-na-drugoy-karantinnyy-sklad-kak-eto-otrazit-v-sisteme-markirovki-chestnyy-znak-dlya-lekarstvennykh-preparatov",
+      "sourceModified": "2026-12-25T15:26:56+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Товарные группы",
+      "series": "МДЛП · Инструкции по работе с лекарствами"
+    },
+    {
+      "id": "crpt-kb-bc2e3a15601be2b06138",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Для чего нужна вкладка «Оценка производителей» в разделе «Документы от Оператора»?",
+      "body": "В разделе «Документы от Оператора» добавлена вкладка «Оценка производителей».",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/obschie-voprosy-gis/dlya-chego-nuzhna-vkladka-otsenka-proizvoditeley-v-razdele-dokumenty-ot-operatora-",
+      "sourceModified": "2026-12-25T15:10:27+03:00",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
     },
     {
       "id": "crpt-kb-bac1dba439e193730044",
@@ -55,6 +120,34 @@
       "indexedChange": "2026-12-25",
       "addedAt": "2026-12-25",
       "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-b8934c547fae53c02973",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что такое УКЭП и как ее получить",
+      "body": "УКЭП — усиленная квалифицированная электронная подпись.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/fast_start/start/ukep-usilennaya-kvalifitsirovannaya-elektronnaya-podpis-dlya-chego-nuzhna-gde-poluchit",
+      "sourceModified": "2026-12-25T12:13:21+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-b3264f06e66c5bfbbf4e",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что можно делать с разукомплектованной упаковкой?",
+      "body": "В системе маркировки Честный знак для лекарственных препаратов запрещено движение разукомплектованной потребительской упаковки между Участниками оборота.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/chto-mozhno-delat-s-razukomplektovannoy-upakovkoy",
+      "sourceModified": "2026-12-25T10:35:19+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-16",
+      "changedAt": "2026-12-25",
+      "topic": "Практика",
+      "series": "МДЛП · Оборот лекарств"
     },
     {
       "id": "crpt-kb-a2a25024c1e644367ab2",
@@ -96,6 +189,19 @@
       "topic": "Практика"
     },
     {
+      "id": "crpt-kb-708a4262536e64f3057e",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Дальнейшие действия после регистрации для розничных и оптовых участников (Радиоэлектроника)",
+      "body": "Для начала работы участникам оптовой и розничной торговли необходимо зарегистрироваться и заполнить данные в личном кабинете (ЛК) системы маркировки «Честный Знак».",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronika/dalneyshie-deystviya-posle-registratsii-dlya-roznichnykh-i-optovykh-uchastnikov-radioelektronika",
+      "sourceModified": "2026-12-25T09:23:56+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
       "id": "crpt-kb-67fd8bb8770f078e18c3",
       "published": "2026-12-25",
       "kind": "База знаний ЦРПТ",
@@ -107,6 +213,62 @@
       "indexedChange": "2026-12-25",
       "addedAt": "2026-12-25",
       "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-5cc4952a15a4e6d741ea",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "ЛП используются для обучения, каким образом осуществляется регистрация сведений в системе маркировки Честный знак для лекарственных препаратов?",
+      "body": "Для лекарственных препаратов (ЛП), используемых для обучения, регистрация сведений о передаче ЛП между юридическими лицами в системе маркировки Честный знак для лекарственных препаратов осуществляется при наличии лицензий.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/lp-ispolzuyutsya-dlya-obucheniya-kakim-obrazom-osushchestvlyaetsya-registratsiya-svedeniy-v-sisteme-markirovki-chestnyy-znak-dlya-lekarstvennykh-preparatov",
+      "sourceModified": "2026-12-25T15:40:16+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-16",
+      "changedAt": "2026-12-25",
+      "topic": "Сервисы ЦРПТ",
+      "series": "МДЛП · Оборот лекарств"
+    },
+    {
+      "id": "crpt-kb-4739040774727beac04f",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что такое дистанционная торговля?",
+      "body": "Дистанционным способом может осуществляться розничная торговля лекарственными препаратами (ЛП), за исключением ЛП, отпускаемых по рецепту на ЛП, наркотических и психотропных ЛП, а также спиртосодержащих ЛП с объемной долей этилового спирта свыше 25 процентов.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/chto-takoe-distantsionnaya-torgovlya",
+      "sourceModified": "2026-12-25T14:55:28+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Розница",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-39983ed0f6fd996be40c",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Дальнейшие действия после регистрации (Производитель, Импортер)",
+      "body": "После регистрации в личном кабинете системы маркировки «Честный ЗНАК» (подробнее в инструкции: Регистрация участника оборота товаров) производители и импортеры могут осуществлять следующие действия: описание товаров.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/detskie-igrushki/dalneyshie-deystviya-posle-registratsii-proizvoditel-importer-igrushki",
+      "sourceModified": "2026-12-25T09:29:21+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-372c1b4ecd3a702d6de0",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Лекарственный препарат произведен до начала маркировки, но присутствует в системе маркировки Честный знак для лекарственных препаратов, каким способом его можно вывести из оборота?",
+      "body": "Для комфортного взаимодействия поставщика и грузополучателя Росздравнадзор рекомендует вносить информацию по данным препаратам, если не была нарушена товарная цепочка.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/lekarstvennyy-preparat-proizveden-do-nachala-markirovki-no-prisutstvuet-v-sisteme-markirovki-chestny-znak-dlya-lekarstvennykh-preparatov-kakim-sposobom-ego-mozhno-vyvesti-iz-oborota",
+      "sourceModified": "2026-12-25T09:42:34+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Практика",
+      "series": "МДЛП · Вывод из оборота"
     },
     {
       "id": "crpt-kb-2e90f1594284120e1a9c",
@@ -122,6 +284,18 @@
       "topic": "Практика"
     },
     {
+      "id": "crpt-kb-2e7f88e2bec3e9bacef8",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "В каких случаях производить вывод товара из оборота? (Радиоэлектроника)",
+      "body": "В соответствии с ПП РФ от 28.11.2025 № 1954 вывод из оборота радиоэлектронной продукции должен производиться в следующих случаях : реализация (продажа) или иная передача маркированных товаров физическому лицу для личного потребления на основании договоров, предусматривающих переход права…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronika/v-kakikh-sluchayakh-proizvodit-vyvod-tovara-iz-oborota-radioelektronika",
+      "sourceModified": "2026-12-25T13:33:48+03:00",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
       "id": "crpt-kb-2e0fbd375e8d82d61c39",
       "published": "2026-12-25",
       "kind": "База знаний ЦРПТ",
@@ -130,6 +304,19 @@
       "publisher": "Честный знак",
       "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/kosmetika-bytovaya-himiya/ukazanie-obemno-sortovogo-ucheta-pri-formirovanii-upd-v-edo-layt-kosmetika",
       "sourceModified": "2026-12-25T08:12:44+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-1ae42f53c27eb3842ef4",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Инструкция по созданию HAR-файла:",
+      "body": "Инструкция по созданию HAR-файла: Открыть личный кабинет желательно в Яндекс Браузере.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/obschie-voprosy-gis/instruktsiya-po-sozdaniyu-har-fayla",
+      "sourceModified": "2026-12-25T13:29:13+03:00",
       "indexedChange": "2026-12-25",
       "addedAt": "2026-12-25",
       "topic": "Практика"
@@ -148,6 +335,32 @@
       "topic": "Практика"
     },
     {
+      "id": "crpt-kb-17006ba0a10d344bbbd8",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "В каких случаях производить вывод товара из оборота? (Ноутбуки и смартфоны)",
+      "body": "В соответствии с ПП РФ от 28.11.2025 № 1954 вывод из оборота радиоэлектронной продукции должен производиться в следующих случаях : реализация (продажа) или иная передача маркированных товаров физическому лицу для личного потребления на основании договоров, предусматривающих переход права…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronnaya-produktsiya-noutbuki-i-smartfony/v-kakikh-sluchayakh-proizvodit-vyvod-tovara-iz-oborota-noutbuki-i-smartfony",
+      "sourceModified": "2026-12-25T13:36:18+03:00",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-0aa57f70e197a4a0c8f1",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Импорт лекарственных препаратов в РФ, через страну ЕАЭС",
+      "body": "Передачу сведений в систему маркировки Честный знак для лекарственных препаратов осуществляет Держатель регистрационного удостоверения (РУ) (MAH) вне зависимости от того, кто является продавцом лекарственных препаратов (ЛП).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/import-lp-mdlp/import-lekarstvennykh-preparatov-v-rf-cherez-stranu-eaes",
+      "sourceModified": "2026-12-25T15:03:23+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Практика",
+      "series": "МДЛП · Инструкции по работе с лекарствами"
+    },
+    {
       "id": "crpt-kb-0987e7ef734da9338a9a",
       "published": "2026-12-25",
       "kind": "База знаний ЦРПТ",
@@ -158,6 +371,30 @@
       "sourceModified": "2026-12-25T08:32:10+03:00",
       "addedAt": "2026-12-25",
       "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-047ab03d20018dc60acc",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Код ИФНС для «Честного знака»: что это и где взять",
+      "body": "Это четырехзначный код территориального налогового органа — инспекции Федеральной налоговой службы, которая обслуживает адрес регистрации организации или индивидуального предпринимателя (ИП).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/fast_start/start/sistema-chestnyy-znak-nachalo-raboty-kak-ustroen-lichnyy-kabinet-i-chto-delat-posle-registratsii",
+      "sourceModified": "2026-12-25T12:51:14+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-doc-a693f730ed5dcf5a991a",
+      "published": "2026-12-25",
+      "kind": "Документация ЦРПТ",
+      "title": "Обновления ГИС МТ за 21.12.2026 — 25.12.2026",
+      "body": "Дата в ленте — день обнаружения выпуска. В документации ЦРПТ перечислены изменения системы за указанный период.",
+      "publisher": "Портал документации ЦРПТ",
+      "url": "https://docs.crpt.ru/gismt/%D0%A7%D1%82%D0%BE_%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5_21_12_2026_25_12_2026/",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
     },
     {
       "body": "В выпуске — Основные каналы продаж БАД · Топ-10 брендов БАД по объему продаж во всех каналах реализации · Аптечная розница: тренд на премиализацию.",
@@ -8698,18 +8935,6 @@
       "series": "МДЛП · Оборот лекарств"
     },
     {
-      "id": "crpt-kb-b3264f06e66c5bfbbf4e",
-      "published": "2026-12-04",
-      "kind": "База знаний ЦРПТ",
-      "title": "Что можно делать с разукомплектованной упаковкой?",
-      "body": "В системе маркировки Честный знак для лекарственных препаратов запрещено движение разукомплектованной потребительской упаковки между Участниками оборота.",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/chto-mozhno-delat-s-razukomplektovannoy-upakovkoy",
-      "addedAt": "2026-12-16",
-      "topic": "Практика",
-      "series": "МДЛП · Оборот лекарств"
-    },
-    {
       "id": "crpt-kb-b1752b436601d64f7adf",
       "published": "2026-12-04",
       "kind": "База знаний ЦРПТ",
@@ -8839,18 +9064,6 @@
       "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/kakim-organizatsiyam-neobkhodimo-obyazatelno-ispolzovat-skhemu-705",
       "addedAt": "2026-12-16",
       "topic": "Практика",
-      "series": "МДЛП · Оборот лекарств"
-    },
-    {
-      "id": "crpt-kb-5cc4952a15a4e6d741ea",
-      "published": "2026-12-04",
-      "kind": "База знаний ЦРПТ",
-      "title": "ЛП используются для обучения, каким образом осуществляется регистрация сведений в системе маркировки Честный знак для лекарственных препаратов?",
-      "body": "Для лекарственных препаратов (ЛП), используемых для обучения, регистрация сведений о передаче ЛП между юридическими лицами в системе маркировки Честный знак для лекарственных препаратов осуществляется при наличии лицензий.",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/lp-ispolzuyutsya-dlya-obucheniya-kakim-obrazom-osushchestvlyaetsya-registratsiya-svedeniy-v-sisteme-markirovki-chestnyy-znak-dlya-lekarstvennykh-preparatov",
-      "addedAt": "2026-12-16",
-      "topic": "Сервисы ЦРПТ",
       "series": "МДЛП · Оборот лекарств"
     },
     {
@@ -9947,9 +10160,8 @@
           "lawCheck": {
             "identity": "2025-05-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -9960,9 +10172,8 @@
           "lawCheck": {
             "identity": "2025-07-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -9973,9 +10184,8 @@
           "lawCheck": {
             "identity": "2026-09-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -9986,9 +10196,8 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           },
           "scope": "Для продукции, произведённой с 01.12.2027, указывают коды единиц или упаковок."
         }
@@ -10013,9 +10222,8 @@
           "lawCheck": {
             "identity": "2026-09-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10026,9 +10234,8 @@
           "lawCheck": {
             "identity": "2026-12-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10039,9 +10246,8 @@
           "lawCheck": {
             "identity": "2027-11-01",
             "point": "ПП РФ № 1682, п. 3, 86",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           },
           "scope": "Для продукции, произведённой по 30.04.2029 включительно, указывают код товара и количество."
         },
@@ -10053,9 +10259,8 @@
           "lawCheck": {
             "identity": "2029-05-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           },
           "scope": "Для продукции, произведённой с 01.05.2029, указывают коды единиц или упаковок."
         }
@@ -10409,9 +10614,8 @@
           "lawCheck": {
             "identity": "2026-08-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10422,9 +10626,8 @@
           "lawCheck": {
             "identity": "2026-10-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10435,9 +10638,8 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1682, п. 93",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           },
           "scope": "Для продукции, произведённой по 29.02.2028 включительно, указывают код товара, количество и номер партии."
         },
@@ -10449,9 +10651,8 @@
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1682, п. 93",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           },
           "scope": "Для продукции, произведённой с 01.03.2028, указывают коды единиц или упаковок."
         }
@@ -10611,9 +10812,8 @@
           "lawCheck": {
             "identity": "2025-12-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10624,9 +10824,8 @@
           "lawCheck": {
             "identity": "2026-04-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10637,9 +10836,8 @@
           "lawCheck": {
             "identity": "2026-06-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10650,9 +10848,8 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1682, п. 3, 86",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           },
           "scope": "Для продукции, произведённой по 31.05.2027 включительно, указывают код товара и количество."
         },
@@ -10665,9 +10862,8 @@
           "lawCheck": {
             "identity": "2028-10-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         }
       ],
@@ -12964,9 +13160,8 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1634, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1634/",
+            "state": "matched"
           }
         },
         {
@@ -12977,9 +13172,8 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1634, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1634/",
+            "state": "matched"
           }
         },
         {
@@ -12991,9 +13185,8 @@
           "lawCheck": {
             "identity": "2027-08-31",
             "point": "ПП РФ № 1634, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1634/",
+            "state": "matched"
           }
         },
         {
@@ -13004,9 +13197,8 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1634, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1634/",
+            "state": "matched"
           }
         },
         {
@@ -13018,9 +13210,8 @@
           "lawCheck": {
             "identity": "2028-02-29",
             "point": "ПП РФ № 1634, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1634/",
+            "state": "matched"
           }
         },
         {
@@ -13031,9 +13222,8 @@
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1634, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1634/",
+            "state": "matched"
           }
         }
       ],
@@ -19514,9 +19704,9 @@
     ],
     "releases": [
       [
-        "2026-12-18",
-        "https://docs.crpt.ru/gismt/%D0%A7%D1%82%D0%BE_%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5_14_12_2026_18_12_2026/",
-        "2026-12-14"
+        "2026-12-25",
+        "https://docs.crpt.ru/gismt/%D0%A7%D1%82%D0%BE_%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5_21_12_2026_25_12_2026/",
+        "2026-12-21"
       ]
     ]
   },
@@ -19667,11 +19857,8 @@
         "mode": "text"
       },
       "24ps1682": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202411300041",
-        "edition": 496345,
-        "editionDate": "20260818"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps1683": {
         "source": "alta",
@@ -19772,11 +19959,8 @@
         "editionDate": "20270301"
       },
       "26ps1634": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202611300125",
-        "edition": 501092,
-        "editionDate": "20270301"
+        "source": "alta",
+        "mode": "text"
       },
       "26ps1646": {
         "source": "pravo",
@@ -19787,8 +19971,8 @@
       }
     },
     "sourceCounts": {
-      "alta": 55,
-      "pravo": 5
+      "alta": 57,
+      "pravo": 3
     },
     "totalGroups": 57,
     "futureTotal": 115,
@@ -19910,9 +20094,11 @@
       "83dec40bacda7be30829": "2026-12-22T08:18:21+03:00",
       "1c14c49dd6033efccb3f": "2026-12-22T11:07:22+03:00",
       "f293927580d7ac898bc7": "2026-12-22T10:59:52+03:00",
+      "827286dfd79f1d2e3a14": "2026-12-25T08:17:14+03:00",
       "60d2be8099e3bf939c9a": "2026-12-22T11:42:06+03:00",
       "0a7b714b25030abf8b2c": "2026-12-23T11:33:18+03:00",
       "ec0fdd3bbc9cc336dc26": "2026-12-22T11:05:49+03:00",
+      "fe2668ec31c765e4b861": "2026-12-25T08:15:47+03:00",
       "c64904c089fa00d686e6": "2026-12-23T11:25:22+03:00",
       "b6bd00d64633542418ce": "2026-12-22T11:04:21+03:00",
       "a7a94f07e8d3fd86b90e": "2026-12-22T11:42:22+03:00",
@@ -19929,28 +20115,33 @@
       "f181f59e8bcc0da08c1e": "2026-12-23T11:28:34+03:00",
       "13c55a0e853c5c951868": "2026-12-23T11:24:30+03:00",
       "10c622dc0eed758ebb1e": "2026-12-23T10:49:49+03:00",
+      "19d306b7ba1758809149": "2026-12-25T08:18:31+03:00",
       "8c10b89de77d691a36bf": "2026-12-22T08:00:43+03:00",
       "e559e3571fa7052353ba": "2026-12-23T11:31:02+03:00",
       "a74adb5830fe49800211": "2026-12-23T10:05:48+03:00",
       "92f07ea0771c0ea7ebae": "2026-12-23T09:55:26+03:00",
       "00f1335f537ed8939109": "2026-12-23T11:37:17+03:00",
+      "d9ec4d0ba26420de5caf": "2026-12-25T08:27:52+03:00",
       "bdbca56d7de2f027290d": "2026-12-23T11:30:44+03:00",
       "97fe384fc2fe46107432": "2026-12-23T10:06:19+03:00",
       "75a03e79730c270db782": "2026-12-23T09:56:05+03:00",
       "cd5aae8e7fbfb01b467f": "2026-12-23T11:33:40+03:00",
       "ab93a3f280711a11b48b": "2026-12-22T08:25:28+03:00",
+      "a2a25024c1e644367ab2": "2026-12-25T08:20:46+03:00",
       "7828d3b03278f98b55e9": "2026-12-22T11:41:47+03:00",
       "8cf242820adbcc87acbf": "2026-12-22T10:06:59+03:00",
       "104819e655bd86a0e7b6": "2026-12-23T11:27:06+03:00",
       "80dfad99ab5b95a21524": "2026-12-22T11:44:23+03:00",
       "4f97b86c6294717a27a4": "2026-12-22T08:28:12+03:00",
       "f364f93b1406f56e04be": "2026-12-22T11:07:10+03:00",
+      "b910ac4135c265695f58": "2026-12-25T08:19:49+03:00",
       "ecbec5ea6860e32ca47a": "2026-12-22T11:03:23+03:00",
       "8b24d609a8247130290e": "2026-12-22T08:37:23+03:00",
       "48b1d29d173968a3e1ee": "2026-12-23T09:23:02+03:00",
       "e6f7100e93c4eb02c987": "2026-12-23T10:43:45+03:00",
       "3871659e03495f14f0a9": "2026-12-23T11:37:00+03:00",
       "c052d90500f04f21c4ce": "2026-12-23T10:03:35+03:00",
+      "0987e7ef734da9338a9a": "2026-12-25T08:32:10+03:00",
       "26add756d6bcff89f076": "2026-12-23T10:40:37+03:00",
       "6addfb18ef8cbe3b0175": "2026-12-22T08:35:19+03:00",
       "f4067deae3e4bba559ae": "2026-12-23T11:36:20+03:00",
@@ -19958,14 +20149,18 @@
       "ab29ede4b019fa4e2d7b": "2026-12-23T10:09:40+03:00",
       "ff3e95522a2aab213d43": "2026-12-22T07:59:38+03:00",
       "7ddfaa5bfe6ebf2377fb": "2026-12-23T11:34:25+03:00",
+      "67fd8bb8770f078e18c3": "2026-12-25T08:11:22+03:00",
       "42f3af21c38922bbb19c": "2026-12-22T08:04:15+03:00",
       "75b68a3255cccfeff73a": "2026-12-22T11:42:49+03:00",
       "9cceb129dfbe3a8fdd70": "2026-12-22T11:38:24+03:00",
       "74dc1f8b4c48c3996e16": "2026-12-23T11:37:32+03:00",
+      "9a8fa89363d3d427a928": "2026-12-25T08:21:47+03:00",
       "e27b786aa376f61c2696": "2026-12-23T11:39:22+03:00",
+      "2e0fbd375e8d82d61c39": "2026-12-25T08:12:44+03:00",
       "63abdc2dc172b18ca59e": "2026-12-23T11:34:53+03:00",
       "af83afd646a7216d0c4e": "2026-12-22T11:03:50+03:00",
       "ff151a0fb4235353c7c6": "2026-12-22T11:40:17+03:00",
+      "2e90f1594284120e1a9c": "2026-12-25T08:22:43+03:00",
       "b77d4da7ccff88f44700": "2026-12-23T09:28:43+03:00",
       "f5511c7f8315d91f4271": "2026-12-23T10:44:38+03:00",
       "95ca85969611a44e3c1d": "2026-12-23T11:34:05+03:00",
@@ -19975,6 +20170,7 @@
       "188ecc9429639d198641": "2026-12-22T11:43:13+03:00",
       "93b47ead5fbc46365661": "2026-12-24T12:19:34+03:00",
       "c18a868b4b64759dd3fd": "2026-12-24T12:20:01+03:00",
+      "bac1dba439e193730044": "2026-12-25T08:14:00+03:00",
       "b48d6516d239789d0e85": "2026-12-23T11:39:40+03:00",
       "3a4e6368a44e5c3906c9": "2026-12-22T08:34:44+03:00",
       "18347653673d3f48aa8f": "2026-12-22T11:45:05+03:00",
@@ -19987,18 +20183,23 @@
       "d1389e4aa9a9bb0ebf25": "2026-12-23T15:59:06+03:00",
       "e786b3f0b6498120939a": "2026-12-22T16:39:11+03:00",
       "2a673c514180f4b2c7e9": "2026-12-22T16:38:04+03:00",
-      "827286dfd79f1d2e3a14": "2026-12-25T08:17:14+03:00",
-      "fe2668ec31c765e4b861": "2026-12-25T08:15:47+03:00",
-      "19d306b7ba1758809149": "2026-12-25T08:18:31+03:00",
-      "d9ec4d0ba26420de5caf": "2026-12-25T08:27:52+03:00",
-      "a2a25024c1e644367ab2": "2026-12-25T08:20:46+03:00",
-      "b910ac4135c265695f58": "2026-12-25T08:19:49+03:00",
-      "0987e7ef734da9338a9a": "2026-12-25T08:32:10+03:00",
-      "67fd8bb8770f078e18c3": "2026-12-25T08:11:22+03:00",
-      "9a8fa89363d3d427a928": "2026-12-25T08:21:47+03:00",
-      "2e0fbd375e8d82d61c39": "2026-12-25T08:12:44+03:00",
-      "2e90f1594284120e1a9c": "2026-12-25T08:22:43+03:00",
-      "bac1dba439e193730044": "2026-12-25T08:14:00+03:00"
+      "0aa57f70e197a4a0c8f1": "2026-12-25T15:03:23+03:00",
+      "cafb5c486a0b974a8f5c": "2026-12-25T15:26:56+03:00",
+      "b3264f06e66c5bfbbf4e": "2026-12-25T10:35:19+03:00",
+      "5cc4952a15a4e6d741ea": "2026-12-25T15:40:16+03:00",
+      "d419ec5fdd79592990cd": "2026-12-25T09:11:22+03:00",
+      "4739040774727beac04f": "2026-12-25T14:55:28+03:00",
+      "372c1b4ecd3a702d6de0": "2026-12-25T09:42:34+03:00",
+      "1ae42f53c27eb3842ef4": "2026-12-25T13:29:13+03:00",
+      "bc2e3a15601be2b06138": "2026-12-25T15:10:27+03:00",
+      "f2857e10aaa7806795e7": "2026-12-25T11:07:23+03:00",
+      "39983ed0f6fd996be40c": "2026-12-25T09:29:21+03:00",
+      "708a4262536e64f3057e": "2026-12-25T09:23:56+03:00",
+      "2e7f88e2bec3e9bacef8": "2026-12-25T13:33:48+03:00",
+      "17006ba0a10d344bbbd8": "2026-12-25T13:36:18+03:00",
+      "eeca34b264b6c4ac94d1": "2026-12-25T13:50:39+03:00",
+      "b8934c547fae53c02973": "2026-12-25T12:13:21+03:00",
+      "047ab03d20018dc60acc": "2026-12-25T12:51:14+03:00"
     },
     "retry": {}
   }
