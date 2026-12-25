@@ -1,9 +1,175 @@
 {
   "schema": 1,
-  "revision": 42,
-  "checkedAt": "2026-12-24",
-  "calendarAsOf": "2026-12-24",
+  "revision": 43,
+  "checkedAt": "2026-12-25",
+  "calendarAsOf": "2026-12-25",
   "news": [
+    {
+      "id": "crpt-kb-fe2668ec31c765e4b861",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Указание объемно-сортового учета при формировании УПД в ЭДО Лайт (Упакованная вода)",
+      "body": "В случае использования коммерческого оператора электронного документооборота (ЭДО) создание и подписание документов происходит в ЛК данного оператора.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/upakovannaya-voda/ukazanie-obemno-sortovogo-ucheta-pri-formirovanii-universalnogo-peredatochnogo-dokumenta-v-edo-layt-voda",
+      "sourceModified": "2026-12-25T08:15:47+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-d9ec4d0ba26420de5caf",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Дальнейшие действия после регистрации по медицинским изделиям? (лечебно-профилактические и медицинские учреждения)",
+      "body": "Лечебно-профилактические учреждения (ЛПУ), медицинские учреждения (МУ) и больницы при регистрации могут указать минимально возможную роль — «Розница и иное».",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/medicinskie-izdeliya/dalneyshie-deystviya-posle-registratsii-lechebno-profilakticheskim-i-meditsinskim-uchrezhdeniyam-izdeliya",
+      "sourceModified": "2026-12-25T08:27:52+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-bac1dba439e193730044",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Указание объемно-сортового учета при формировании УПД в ЭДО Лайт (Бакалея)",
+      "body": "В соответствии с ПП РФ от 30.11.2024 №1682 с 1 сентября 2026 г. по 30 ноября 2027 г. (включительно) для бакалейной продукции вводится объемно-сортовой учет в универсальном передаточном документе (УПД).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/bakaleinaya-produkciya/ukazanie-obemno-sortovogo-ucheta-pri-formirovanii-upd-v-edo-layt-bakaleya",
+      "sourceModified": "2026-12-25T08:14:00+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-b910ac4135c265695f58",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Указание объемно-сортового учета при формировании УПД в ЭДО Лайт (Безалкогольные напитки)",
+      "body": "В случае использования коммерческого оператора электронного документооборота (ЭДО) создание и подписание документов происходит в ЛК данного оператора.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/bezalcohol-napitki/ukazanie-obemno-sortovogo-ucheta-pri-formirovanii-universalnogo-peredatochnogo-dokumenta-v-edo-layt-ba-napitki",
+      "sourceModified": "2026-12-25T08:19:49+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-a2a25024c1e644367ab2",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Указание объемно-сортового учета при формировании УПД в ЭДО Лайт (Икра)",
+      "body": "В случае использования коммерческого оператора электронного документооборота (ЭДО) создание и подписание документов происходит в ЛК данного оператора.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/ikra-lasosevyh-ryb/ukazanie-obemno-sortovogo-ucheta-pri-formirovanii-universalnogo-peredatochnogo-dokumenta-v-edo-layt-ikra",
+      "sourceModified": "2026-12-25T08:20:46+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-9a8fa89363d3d427a928",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Указание объемно-сортового учета при формировании УПД в ЭДО Лайт (Корма для животных)",
+      "body": "В случае использования коммерческого оператора электронного документооборота (ЭДО) создание и подписание документов происходит в ЛК данного оператора.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/korma-dlya-zhivotnyh/ukazanie-obemno-sortovogo-ucheta-pri-formirovanii-upd-v-edo-layt-korma-dlya-zhivotnykh",
+      "sourceModified": "2026-12-25T08:21:47+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-827286dfd79f1d2e3a14",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Указание объемно-сортового учета при формировании УПД в ЭДО Лайт (Молоко)",
+      "body": "В случае использования коммерческого оператора электронного документооборота (ЭДО) создание и подписание документов происходит в ЛК данного оператора.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/molochnaya-produkciya/ukazanie-obemno-sortovogo-ucheta-pri-formirovanii-universalnogo-peredatochnogo-dokumenta-v-edo-layt-moloko",
+      "sourceModified": "2026-12-25T08:17:14+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-67fd8bb8770f078e18c3",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Указание объемно-сортового учета при формировании УПД в ЭДО Лайт (Растительные масла)",
+      "body": "В случае использования коммерческого оператора электронного документооборота (ЭДО) создание и подписание документов происходит в ЛК данного оператора.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/rastitelnye-masla/ukazanie-obemno-sortovogo-ucheta-pri-formirovanii-upd-v-edo-layt-rastitelnye-masla",
+      "sourceModified": "2026-12-25T08:11:22+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-2e90f1594284120e1a9c",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Указание объемно-сортового учета при формировании УПД в ЭДО Лайт (Консервированная продукция)",
+      "body": "В соответствии с ПП РФ от 27.05.2024 №677 с 1 октября 2026 г. по 30 сентября 2027 г. (включительно) для отдельных видов консервированной продукции вводится объемно-сортовой учет в универсальном передаточном документе (УПД).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/otdelnye-vidy-konservirovannyx-produktov/ukazanie-obemno-sortovogo-ucheta-pri-formirovanii-upd-v-edo-layt-konservirovannaya-produktsiya",
+      "sourceModified": "2026-12-25T08:22:43+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-2e0fbd375e8d82d61c39",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Указание объемно-сортового учета при формировании УПД в ЭДО Лайт (Косметика и бытовая химия)",
+      "body": "В соответствии с ПП РФ от 30.11.2024 №1681 с 1 июля 2026 г. по 30 июня 2030 г. (включительно) для косметики и бытовой химии вводится объемно-сортовой учет в универсальном передаточном документе (УПД).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/kosmetika-bytovaya-himiya/ukazanie-obemno-sortovogo-ucheta-pri-formirovanii-upd-v-edo-layt-kosmetika",
+      "sourceModified": "2026-12-25T08:12:44+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-19d306b7ba1758809149",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Указание объемно-сортового учета при формировании УПД в ЭДО Лайт (Антисептики)",
+      "body": "В случае использования коммерческого оператора электронного документооборота (ЭДО) создание и подписание документов происходит в ЛК данного оператора.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/antiseptiki/ukazanie-obemno-sortovogo-ucheta-pri-formirovanii-universalnogo-peredatochnogo-dokumenta-v-edo-layt-antiseptiki",
+      "sourceModified": "2026-12-25T08:18:31+03:00",
+      "indexedChange": "2026-12-25",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-0987e7ef734da9338a9a",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Дальнейшие действия после регистрации по ТСР? (лечебно-профилактические и медицинские учреждения)",
+      "body": "В соответствии с ПП РФ от 21.11.2025 № 1855 лечебно-профилактические учреждения и больницы, которые используют технические средства реабилитации внутри организации, а также организации, которые имеют лицензию на осуществление медицинской деятельности, должны регистрироваться и подавать…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/tehnicheskie-sredstva-reabilitacii/dalneyshie-deystviya-posle-registratsii-po-tsr-lechebno-profilakticheskie-i-meditsinskie-uchrezhdeni",
+      "sourceModified": "2026-12-25T08:32:10+03:00",
+      "addedAt": "2026-12-25",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "body": "В выпуске — Основные каналы продаж БАД · Топ-10 брендов БАД по объему продаж во всех каналах реализации · Аптечная розница: тренд на премиализацию.",
+      "id": "chz-290b43a1dccd3d682d45",
+      "kind": "Новости",
+      "published": "2026-12-25",
+      "publisher": "Честный знак",
+      "title": "В 2026 году российский рынок БАД вырос почти на треть",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/info/news/v-2026-godu-rossiyskiy-rynok-bad-vyros-pochti-na-tret/",
+      "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
     {
       "id": "one-c-74b02ba86a3087dcff36",
       "published": "2026-12-24",
@@ -4183,20 +4349,6 @@
       "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/videoarhiv/?ELEMENT_ID=518790&STREAM=1",
       "eventDate": "2026-12-16",
       "eventTime": "",
-      "dateType": "event",
-      "addedAt": "2026-12-16",
-      "topic": "Мероприятия"
-    },
-    {
-      "id": "lecture-516583",
-      "published": "2026-12-16",
-      "kind": "Вебинар ЦРПТ",
-      "title": "Открытый микрофон по вопросам легкой промышленности",
-      "body": "Онлайн-встреча 24.12.2026 в 09:30 МСК. Спикер — Валерий Гостюшев.",
-      "publisher": "Программа и регистрация",
-      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=516583",
-      "eventDate": "2026-12-24",
-      "eventTime": "09:30",
       "dateType": "event",
       "addedAt": "2026-12-16",
       "topic": "Мероприятия"
@@ -9692,8 +9844,10 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1646, п. 2",
-            "text": "https://www.alta.ru/tamdoc/26ps1646/",
-            "state": "review"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
+            "state": "matched",
+            "source": "pravo",
+            "operative": "ПП РФ № 1682, п. 2 «а»"
           }
         },
         {
@@ -9705,8 +9859,10 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1646, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1646/",
-            "state": "review"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
+            "state": "matched",
+            "source": "pravo",
+            "operative": "ПП РФ № 1682, п. 3 «в5»"
           }
         },
         {
@@ -9718,8 +9874,10 @@
           "lawCheck": {
             "identity": "2027-10-01",
             "point": "ПП РФ № 1646, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1646/",
-            "state": "review"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
+            "state": "matched",
+            "source": "pravo",
+            "operative": "ПП РФ № 1682, п. 3 «в5»"
           }
         },
         {
@@ -9731,8 +9889,10 @@
           "lawCheck": {
             "identity": "2028-02-01",
             "point": "ПП РФ № 1646, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1646/",
-            "state": "review"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
+            "state": "matched",
+            "source": "pravo",
+            "operative": "ПП РФ № 1682, п. 3 «в5», п. 3 «в6»"
           }
         },
         {
@@ -9744,8 +9904,10 @@
           "lawCheck": {
             "identity": "2029-03-01",
             "point": "ПП РФ № 1646, п. 3, 9",
-            "text": "https://www.alta.ru/tamdoc/26ps1646/",
-            "state": "review"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
+            "state": "matched",
+            "source": "pravo",
+            "operative": "ПП РФ № 1682, п. 3 «г2», п. 93"
           }
         },
         {
@@ -9757,20 +9919,15 @@
           "lawCheck": {
             "identity": "2030-09-01",
             "point": "ПП РФ № 1646, п. 9",
-            "text": "https://www.alta.ru/tamdoc/26ps1646/",
-            "state": "review"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
+            "state": "matched",
+            "source": "pravo",
+            "operative": "ПП РФ № 1682, п. 93, п. 131"
           }
         }
       ],
       "catalogName": "Полуфабрикаты и замороженные продукты",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/semi_frozen/",
-      "lawWarnings": [
-        "ПП РФ № 1646, п. 2 · Текст постановления недоступен. Срок требует сверки.",
-        "ПП РФ № 1646, п. 3 · Текст постановления недоступен. Срок требует сверки.",
-        "ПП РФ № 1646, п. 3, 9 · Текст постановления недоступен. Срок требует сверки.",
-        "ПП РФ № 1646, п. 9 · Текст постановления недоступен. Срок требует сверки.",
-        "Не удалось сверить ПП № 1682 и поправки № 1646. Показаны последние известные даты."
-      ]
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/semi_frozen/"
     },
     {
       "name": "Бакалея · снеки и соусы",
@@ -9790,8 +9947,9 @@
           "lawCheck": {
             "identity": "2025-05-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -9802,8 +9960,9 @@
           "lawCheck": {
             "identity": "2025-07-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -9814,8 +9973,9 @@
           "lawCheck": {
             "identity": "2026-09-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -9826,8 +9986,9 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой с 01.12.2027, указывают коды единиц или упаковок."
         }
@@ -9852,8 +10013,9 @@
           "lawCheck": {
             "identity": "2026-09-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -9864,8 +10026,9 @@
           "lawCheck": {
             "identity": "2026-12-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -9876,8 +10039,9 @@
           "lawCheck": {
             "identity": "2027-11-01",
             "point": "ПП РФ № 1682, п. 3, 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой по 30.04.2029 включительно, указывают код товара и количество."
         },
@@ -9889,8 +10053,9 @@
           "lawCheck": {
             "identity": "2029-05-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой с 01.05.2029, указывают коды единиц или упаковок."
         }
@@ -10244,8 +10409,9 @@
           "lawCheck": {
             "identity": "2026-08-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10256,8 +10422,9 @@
           "lawCheck": {
             "identity": "2026-10-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10268,8 +10435,9 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1682, п. 93",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой по 29.02.2028 включительно, указывают код товара, количество и номер партии."
         },
@@ -10281,8 +10449,9 @@
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1682, п. 93",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой с 01.03.2028, указывают коды единиц или упаковок."
         }
@@ -10442,8 +10611,9 @@
           "lawCheck": {
             "identity": "2025-12-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10454,8 +10624,9 @@
           "lawCheck": {
             "identity": "2026-04-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10466,8 +10637,9 @@
           "lawCheck": {
             "identity": "2026-06-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10478,8 +10650,9 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1682, п. 3, 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой по 31.05.2027 включительно, указывают код товара и количество."
         },
@@ -10492,8 +10665,9 @@
           "lawCheck": {
             "identity": "2028-10-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         }
       ],
@@ -12584,8 +12758,9 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1630, п. 2",
-            "text": "https://www.alta.ru/tamdoc/26ps1630/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300132&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -12596,8 +12771,9 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1630, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1630/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300132&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -12608,8 +12784,9 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1630, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1630/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300132&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -12621,8 +12798,9 @@
           "lawCheck": {
             "identity": "2028-02-29",
             "point": "ПП РФ № 1630, п. 3, 6",
-            "text": "https://www.alta.ru/tamdoc/26ps1630/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300132&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -12633,8 +12811,9 @@
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1630, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1630/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300132&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         }
       ],
@@ -19342,11 +19521,11 @@
     ]
   },
   "catalogueAudit": {
-    "checkedAt": "2026-12-24",
-    "available": false,
+    "checkedAt": "2026-12-25",
+    "available": true,
+    "mode": "snapshot",
     "projects": 53,
-    "mapped": 53,
-    "attemptedAt": "2026-12-24"
+    "mapped": 53
   },
   "deadlineAudit": {
     "schema": 3,
@@ -19488,8 +19667,11 @@
         "mode": "text"
       },
       "24ps1682": {
-        "source": "alta",
-        "mode": "text"
+        "source": "pravo",
+        "mode": "text",
+        "publication": "0001202411300041",
+        "edition": 496345,
+        "editionDate": "20260818"
       },
       "24ps1683": {
         "source": "alta",
@@ -19568,8 +19750,11 @@
         "mode": "text"
       },
       "26ps1630": {
-        "source": "alta",
-        "mode": "text"
+        "source": "pravo",
+        "mode": "text",
+        "publication": "0001202611300132",
+        "edition": 501096,
+        "editionDate": "20270301"
       },
       "26ps1631": {
         "source": "alta",
@@ -19592,23 +19777,30 @@
         "publication": "0001202611300125",
         "edition": 501092,
         "editionDate": "20270301"
+      },
+      "26ps1646": {
+        "source": "pravo",
+        "mode": "text",
+        "publication": "0001202612010031",
+        "edition": 501346,
+        "editionDate": "20270301"
       }
     },
     "sourceCounts": {
-      "alta": 57,
-      "pravo": 2
+      "alta": 55,
+      "pravo": 5
     },
     "totalGroups": 57,
     "futureTotal": 115,
     "futureBound": 115,
-    "futureMatched": 80,
+    "futureMatched": 86,
     "checkedAt": "2026-12-16",
-    "attemptedAt": "2026-12-24",
-    "documentsRead": 59,
+    "attemptedAt": "2026-12-25",
+    "documentsRead": 60,
     "documentsTotal": 60,
     "rules": 225,
     "groups": 57,
-    "matched": 203,
+    "matched": 209,
     "history": {},
     "warnings": {
       "Радиоэлектроника": [
@@ -19617,13 +19809,6 @@
       "Многоразовые электронные испарители": [
         "ПП РФ № 1954, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
         "ПП РФ № 1954, п. 2 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
-      ],
-      "Полуфабрикаты и заморозка": [
-        "ПП РФ № 1646, п. 2 · Текст постановления недоступен. Срок требует сверки.",
-        "ПП РФ № 1646, п. 3 · Текст постановления недоступен. Срок требует сверки.",
-        "ПП РФ № 1646, п. 3, 9 · Текст постановления недоступен. Срок требует сверки.",
-        "ПП РФ № 1646, п. 9 · Текст постановления недоступен. Срок требует сверки.",
-        "Не удалось сверить ПП № 1682 и поправки № 1646. Показаны последние известные даты."
       ],
       "Корма для животных": [
         "ПП РФ № 674, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
@@ -19646,82 +19831,64 @@
   },
   "newsSources": {
     "oneC": {
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "available": true
     },
     "documents": {
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "available": true
     },
     "webinars": {
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "available": true,
       "mode": "snapshot"
     },
     "videos": {
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "available": true,
       "mode": "snapshot"
     },
     "federal": {
       "checkedAt": "2026-12-21",
       "available": false,
-      "attemptedAt": "2026-12-24"
+      "attemptedAt": "2026-12-25"
     },
     "operator": {
       "available": true,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "mode": "snapshot",
-      "attemptedAt": "2026-12-24"
+      "attemptedAt": "2026-12-25"
     },
     "info": {
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "available": true,
       "mode": "snapshot"
     }
   },
   "knowledgeNews": {
-    "checkedAt": "2026-12-24",
-    "attemptedAt": "2026-12-24",
+    "checkedAt": "2026-12-25",
+    "attemptedAt": "2026-12-25",
     "available": true,
     "seen": {
-      "8c41f87e3f487679a0c5": "2026-12-21T12:25:19+03:00",
       "afe5d0bcd2e00b690767": "2026-12-23T15:41:41+03:00",
       "10977fa94b84815850e4": "2026-12-24T15:50:16+03:00",
       "06ca5628daa949400138": "2026-12-22T09:38:49+03:00",
-      "65cebe485318942bb052": "2026-12-21T08:41:00+03:00",
       "47426b54d7e35d9e682f": "2026-12-24T15:45:48+03:00",
-      "24f1377d5a23de92d04c": "2026-12-21T12:02:58+03:00",
       "7a1393c3faccf8958b01": "2026-12-23T15:31:43+03:00",
       "fa6a058b38d7c8e27d6d": "2026-12-23T14:34:06+03:00",
-      "5c9096d6faa74f73dbca": "2026-12-21T15:16:59+03:00",
-      "4a512b11d29a3e062787": "2026-12-21T13:28:13+03:00",
       "4f9b995e10308d621a84": "2026-12-22T13:35:28+03:00",
-      "3d495732a65baeeab272": "2026-12-21T12:13:19+03:00",
       "f12122f8c376e1146c0c": "2026-12-24T09:21:10+03:00",
       "8bf42d701a8b2d3f5a31": "2026-12-23T14:08:30+03:00",
-      "1553cb80395fd0ce378b": "2026-12-21T08:55:45+03:00",
       "39c0105a880770cebd53": "2026-12-23T14:38:29+03:00",
       "bd13fcc8ba0b265e2ca9": "2026-12-24T16:01:06+03:00",
-      "af61a79039b18065d88e": "2026-12-21T12:58:43+03:00",
       "f6d957823a42c0e4fdc9": "2026-12-22T14:45:31+03:00",
-      "b4c3ef6f9b2242b72e9c": "2026-12-21T12:32:21+03:00",
-      "3ca8daec89ee2025ba0e": "2026-12-21T11:56:41+03:00",
-      "d044e9371e2b65bf82da": "2026-12-21T13:35:25+03:00",
       "7fbbbec653c5593bafe0": "2026-12-24T15:39:24+03:00",
-      "3639f67f5e31172539d9": "2026-12-21T13:22:08+03:00",
       "d3c501ebc26b365655e8": "2026-12-24T13:18:51+03:00",
       "8e1d7b5c2b8198bc5015": "2026-12-23T13:50:10+03:00",
-      "9dab6017f6076e61392d": "2026-12-21T09:37:19+03:00",
-      "c166426cf820f9cc321e": "2026-12-21T12:52:04+03:00",
-      "a6b8d07e6c412eab8e9a": "2026-12-21T08:49:14+03:00",
-      "a5e00992b08859ff258c": "2026-12-21T09:06:38+03:00",
-      "6bce39ff7ea46ba90e8b": "2026-12-21T08:30:38+03:00",
       "da9a82e4871adf1020b4": "2026-12-23T15:11:55+03:00",
       "f5d08f460676401cf3b6": "2026-12-23T15:54:00+03:00",
       "c5ac5ac29dcc5b6825f7": "2026-12-23T15:24:10+03:00",
       "462c740676eeff787707": "2026-12-23T16:38:45+03:00",
-      "ad1f757ea7ed4d462fe2": "2026-12-21T13:16:51+03:00",
       "49b80cde8aad3d270002": "2026-12-24T15:30:39+03:00",
       "957766210d74c0043c9d": "2026-12-24T10:01:15+03:00",
       "e416e539fe347883a591": "2026-12-24T13:14:46+03:00",
@@ -19731,187 +19898,107 @@
       "7c16585cf1a17c63cfb5": "2026-12-24T10:18:48+03:00",
       "fb32cdaef8f512d9b1b2": "2026-12-24T09:34:48+03:00",
       "ca6c13db788eb531260e": "2026-12-24T16:28:21+03:00",
-      "38abf4cc6d1f4f72a243": "2026-12-21T12:15:47+03:00",
-      "35ddee4f0aa39b4e9f5b": "2026-12-21T13:24:31+03:00",
-      "e636c25835481e182f53": "2026-12-21T12:06:53+03:00",
-      "a4d37ad6f6f608f6df0e": "2026-12-21T14:33:33+03:00",
-      "888c9daf94a2d92e9df9": "2026-12-21T14:44:39+03:00",
       "0d78824862ab9eba98a3": "2026-12-23T13:39:22+03:00",
       "8a1729bff8c96dd8ac52": "2026-12-24T09:31:25+03:00",
       "cf5f6677b652eca4cdb9": "2026-12-23T11:21:59+03:00",
-      "ea25059bf3ad1ba26cc4": "2026-12-21T09:31:30+03:00",
       "12992b276fd752814285": "2026-12-23T10:54:16+03:00",
       "aac7b76ced5bcaddff25": "2026-12-24T16:57:12+03:00",
       "e20f614714d3691d01e5": "2026-12-23T15:56:22+03:00",
-      "26bc22677b8d5da9092a": "2026-12-21T15:33:35+03:00",
       "0c4cd0f7af097063fe78": "2026-12-22T11:44:07+03:00",
       "0e84bfbe3d539388774a": "2026-12-23T11:32:39+03:00",
       "4f548161e9c846dd0544": "2026-12-22T11:06:03+03:00",
       "83dec40bacda7be30829": "2026-12-22T08:18:21+03:00",
-      "cb277bd5b2fba82c7365": "2026-12-21T17:05:13+03:00",
-      "c57d185876b68eaff324": "2026-12-21T08:17:11+03:00",
-      "45210b11155c15c6a77d": "2026-12-21T11:57:04+03:00",
-      "17e4f19ef3cbe6e41137": "2026-12-21T17:18:30+03:00",
-      "da0a7c279f4d0f3241ab": "2026-12-21T09:17:00+03:00",
       "1c14c49dd6033efccb3f": "2026-12-22T11:07:22+03:00",
       "f293927580d7ac898bc7": "2026-12-22T10:59:52+03:00",
       "60d2be8099e3bf939c9a": "2026-12-22T11:42:06+03:00",
       "0a7b714b25030abf8b2c": "2026-12-23T11:33:18+03:00",
       "ec0fdd3bbc9cc336dc26": "2026-12-22T11:05:49+03:00",
-      "ccfec1da3ba2edd256d9": "2026-12-21T17:18:18+03:00",
       "c64904c089fa00d686e6": "2026-12-23T11:25:22+03:00",
-      "7c45f4c10b710f0a723e": "2026-12-21T11:59:49+03:00",
-      "d8aaa2699c36c502872e": "2026-12-21T09:10:42+03:00",
       "b6bd00d64633542418ce": "2026-12-22T11:04:21+03:00",
       "a7a94f07e8d3fd86b90e": "2026-12-22T11:42:22+03:00",
-      "9e6cd892eefc69e58d90": "2026-12-21T08:02:38+03:00",
-      "f3e5823c60b028bba463": "2026-12-21T15:35:52+03:00",
-      "07a260c9c0781fb591be": "2026-12-21T08:24:34+03:00",
       "3c4bfd2713ca954fe9ac": "2026-12-22T08:06:48+03:00",
-      "08ffb909dca69b927a2c": "2026-12-21T08:05:08+03:00",
       "1f225e9135a049e1c677": "2026-12-24T16:51:49+03:00",
-      "707c5cf711a9bcc5ac5f": "2026-12-21T17:10:55+03:00",
-      "12cc82700624b7d4db22": "2026-12-21T08:52:12+03:00",
       "65da4e9d52b8c38461ce": "2026-12-23T11:28:13+03:00",
-      "c2e71235f030c13ad38e": "2026-12-21T08:02:50+03:00",
       "bd88c94005ad9da0c713": "2026-12-23T09:46:47+03:00",
-      "6d9f38618b56a1c1ae7e": "2026-12-21T11:54:27+03:00",
-      "3e27ce22c624b91c4188": "2026-12-21T17:18:55+03:00",
-      "c6af7c389273a50b7e37": "2026-12-21T08:51:01+03:00",
       "feb12b208abe32ed7d9b": "2026-12-23T11:27:54+03:00",
-      "bc2c2d526389fcc38f28": "2026-12-21T11:40:22+03:00",
-      "77826f28259a6683aacf": "2026-12-21T11:27:52+03:00",
       "4ca7b7071c64d0ba34de": "2026-12-22T08:08:51+03:00",
       "62a39c5d689ecf372e11": "2026-12-23T10:49:29+03:00",
-      "05c7e7ca2523341e5732": "2026-12-21T17:18:44+03:00",
-      "a3808c211f1eaf9139e8": "2026-12-21T08:50:00+03:00",
       "8346fe5a9d55ac6a346f": "2026-12-23T11:29:18+03:00",
-      "5aa869101573f5335347": "2026-12-21T15:56:20+03:00",
-      "38e2783330077f1d419e": "2026-12-21T11:49:39+03:00",
-      "65ab28785f1e9c37c729": "2026-12-21T17:09:56+03:00",
-      "864fb921a93990f16953": "2026-12-21T08:49:00+03:00",
       "c8779a943e3440f2e844": "2026-12-23T11:28:59+03:00",
       "25aef51decc0dcaa5f04": "2026-12-22T08:30:08+03:00",
-      "0b7be50f6fe5cc02f69a": "2026-12-21T08:45:13+03:00",
       "f181f59e8bcc0da08c1e": "2026-12-23T11:28:34+03:00",
-      "b02eb4c06526dec06430": "2026-12-21T15:59:03+03:00",
       "13c55a0e853c5c951868": "2026-12-23T11:24:30+03:00",
-      "79160666f7772b478af7": "2026-12-21T08:42:46+03:00",
-      "46c35a00951dd12d3441": "2026-12-21T17:18:07+03:00",
-      "ffa89298b3487772680a": "2026-12-21T08:02:16+03:00",
-      "b011fc929f1083872f45": "2026-12-21T12:01:23+03:00",
       "10c622dc0eed758ebb1e": "2026-12-23T10:49:49+03:00",
-      "ac55716782ef4d9d3806": "2026-12-21T15:32:11+03:00",
-      "989f033a7e2c721a58aa": "2026-12-21T17:17:31+03:00",
-      "89666cb51bd7f092e418": "2026-12-21T08:38:57+03:00",
-      "21296a88e5dd186a561a": "2026-12-21T08:02:05+03:00",
-      "1647ed7d24b3cbc4e620": "2026-12-21T15:36:03+03:00",
       "8c10b89de77d691a36bf": "2026-12-22T08:00:43+03:00",
-      "ed39ecbb44bd39d98780": "2026-12-21T08:35:34+03:00",
       "e559e3571fa7052353ba": "2026-12-23T11:31:02+03:00",
       "a74adb5830fe49800211": "2026-12-23T10:05:48+03:00",
-      "314900228eec596cd4d7": "2026-12-21T08:01:55+03:00",
       "92f07ea0771c0ea7ebae": "2026-12-23T09:55:26+03:00",
-      "00724988f5a3adab5518": "2026-12-21T12:03:56+03:00",
-      "2d631a5a05f643b17596": "2026-12-21T08:32:47+03:00",
       "00f1335f537ed8939109": "2026-12-23T11:37:17+03:00",
-      "067f2870c71c0d503274": "2026-12-21T09:46:06+03:00",
-      "fe80ada1d1f68d8c59d1": "2026-12-21T09:38:58+03:00",
-      "db41bcfed4264d5070d5": "2026-12-21T17:16:08+03:00",
-      "8581e2aaf0397ac88e03": "2026-12-21T08:29:51+03:00",
       "bdbca56d7de2f027290d": "2026-12-23T11:30:44+03:00",
       "97fe384fc2fe46107432": "2026-12-23T10:06:19+03:00",
-      "c7a568c9d5c60519dab2": "2026-12-21T10:04:04+03:00",
       "75a03e79730c270db782": "2026-12-23T09:56:05+03:00",
-      "297c48923dfe12001418": "2026-12-21T08:27:29+03:00",
-      "22862589b3fa2073f249": "2026-12-21T15:41:14+03:00",
       "cd5aae8e7fbfb01b467f": "2026-12-23T11:33:40+03:00",
       "ab93a3f280711a11b48b": "2026-12-22T08:25:28+03:00",
       "7828d3b03278f98b55e9": "2026-12-22T11:41:47+03:00",
       "8cf242820adbcc87acbf": "2026-12-22T10:06:59+03:00",
-      "445784beb485322899bf": "2026-12-21T11:05:30+03:00",
       "104819e655bd86a0e7b6": "2026-12-23T11:27:06+03:00",
       "80dfad99ab5b95a21524": "2026-12-22T11:44:23+03:00",
       "4f97b86c6294717a27a4": "2026-12-22T08:28:12+03:00",
       "f364f93b1406f56e04be": "2026-12-22T11:07:10+03:00",
-      "0f9089b42a68b87755ca": "2026-12-21T08:21:28+03:00",
       "ecbec5ea6860e32ca47a": "2026-12-22T11:03:23+03:00",
-      "e5c6d828ce6e603f9ba3": "2026-12-21T11:00:19+03:00",
-      "afdcb4a7fc040aefd1e7": "2026-12-21T11:26:26+03:00",
-      "9fa1cdbc184ffb89c9aa": "2026-12-21T15:53:29+03:00",
       "8b24d609a8247130290e": "2026-12-22T08:37:23+03:00",
       "48b1d29d173968a3e1ee": "2026-12-23T09:23:02+03:00",
       "e6f7100e93c4eb02c987": "2026-12-23T10:43:45+03:00",
-      "031bbe558fbc0077a2e9": "2026-12-21T11:31:27+03:00",
       "3871659e03495f14f0a9": "2026-12-23T11:37:00+03:00",
       "c052d90500f04f21c4ce": "2026-12-23T10:03:35+03:00",
-      "ec4c0fefb80fab6c896d": "2026-12-21T11:34:38+03:00",
       "26add756d6bcff89f076": "2026-12-23T10:40:37+03:00",
       "6addfb18ef8cbe3b0175": "2026-12-22T08:35:19+03:00",
-      "a517a31b2d20d206fe1f": "2026-12-21T09:20:28+03:00",
-      "74f8d927389b842e19bf": "2026-12-21T15:20:25+03:00",
-      "a9729f7cbc72158d0e56": "2026-12-21T16:21:37+03:00",
       "f4067deae3e4bba559ae": "2026-12-23T11:36:20+03:00",
-      "2cd603fe836b4a8feaf0": "2026-12-21T15:51:16+03:00",
       "cabfcd7dfdaf44abf1f4": "2026-12-23T10:32:31+03:00",
       "ab29ede4b019fa4e2d7b": "2026-12-23T10:09:40+03:00",
       "ff3e95522a2aab213d43": "2026-12-22T07:59:38+03:00",
-      "faf4c3ad0b679fe701aa": "2026-12-21T08:14:01+03:00",
       "7ddfaa5bfe6ebf2377fb": "2026-12-23T11:34:25+03:00",
-      "4539aef055e636470b3f": "2026-12-21T15:45:12+03:00",
       "42f3af21c38922bbb19c": "2026-12-22T08:04:15+03:00",
       "75b68a3255cccfeff73a": "2026-12-22T11:42:49+03:00",
       "9cceb129dfbe3a8fdd70": "2026-12-22T11:38:24+03:00",
-      "2c5798739336aefaeb7a": "2026-12-21T11:03:37+03:00",
       "74dc1f8b4c48c3996e16": "2026-12-23T11:37:32+03:00",
-      "8df8ed91ea8177f5e496": "2026-12-21T15:49:57+03:00",
-      "0548dacda97699d916fc": "2026-12-21T11:04:23+03:00",
       "e27b786aa376f61c2696": "2026-12-23T11:39:22+03:00",
-      "a8a840c2c510a4f11d60": "2026-12-21T17:19:09+03:00",
-      "787fbbb88e0950c88d6e": "2026-12-21T11:50:51+03:00",
-      "0976c07b05359bdb9b62": "2026-12-21T11:03:11+03:00",
       "63abdc2dc172b18ca59e": "2026-12-23T11:34:53+03:00",
       "af83afd646a7216d0c4e": "2026-12-22T11:03:50+03:00",
       "ff151a0fb4235353c7c6": "2026-12-22T11:40:17+03:00",
-      "46bcfe4731fd6c9483ae": "2026-12-21T15:48:16+03:00",
       "b77d4da7ccff88f44700": "2026-12-23T09:28:43+03:00",
       "f5511c7f8315d91f4271": "2026-12-23T10:44:38+03:00",
-      "5c66cf6819ed5837ab28": "2026-12-21T16:17:02+03:00",
-      "7ce43c5797a7a767f791": "2026-12-21T13:19:00+03:00",
       "95ca85969611a44e3c1d": "2026-12-23T11:34:05+03:00",
-      "f35e05ba0e82603ab013": "2026-12-21T15:42:17+03:00",
       "a38c3a83e1e18ba91f59": "2026-12-22T08:27:01+03:00",
       "9064af4ebc7a09e297f4": "2026-12-23T11:39:00+03:00",
-      "cc722162b3cd24b057a1": "2026-12-21T17:20:09+03:00",
       "9c78cd5e853cb090d0b1": "2026-12-22T11:04:41+03:00",
       "188ecc9429639d198641": "2026-12-22T11:43:13+03:00",
-      "475b9866c2d748fd1fc8": "2026-12-21T11:51:59+03:00",
       "93b47ead5fbc46365661": "2026-12-24T12:19:34+03:00",
       "c18a868b4b64759dd3fd": "2026-12-24T12:20:01+03:00",
-      "d75c77e907e2795f4a8b": "2026-12-21T11:02:02+03:00",
-      "0608a26df2f2698a122c": "2026-12-21T11:01:40+03:00",
       "b48d6516d239789d0e85": "2026-12-23T11:39:40+03:00",
-      "59421f29e563eeab74ef": "2026-12-21T17:19:03+03:00",
-      "3ce135b1566056771907": "2026-12-21T11:52:55+03:00",
       "3a4e6368a44e5c3906c9": "2026-12-22T08:34:44+03:00",
-      "223d60505f975b11e00f": "2026-12-21T09:19:16+03:00",
-      "a82ff7f3eb0d590cb594": "2026-12-21T11:32:44+03:00",
-      "e3350e8b5736e231bbe1": "2026-12-21T11:45:50+03:00",
-      "aec2e210d34f51908756": "2026-12-21T11:36:38+03:00",
       "18347653673d3f48aa8f": "2026-12-22T11:45:05+03:00",
-      "e551b1cbb40d0f8830a0": "2026-12-21T13:25:43+03:00",
       "d066bf59e1e03c9df544": "2026-12-23T15:49:34+03:00",
       "f2fd5b734ce2c48865cd": "2026-12-23T15:52:42+03:00",
       "239b2f2fd075c58c9a93": "2026-12-22T08:36:25+03:00",
       "54576f0933ad8d485a53": "2026-12-22T08:32:08+03:00",
       "63a28238a2aa24c8ddbf": "2026-12-23T10:45:13+03:00",
-      "2e764547c76c85b00259": "2026-12-21T15:25:42+03:00",
       "5ec710d8540bb9a165b4": "2026-12-23T15:43:03+03:00",
       "d1389e4aa9a9bb0ebf25": "2026-12-23T15:59:06+03:00",
-      "250090c7d0cedfd4cf57": "2026-12-21T11:24:01+03:00",
       "e786b3f0b6498120939a": "2026-12-22T16:39:11+03:00",
-      "c441f1467f6a5acb3c6b": "2026-12-21T10:25:44+03:00",
-      "2a673c514180f4b2c7e9": "2026-12-22T16:38:04+03:00"
+      "2a673c514180f4b2c7e9": "2026-12-22T16:38:04+03:00",
+      "827286dfd79f1d2e3a14": "2026-12-25T08:17:14+03:00",
+      "fe2668ec31c765e4b861": "2026-12-25T08:15:47+03:00",
+      "19d306b7ba1758809149": "2026-12-25T08:18:31+03:00",
+      "d9ec4d0ba26420de5caf": "2026-12-25T08:27:52+03:00",
+      "a2a25024c1e644367ab2": "2026-12-25T08:20:46+03:00",
+      "b910ac4135c265695f58": "2026-12-25T08:19:49+03:00",
+      "0987e7ef734da9338a9a": "2026-12-25T08:32:10+03:00",
+      "67fd8bb8770f078e18c3": "2026-12-25T08:11:22+03:00",
+      "9a8fa89363d3d427a928": "2026-12-25T08:21:47+03:00",
+      "2e0fbd375e8d82d61c39": "2026-12-25T08:12:44+03:00",
+      "2e90f1594284120e1a9c": "2026-12-25T08:22:43+03:00",
+      "bac1dba439e193730044": "2026-12-25T08:14:00+03:00"
     },
     "retry": {}
   }
