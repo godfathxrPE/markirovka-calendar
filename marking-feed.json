@@ -1,9 +1,120 @@
 {
   "schema": 1,
-  "revision": 44,
-  "checkedAt": "2026-12-25",
+  "revision": 45,
+  "checkedAt": "2026-12-26",
   "calendarAsOf": "2026-12-25",
   "news": [
+    {
+      "id": "crpt-kb-fba03dc4fa09e6102c01",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Можно ли использовать схему 441 для передачи ЛП маркетплейсу?",
+      "body": "С выходом комплекта схем 1.37 от 20.11.2021 не допускается использование операции 441 (Регистрация сведений об отгрузке лекарственных препаратов на незарегистрированное место деятельности) для передачи лекарственных препаратов (ЛП) агрегатору при дистанционной торговле.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/mozhno-li-ispolzovat-skhemu-441-dlya-peredachi-lp-marketpleysu",
+      "sourceModified": "2026-12-25T16:21:20+03:00",
+      "indexedChange": "2026-12-26",
+      "addedAt": "2026-12-26",
+      "topic": "Розница",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-d840d5cb3d2ea94f3b0b",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что такое технологический сбор? (Радиоэлектронная продукция. Ноутбуки и смартфоны)",
+      "body": "Технологический сбор — это неналоговый платеж в федеральный бюджет, который компании и ИП платят за каждую единицу электронной продукции при производстве или ввозе в Россию.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronnaya-produktsiya-noutbuki-i-smartfony/chto-takoe-tekhnologicheskiy-sbor-",
+      "sourceModified": "2026-12-25T18:29:14+03:00",
+      "indexedChange": "2026-12-26",
+      "addedAt": "2026-12-26",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-c0773e2d3d1ed4f4aa0c",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если поставили кег на кран, но в дальнейшем выявилось, что товар не надлежащего качества? (Пиво и пивные напитки)",
+      "body": "В соответствии с санитарно-эпидемиологическими правилами СП 2.3.6.4281-26 «Санитарно-эпидемиологические требования к условиям деятельности торговых объектов и рынков, реализующих пищевую продукцию» (пункт 36) продукция с нарушениями целостности тары (в данном случае кега) не может считаться доброкачественной.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/pivo-pivniye-napitki/chto-delat-esli-postavili-keg-na-kran-no-v-dalneyshem-vyyavilos-chto-tovar-ne-nadlezhashchego-kaches",
+      "sourceModified": "2026-12-25T17:02:11+03:00",
+      "indexedChange": "2026-12-26",
+      "addedAt": "2026-12-26",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-bc2e3a15601be2b06138",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Для чего нужна вкладка «Оценка производителей» в разделе «Документы от Оператора»?",
+      "body": "В разделе «Документы от Оператора» добавлена вкладка «Оценка производителей».",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/obschie-voprosy-gis/dlya-chego-nuzhna-vkladka-otsenka-proizvoditeley-v-razdele-dokumenty-ot-operatora-",
+      "sourceModified": "2026-12-25T17:03:36+03:00",
+      "indexedChange": "2026-12-26",
+      "addedAt": "2026-12-25",
+      "changedAt": "2026-12-26",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-86027335732a2cf71994",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик зарегистрировал 415 схему не на то место деятельности получателя. Что делать?",
+      "body": "В случае, если поставщик произвел загрузку 415 схемы \"Регистрация сведений об отгрузке лекарственных препаратов со склада отправителя\" (уведомление получателю - 601) и указал другое место деятельности получателя вместо необходимого, возможны следующие решения: - Если операция акцепта…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/postavshchik-zaregistriroval-415-skhemu-ne-na-to-mesto-deyatelnosti-poluchatelya-chto-delat",
+      "sourceModified": "2026-12-25T15:47:30+03:00",
+      "indexedChange": "2026-12-26",
+      "addedAt": "2026-12-16",
+      "changedAt": "2026-12-26",
+      "topic": "Практика",
+      "series": "МДЛП · Оборот лекарств"
+    },
+    {
+      "id": "crpt-kb-7ab06cfba6486da5ef76",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Можно ли выводить из оборота COVID-вакцины с повреждёнными/утерянными datamatrix кодами?",
+      "body": "Загружаемая в систему маркировки Честный знак для лекарственных препаратов XSD-схема является электронным документом в формате \".xml\", в котором содержится соответствующая информация о движении лекарственных препаратов (ЛП).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/mozhno-li-vyvodit-iz-oborota-covid-vaktsiny-s-povrezhdyennymi-uteryannymi-datamatrix-kodami",
+      "sourceModified": "2026-12-25T16:48:30+03:00",
+      "indexedChange": "2026-12-26",
+      "addedAt": "2026-12-26",
+      "topic": "Практика",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-4cd8a9f44109df48453c",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Какие документы требуется указывать в схемах в параметрах doc_num и doc_date при ввозе ЛП в РФ?",
+      "body": "При ввозе из стран, не являющихся членами ЕАЭС (схемы 331 \"Регистрация сведений об отгрузке лекарственных препаратов в Российскую Федерацию\", 332 \"Регистрация сведений о ввозе лекарственных препаратов в Российскую Федерацию\"), указывается либо инвойс (международный документ, содержащий…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/import-lp-mdlp/kakie-dokumenty-trebuetsya-ukazyvat-v-skhemakh-v-parametrakh-doc-num-i-doc-date-pri-vvoze-lp-v-rf",
+      "sourceModified": "2026-12-25T15:54:24+03:00",
+      "indexedChange": "2026-12-26",
+      "addedAt": "2026-12-26",
+      "topic": "Практика",
+      "series": "МДЛП · Инструкции по работе с лекарствами"
+    },
+    {
+      "id": "crpt-kb-00420641fb36e4354229",
+      "published": "2026-12-25",
+      "kind": "База знаний ЦРПТ",
+      "title": "Передача на безвозмездной основе. Что указывать в схеме 415 при передаче лекарственных препаратов на безвозмездной основе, либо передаче в благотворительных целях?",
+      "body": "При передаче лекарственных препаратов (ЛП) по благотворительности или безвозмездно можно воспользоваться схемой 415 \"Регистрация сведений об отгрузке лекарственных препаратов со склада отправителя\" (только при наличии лицензии на оптовую торговлю).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/peredacha-na-bezvozmezdnoy-osnove-chto-ukazyvat-v-skheme",
+      "sourceModified": "2026-12-25T15:44:17+03:00",
+      "indexedChange": "2026-12-26",
+      "addedAt": "2026-12-26",
+      "topic": "Практика",
+      "series": "МДЛП · Оборот лекарств"
+    },
     {
       "id": "crpt-kb-fe2668ec31c765e4b861",
       "published": "2026-12-25",
@@ -82,18 +193,6 @@
       "addedAt": "2026-12-25",
       "topic": "Товарные группы",
       "series": "МДЛП · Инструкции по работе с лекарствами"
-    },
-    {
-      "id": "crpt-kb-bc2e3a15601be2b06138",
-      "published": "2026-12-25",
-      "kind": "База знаний ЦРПТ",
-      "title": "Для чего нужна вкладка «Оценка производителей» в разделе «Документы от Оператора»?",
-      "body": "В разделе «Документы от Оператора» добавлена вкладка «Оценка производителей».",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/obschie-voprosy-gis/dlya-chego-nuzhna-vkladka-otsenka-proizvoditeley-v-razdele-dokumenty-ot-operatora-",
-      "sourceModified": "2026-12-25T15:10:27+03:00",
-      "addedAt": "2026-12-25",
-      "topic": "Практика"
     },
     {
       "id": "crpt-kb-bac1dba439e193730044",
@@ -9007,18 +9106,6 @@
       "series": "МДЛП · Заказ кодов"
     },
     {
-      "id": "crpt-kb-86027335732a2cf71994",
-      "published": "2026-12-04",
-      "kind": "База знаний ЦРПТ",
-      "title": "Поставщик зарегистрировал 415 схему не на то место деятельности получателя. Что делать?",
-      "body": "В случае, если поставщик произвел загрузку 415 схемы \"Регистрация сведений об отгрузке лекарственных препаратов со склада отправителя\" (уведомление получателю - 601) и указал другое место деятельности получателя вместо необходимого, возможны следующие решения: - Если операция акцепта…",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/postavshchik-zaregistriroval-415-skhemu-ne-na-to-mesto-deyatelnosti-poluchatelya-chto-delat",
-      "addedAt": "2026-12-16",
-      "topic": "Практика",
-      "series": "МДЛП · Оборот лекарств"
-    },
-    {
       "id": "crpt-kb-7cd5743f577d4699963f",
       "published": "2026-12-04",
       "kind": "База знаний ЦРПТ",
@@ -10160,8 +10247,9 @@
           "lawCheck": {
             "identity": "2025-05-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10172,8 +10260,9 @@
           "lawCheck": {
             "identity": "2025-07-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10184,8 +10273,9 @@
           "lawCheck": {
             "identity": "2026-09-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10196,8 +10286,9 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой с 01.12.2027, указывают коды единиц или упаковок."
         }
@@ -10222,8 +10313,9 @@
           "lawCheck": {
             "identity": "2026-09-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10234,8 +10326,9 @@
           "lawCheck": {
             "identity": "2026-12-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10246,8 +10339,9 @@
           "lawCheck": {
             "identity": "2027-11-01",
             "point": "ПП РФ № 1682, п. 3, 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой по 30.04.2029 включительно, указывают код товара и количество."
         },
@@ -10259,8 +10353,9 @@
           "lawCheck": {
             "identity": "2029-05-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой с 01.05.2029, указывают коды единиц или упаковок."
         }
@@ -10614,8 +10709,9 @@
           "lawCheck": {
             "identity": "2026-08-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10626,8 +10722,9 @@
           "lawCheck": {
             "identity": "2026-10-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10638,8 +10735,9 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1682, п. 93",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой по 29.02.2028 включительно, указывают код товара, количество и номер партии."
         },
@@ -10651,8 +10749,9 @@
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1682, п. 93",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой с 01.03.2028, указывают коды единиц или упаковок."
         }
@@ -10812,8 +10911,9 @@
           "lawCheck": {
             "identity": "2025-12-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10824,8 +10924,9 @@
           "lawCheck": {
             "identity": "2026-04-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10836,8 +10937,9 @@
           "lawCheck": {
             "identity": "2026-06-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10848,8 +10950,9 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1682, п. 3, 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой по 31.05.2027 включительно, указывают код товара и количество."
         },
@@ -10862,8 +10965,9 @@
           "lawCheck": {
             "identity": "2028-10-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         }
       ],
@@ -13160,8 +13264,9 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1634, п. 2",
-            "text": "https://www.alta.ru/tamdoc/26ps1634/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -13172,8 +13277,9 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1634, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1634/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -13185,8 +13291,9 @@
           "lawCheck": {
             "identity": "2027-08-31",
             "point": "ПП РФ № 1634, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1634/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -13197,8 +13304,9 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1634, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1634/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -13210,8 +13318,9 @@
           "lawCheck": {
             "identity": "2028-02-29",
             "point": "ПП РФ № 1634, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1634/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -13222,8 +13331,9 @@
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1634, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1634/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300125&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         }
       ],
@@ -19712,10 +19822,11 @@
   },
   "catalogueAudit": {
     "checkedAt": "2026-12-25",
-    "available": true,
+    "available": false,
     "mode": "snapshot",
     "projects": 53,
-    "mapped": 53
+    "mapped": 53,
+    "attemptedAt": "2026-12-26"
   },
   "deadlineAudit": {
     "schema": 3,
@@ -19857,8 +19968,11 @@
         "mode": "text"
       },
       "24ps1682": {
-        "source": "alta",
-        "mode": "text"
+        "source": "pravo",
+        "mode": "text",
+        "publication": "0001202411300041",
+        "edition": 496345,
+        "editionDate": "20260818"
       },
       "24ps1683": {
         "source": "alta",
@@ -19959,8 +20073,11 @@
         "editionDate": "20270301"
       },
       "26ps1634": {
-        "source": "alta",
-        "mode": "text"
+        "source": "pravo",
+        "mode": "text",
+        "publication": "0001202611300125",
+        "edition": 501092,
+        "editionDate": "20270301"
       },
       "26ps1646": {
         "source": "pravo",
@@ -19971,15 +20088,15 @@
       }
     },
     "sourceCounts": {
-      "alta": 57,
-      "pravo": 3
+      "alta": 55,
+      "pravo": 5
     },
     "totalGroups": 57,
     "futureTotal": 115,
     "futureBound": 115,
     "futureMatched": 86,
     "checkedAt": "2026-12-16",
-    "attemptedAt": "2026-12-25",
+    "attemptedAt": "2026-12-26",
     "documentsRead": 60,
     "documentsTotal": 60,
     "rules": 225,
@@ -20015,108 +20132,104 @@
   },
   "newsSources": {
     "oneC": {
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "available": true
     },
     "documents": {
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "available": true
     },
     "webinars": {
       "checkedAt": "2026-12-25",
-      "available": true,
-      "mode": "snapshot"
+      "available": false,
+      "mode": "snapshot",
+      "attemptedAt": "2026-12-26"
     },
     "videos": {
       "checkedAt": "2026-12-25",
-      "available": true,
-      "mode": "snapshot"
+      "available": false,
+      "mode": "snapshot",
+      "attemptedAt": "2026-12-26"
     },
     "federal": {
       "checkedAt": "2026-12-21",
       "available": false,
-      "attemptedAt": "2026-12-25"
+      "attemptedAt": "2026-12-26"
     },
     "operator": {
-      "available": true,
+      "available": false,
       "checkedAt": "2026-12-25",
       "mode": "snapshot",
-      "attemptedAt": "2026-12-25"
+      "attemptedAt": "2026-12-26"
     },
     "info": {
       "checkedAt": "2026-12-25",
-      "available": true,
-      "mode": "snapshot"
+      "available": false,
+      "mode": "snapshot",
+      "attemptedAt": "2026-12-26"
     }
   },
   "knowledgeNews": {
-    "checkedAt": "2026-12-25",
-    "attemptedAt": "2026-12-25",
+    "checkedAt": "2026-12-26",
+    "attemptedAt": "2026-12-26",
     "available": true,
     "seen": {
       "afe5d0bcd2e00b690767": "2026-12-23T15:41:41+03:00",
       "10977fa94b84815850e4": "2026-12-24T15:50:16+03:00",
-      "06ca5628daa949400138": "2026-12-22T09:38:49+03:00",
       "47426b54d7e35d9e682f": "2026-12-24T15:45:48+03:00",
       "7a1393c3faccf8958b01": "2026-12-23T15:31:43+03:00",
       "fa6a058b38d7c8e27d6d": "2026-12-23T14:34:06+03:00",
-      "4f9b995e10308d621a84": "2026-12-22T13:35:28+03:00",
+      "0aa57f70e197a4a0c8f1": "2026-12-25T15:03:23+03:00",
+      "cafb5c486a0b974a8f5c": "2026-12-25T15:26:56+03:00",
       "f12122f8c376e1146c0c": "2026-12-24T09:21:10+03:00",
       "8bf42d701a8b2d3f5a31": "2026-12-23T14:08:30+03:00",
       "39c0105a880770cebd53": "2026-12-23T14:38:29+03:00",
       "bd13fcc8ba0b265e2ca9": "2026-12-24T16:01:06+03:00",
-      "f6d957823a42c0e4fdc9": "2026-12-22T14:45:31+03:00",
+      "b3264f06e66c5bfbbf4e": "2026-12-25T10:35:19+03:00",
       "7fbbbec653c5593bafe0": "2026-12-24T15:39:24+03:00",
+      "5cc4952a15a4e6d741ea": "2026-12-25T15:40:16+03:00",
       "d3c501ebc26b365655e8": "2026-12-24T13:18:51+03:00",
       "8e1d7b5c2b8198bc5015": "2026-12-23T13:50:10+03:00",
       "da9a82e4871adf1020b4": "2026-12-23T15:11:55+03:00",
       "f5d08f460676401cf3b6": "2026-12-23T15:54:00+03:00",
       "c5ac5ac29dcc5b6825f7": "2026-12-23T15:24:10+03:00",
       "462c740676eeff787707": "2026-12-23T16:38:45+03:00",
+      "d419ec5fdd79592990cd": "2026-12-25T09:11:22+03:00",
       "49b80cde8aad3d270002": "2026-12-24T15:30:39+03:00",
       "957766210d74c0043c9d": "2026-12-24T10:01:15+03:00",
       "e416e539fe347883a591": "2026-12-24T13:14:46+03:00",
+      "4739040774727beac04f": "2026-12-25T14:55:28+03:00",
       "028cb2b49acecc487f69": "2026-12-23T14:52:19+03:00",
       "e9926ebcb90bd9377934": "2026-12-23T15:48:13+03:00",
       "c29ca59f26f8ffd7bf70": "2026-12-23T15:13:27+03:00",
       "7c16585cf1a17c63cfb5": "2026-12-24T10:18:48+03:00",
       "fb32cdaef8f512d9b1b2": "2026-12-24T09:34:48+03:00",
       "ca6c13db788eb531260e": "2026-12-24T16:28:21+03:00",
+      "372c1b4ecd3a702d6de0": "2026-12-25T09:42:34+03:00",
       "0d78824862ab9eba98a3": "2026-12-23T13:39:22+03:00",
       "8a1729bff8c96dd8ac52": "2026-12-24T09:31:25+03:00",
       "cf5f6677b652eca4cdb9": "2026-12-23T11:21:59+03:00",
       "12992b276fd752814285": "2026-12-23T10:54:16+03:00",
       "aac7b76ced5bcaddff25": "2026-12-24T16:57:12+03:00",
       "e20f614714d3691d01e5": "2026-12-23T15:56:22+03:00",
-      "0c4cd0f7af097063fe78": "2026-12-22T11:44:07+03:00",
+      "1ae42f53c27eb3842ef4": "2026-12-25T13:29:13+03:00",
       "0e84bfbe3d539388774a": "2026-12-23T11:32:39+03:00",
-      "4f548161e9c846dd0544": "2026-12-22T11:06:03+03:00",
-      "83dec40bacda7be30829": "2026-12-22T08:18:21+03:00",
-      "1c14c49dd6033efccb3f": "2026-12-22T11:07:22+03:00",
-      "f293927580d7ac898bc7": "2026-12-22T10:59:52+03:00",
+      "f2857e10aaa7806795e7": "2026-12-25T11:07:23+03:00",
       "827286dfd79f1d2e3a14": "2026-12-25T08:17:14+03:00",
-      "60d2be8099e3bf939c9a": "2026-12-22T11:42:06+03:00",
       "0a7b714b25030abf8b2c": "2026-12-23T11:33:18+03:00",
-      "ec0fdd3bbc9cc336dc26": "2026-12-22T11:05:49+03:00",
       "fe2668ec31c765e4b861": "2026-12-25T08:15:47+03:00",
       "c64904c089fa00d686e6": "2026-12-23T11:25:22+03:00",
-      "b6bd00d64633542418ce": "2026-12-22T11:04:21+03:00",
-      "a7a94f07e8d3fd86b90e": "2026-12-22T11:42:22+03:00",
-      "3c4bfd2713ca954fe9ac": "2026-12-22T08:06:48+03:00",
       "1f225e9135a049e1c677": "2026-12-24T16:51:49+03:00",
       "65da4e9d52b8c38461ce": "2026-12-23T11:28:13+03:00",
       "bd88c94005ad9da0c713": "2026-12-23T09:46:47+03:00",
       "feb12b208abe32ed7d9b": "2026-12-23T11:27:54+03:00",
-      "4ca7b7071c64d0ba34de": "2026-12-22T08:08:51+03:00",
       "62a39c5d689ecf372e11": "2026-12-23T10:49:29+03:00",
       "8346fe5a9d55ac6a346f": "2026-12-23T11:29:18+03:00",
       "c8779a943e3440f2e844": "2026-12-23T11:28:59+03:00",
-      "25aef51decc0dcaa5f04": "2026-12-22T08:30:08+03:00",
       "f181f59e8bcc0da08c1e": "2026-12-23T11:28:34+03:00",
       "13c55a0e853c5c951868": "2026-12-23T11:24:30+03:00",
       "10c622dc0eed758ebb1e": "2026-12-23T10:49:49+03:00",
       "19d306b7ba1758809149": "2026-12-25T08:18:31+03:00",
-      "8c10b89de77d691a36bf": "2026-12-22T08:00:43+03:00",
       "e559e3571fa7052353ba": "2026-12-23T11:31:02+03:00",
       "a74adb5830fe49800211": "2026-12-23T10:05:48+03:00",
       "92f07ea0771c0ea7ebae": "2026-12-23T09:55:26+03:00",
@@ -20126,80 +20239,54 @@
       "97fe384fc2fe46107432": "2026-12-23T10:06:19+03:00",
       "75a03e79730c270db782": "2026-12-23T09:56:05+03:00",
       "cd5aae8e7fbfb01b467f": "2026-12-23T11:33:40+03:00",
-      "ab93a3f280711a11b48b": "2026-12-22T08:25:28+03:00",
       "a2a25024c1e644367ab2": "2026-12-25T08:20:46+03:00",
-      "7828d3b03278f98b55e9": "2026-12-22T11:41:47+03:00",
-      "8cf242820adbcc87acbf": "2026-12-22T10:06:59+03:00",
       "104819e655bd86a0e7b6": "2026-12-23T11:27:06+03:00",
-      "80dfad99ab5b95a21524": "2026-12-22T11:44:23+03:00",
-      "4f97b86c6294717a27a4": "2026-12-22T08:28:12+03:00",
-      "f364f93b1406f56e04be": "2026-12-22T11:07:10+03:00",
       "b910ac4135c265695f58": "2026-12-25T08:19:49+03:00",
-      "ecbec5ea6860e32ca47a": "2026-12-22T11:03:23+03:00",
-      "8b24d609a8247130290e": "2026-12-22T08:37:23+03:00",
+      "39983ed0f6fd996be40c": "2026-12-25T09:29:21+03:00",
       "48b1d29d173968a3e1ee": "2026-12-23T09:23:02+03:00",
       "e6f7100e93c4eb02c987": "2026-12-23T10:43:45+03:00",
       "3871659e03495f14f0a9": "2026-12-23T11:37:00+03:00",
       "c052d90500f04f21c4ce": "2026-12-23T10:03:35+03:00",
       "0987e7ef734da9338a9a": "2026-12-25T08:32:10+03:00",
+      "708a4262536e64f3057e": "2026-12-25T09:23:56+03:00",
       "26add756d6bcff89f076": "2026-12-23T10:40:37+03:00",
-      "6addfb18ef8cbe3b0175": "2026-12-22T08:35:19+03:00",
+      "2e7f88e2bec3e9bacef8": "2026-12-25T13:33:48+03:00",
       "f4067deae3e4bba559ae": "2026-12-23T11:36:20+03:00",
       "cabfcd7dfdaf44abf1f4": "2026-12-23T10:32:31+03:00",
       "ab29ede4b019fa4e2d7b": "2026-12-23T10:09:40+03:00",
-      "ff3e95522a2aab213d43": "2026-12-22T07:59:38+03:00",
       "7ddfaa5bfe6ebf2377fb": "2026-12-23T11:34:25+03:00",
       "67fd8bb8770f078e18c3": "2026-12-25T08:11:22+03:00",
-      "42f3af21c38922bbb19c": "2026-12-22T08:04:15+03:00",
-      "75b68a3255cccfeff73a": "2026-12-22T11:42:49+03:00",
-      "9cceb129dfbe3a8fdd70": "2026-12-22T11:38:24+03:00",
       "74dc1f8b4c48c3996e16": "2026-12-23T11:37:32+03:00",
       "9a8fa89363d3d427a928": "2026-12-25T08:21:47+03:00",
       "e27b786aa376f61c2696": "2026-12-23T11:39:22+03:00",
       "2e0fbd375e8d82d61c39": "2026-12-25T08:12:44+03:00",
       "63abdc2dc172b18ca59e": "2026-12-23T11:34:53+03:00",
-      "af83afd646a7216d0c4e": "2026-12-22T11:03:50+03:00",
-      "ff151a0fb4235353c7c6": "2026-12-22T11:40:17+03:00",
       "2e90f1594284120e1a9c": "2026-12-25T08:22:43+03:00",
       "b77d4da7ccff88f44700": "2026-12-23T09:28:43+03:00",
       "f5511c7f8315d91f4271": "2026-12-23T10:44:38+03:00",
       "95ca85969611a44e3c1d": "2026-12-23T11:34:05+03:00",
-      "a38c3a83e1e18ba91f59": "2026-12-22T08:27:01+03:00",
       "9064af4ebc7a09e297f4": "2026-12-23T11:39:00+03:00",
-      "9c78cd5e853cb090d0b1": "2026-12-22T11:04:41+03:00",
-      "188ecc9429639d198641": "2026-12-22T11:43:13+03:00",
       "93b47ead5fbc46365661": "2026-12-24T12:19:34+03:00",
       "c18a868b4b64759dd3fd": "2026-12-24T12:20:01+03:00",
       "bac1dba439e193730044": "2026-12-25T08:14:00+03:00",
       "b48d6516d239789d0e85": "2026-12-23T11:39:40+03:00",
-      "3a4e6368a44e5c3906c9": "2026-12-22T08:34:44+03:00",
-      "18347653673d3f48aa8f": "2026-12-22T11:45:05+03:00",
       "d066bf59e1e03c9df544": "2026-12-23T15:49:34+03:00",
       "f2fd5b734ce2c48865cd": "2026-12-23T15:52:42+03:00",
-      "239b2f2fd075c58c9a93": "2026-12-22T08:36:25+03:00",
-      "54576f0933ad8d485a53": "2026-12-22T08:32:08+03:00",
+      "17006ba0a10d344bbbd8": "2026-12-25T13:36:18+03:00",
+      "eeca34b264b6c4ac94d1": "2026-12-25T13:50:39+03:00",
       "63a28238a2aa24c8ddbf": "2026-12-23T10:45:13+03:00",
       "5ec710d8540bb9a165b4": "2026-12-23T15:43:03+03:00",
       "d1389e4aa9a9bb0ebf25": "2026-12-23T15:59:06+03:00",
-      "e786b3f0b6498120939a": "2026-12-22T16:39:11+03:00",
-      "2a673c514180f4b2c7e9": "2026-12-22T16:38:04+03:00",
-      "0aa57f70e197a4a0c8f1": "2026-12-25T15:03:23+03:00",
-      "cafb5c486a0b974a8f5c": "2026-12-25T15:26:56+03:00",
-      "b3264f06e66c5bfbbf4e": "2026-12-25T10:35:19+03:00",
-      "5cc4952a15a4e6d741ea": "2026-12-25T15:40:16+03:00",
-      "d419ec5fdd79592990cd": "2026-12-25T09:11:22+03:00",
-      "4739040774727beac04f": "2026-12-25T14:55:28+03:00",
-      "372c1b4ecd3a702d6de0": "2026-12-25T09:42:34+03:00",
-      "1ae42f53c27eb3842ef4": "2026-12-25T13:29:13+03:00",
-      "bc2e3a15601be2b06138": "2026-12-25T15:10:27+03:00",
-      "f2857e10aaa7806795e7": "2026-12-25T11:07:23+03:00",
-      "39983ed0f6fd996be40c": "2026-12-25T09:29:21+03:00",
-      "708a4262536e64f3057e": "2026-12-25T09:23:56+03:00",
-      "2e7f88e2bec3e9bacef8": "2026-12-25T13:33:48+03:00",
-      "17006ba0a10d344bbbd8": "2026-12-25T13:36:18+03:00",
-      "eeca34b264b6c4ac94d1": "2026-12-25T13:50:39+03:00",
       "b8934c547fae53c02973": "2026-12-25T12:13:21+03:00",
-      "047ab03d20018dc60acc": "2026-12-25T12:51:14+03:00"
+      "047ab03d20018dc60acc": "2026-12-25T12:51:14+03:00",
+      "4cd8a9f44109df48453c": "2026-12-25T15:54:24+03:00",
+      "86027335732a2cf71994": "2026-12-25T15:47:30+03:00",
+      "00420641fb36e4354229": "2026-12-25T15:44:17+03:00",
+      "7ab06cfba6486da5ef76": "2026-12-25T16:48:30+03:00",
+      "fba03dc4fa09e6102c01": "2026-12-25T16:21:20+03:00",
+      "bc2e3a15601be2b06138": "2026-12-25T17:03:36+03:00",
+      "c0773e2d3d1ed4f4aa0c": "2026-12-25T17:02:11+03:00",
+      "d840d5cb3d2ea94f3b0b": "2026-12-25T18:29:14+03:00"
     },
     "retry": {}
   }
