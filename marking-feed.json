@@ -1,9 +1,350 @@
 {
   "schema": 1,
-  "revision": 46,
-  "checkedAt": "2026-12-27",
-  "calendarAsOf": "2026-12-25",
+  "revision": 47,
+  "checkedAt": "2026-12-28",
+  "calendarAsOf": "2026-12-28",
   "news": [
+    {
+      "body": "Онлайн-встреча 28.01.2027 в 10:00 МСК. Спикер — Татьяна Колмакова.",
+      "dateType": "event",
+      "eventDate": "2027-01-28",
+      "eventTime": "10:00",
+      "id": "lecture-526931",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-28",
+      "publisher": "Программа и регистрация",
+      "title": "Общая структура личного кабинета. Регистрация, разделы, настройки (МОД, Субаккаунты и пр.)",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526931",
+      "addedAt": "2026-12-28",
+      "topic": "Мероприятия"
+    },
+    {
+      "body": "Онлайн-встреча 14.01.2027 в 10:00 МСК. Спикер — Татьяна Колмакова.",
+      "dateType": "event",
+      "eventDate": "2027-01-14",
+      "eventTime": "10:00",
+      "id": "lecture-526927",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-28",
+      "publisher": "Программа и регистрация",
+      "title": "Общая структура личного кабинета. Регистрация, разделы, настройки (МОД, Субаккаунты и пр.)",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526927",
+      "addedAt": "2026-12-28",
+      "topic": "Мероприятия"
+    },
+    {
+      "body": "Онлайн-встреча 25.01.2027 в 11:00 МСК. Спикер — Вячеслав Василенко.",
+      "dateType": "event",
+      "eventDate": "2027-01-25",
+      "eventTime": "11:00",
+      "id": "lecture-526919",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-28",
+      "publisher": "Программа и регистрация",
+      "title": "Маркировка остатков в системе маркировки участниками оборота пиротехнических изделий",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526919",
+      "addedAt": "2026-12-28",
+      "topic": "Мероприятия"
+    },
+    {
+      "body": "Онлайн-встреча 05.02.2027 в 11:00 МСК. Спикер — Татьяна Самохвалова.",
+      "dateType": "event",
+      "eventDate": "2027-02-05",
+      "eventTime": "11:00",
+      "id": "lecture-526915",
+      "kind": "Вебинар ЦРПТ",
+      "published": "2026-12-28",
+      "publisher": "Программа и регистрация",
+      "title": "Сладости: работа с ЭДО в рамках партионного учета",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526915",
+      "addedAt": "2026-12-28",
+      "topic": "Мероприятия"
+    },
+    {
+      "id": "crpt-kb-ff706d21d29ddf82dae6",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик отправил УПД и не указал причину вывода из оборота, как вывести консервы? (Отдельные виды консервированных продуктов)",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/otdelnye-vidy-konservirovannyx-produktov/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-konservy",
+      "sourceModified": "2026-12-28T10:33:39+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-f6b4b7ee23fed5fcbacd",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как вывести из оборота товар, если поставщик передал товар нам для собственных нужд, но без вывода из оборота? (Косметика, бытовая химия и товары личной гигиены)",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/kosmetika-bytovaya-himiya/kak-vyvesti-iz-oborota-tovar-esli-postavshchik-peredal-tovar-nam-dlya-sobstvennykh-nuzhd-no-bez-vyvo",
+      "sourceModified": "2026-12-28T10:15:08+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-f2b1569a214cac0f15a8",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как вывести из оборота мясо и мясные изделия, если поставщик передал товар нам для собственных нужд, но без вывода из оборота?",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/myaso-i-myasnye-izdeliya/kak-vyvesti-iz-oborota-myaso-i-myasnye-izdeliya-esli-postavshchik-peredal-tovar-nam-dlya-sobstvennykh",
+      "sourceModified": "2026-12-28T10:13:45+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-d4b5561089d20d5699ea",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как вывести из оборота спортивное питание, если поставщик передал товар для собственных нужд, но без вывода из оборота?",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/sportivnoe-pitanie/kak-vyvesti-iz-oborota-sportivnoe-pitanie-esli-postavshchik-peredal-tovar-dlya-sobstvennykh-nuzhd-no",
+      "sourceModified": "2026-12-28T10:07:35+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-d3924141ccaee77d1265",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик отправил УПД и не указал причину вывода из оборота, как вывести безалкогольные напитки?",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/bezalcohol-napitki/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-tovar-ba-napitki",
+      "sourceModified": "2026-12-28T10:23:26+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-d32030ae5e3786705c7b",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как вывести из оборота товар, если поставщик передал нам для собственных нужд, но без вывода из оборота? (Радиоэлектроника)",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronika/kak-vyvesti-iz-oborota-tovar-esli-postavshchik-peredal-nam-dlya-sobstvennykh-nuzhd-no-bez-vyvoda-iz-",
+      "sourceModified": "2026-12-28T10:08:59+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-cb8fef9c9875e9e3878c",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик отправил УПД и не указал причину вывода из оборота, как вывести воду? (Упакованная вода)",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/upakovannaya-voda/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-tovar-voda",
+      "sourceModified": "2026-12-28T10:18:19+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-c4f40d872b7e47793bec",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как вывести из оборота товар, если поставщик передал нам для собственных нужд, но без вывода из оборота? (Ноутбуки и смартфоны)",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronnaya-produktsiya-noutbuki-i-smartfony/kak-vyvesti-iz-oborota-tovar-esli-postavshchik-peredal-nam-dlya-noytbyki-i-smartphony",
+      "sourceModified": "2026-12-28T10:11:58+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-a8cf72d9c8dd5a024406",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик отправил УПД и не указал причину вывода из оборота, как вывести ветеринарные препараты? (Лекарственные препараты для ветеринарного применения)",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/veterinarniye-preparaty/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-veterinarnye-preparaty",
+      "sourceModified": "2026-12-28T10:29:15+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-8d352dcade77a5617314",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик отправил УПД и не указал причину вывода из оборота, как вывести корма для животных?",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/korma-dlya-zhivotnyh/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-korma-dlya-zhivotnykh",
+      "sourceModified": "2026-12-28T10:32:00+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-87ddd7872d08612f8128",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик отправил УПД и не указал причину вывода из оборота, как вывести кресла-коляски?",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/kresla-kolyaski/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-tovar-kresla-kolyaski",
+      "sourceModified": "2026-12-28T10:22:04+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-7b4f33ff35f7964cadf6",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик отправил УПД и не указал причину вывода из оборота, как вывести растительные масла?",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/rastitelnye-masla/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-rastitelnye-masla",
+      "sourceModified": "2026-12-28T10:26:57+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-69df527dc56a1d915312",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик отправил УПД и не указал причину вывода из оборота, как вывести ТСР? (Технические средства реабилитации)",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/tehnicheskie-sredstva-reabilitacii/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-tsr",
+      "sourceModified": "2026-12-28T10:27:57+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-4e20b5e9634fd6f777dc",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик отправил УПД и не указал причину вывода из оборота, как вывести безалкогольное пиво?",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/bezalkogolnoe-pivo/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-bezalkogolnoe-pivo",
+      "sourceModified": "2026-12-28T10:25:51+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-4a0ce1fdb36fdd07382c",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик отправил УПД и не указал причину вывода из оборота, как вывести товар? (Легкая промышленность)",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/legkaya-promishlennost/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-tovar-ob",
+      "sourceModified": "2026-12-28T10:06:23+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-47e176943c583d7613df",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Схема 334 - Регистрация в системе маркировки Честный знак для лекарственных препаратов сведений о перемещении лекарственных препаратов между зонами таможенного контроля",
+      "body": "Схема 334 - Регистрация сведений о перемещении лекарственных препаратов между зонами таможенного контроля.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/import-lp-mdlp/skhema-334-registratsiya-v-fgis-mdlp-svedeniy-o-peremeshchenii-lekarstvennykh-preparatov-mezhdu-zonami-tamozhennogo-kontrolya",
+      "sourceModified": "2026-12-28T10:03:48+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Сервисы ЦРПТ",
+      "series": "МДЛП · Инструкции по работе с лекарствами"
+    },
+    {
+      "id": "crpt-kb-3c3367f559960cbbbe14",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик отправил УПД и не указал причину вывода из оборота, как вывести товар? (БАД)",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/badi/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-tovar-bad",
+      "sourceModified": "2026-12-28T10:19:23+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-1467d73ed8e55c6df8b0",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик отправил УПД и не указал причину вывода из оборота, как вывести товар? (Медицинские изделия)",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/medicinskie-izdeliya/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-tovar-meditsinskie-izde",
+      "sourceModified": "2026-12-28T10:24:39+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-0aee1e245c04ce4ca949",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик отправил УПД и не указал причину вывода из оборота, как вывести молочную продукцию? (Молочная продукция)",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/molochnaya-produkciya/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-tovar-moloko",
+      "sourceModified": "2026-12-28T10:16:43+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-0a584a381ab8a381105b",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик отправил УПД и не указал причину вывода из оборота, как вывести антисептики?",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/antiseptiki/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-tovar-antiseptiki",
+      "sourceModified": "2026-12-28T10:20:27+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-04c7210be7b29fbe8278",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Поставщик отправил УПД и не указал причину вывода из оборота, как вывести икру рыб? (Морепродукты (икра))",
+      "body": "В случае если маркированный товар приобретается для использования в целях, не связанных с последующей реализацией (продажей), но поставщик направил универсальный передаточный документ (УПД) без вывода из оборота, то покупателю необходимо передать сведения о выбытии маркированного товара в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/ikra-lasosevyh-ryb/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-ikru-ryb",
+      "sourceModified": "2026-12-28T10:30:53+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "body": "В выпуске — Проверка соответствия GTIN в номере партии набора при формировании упаковки для некоторых товарных групп · Тип упаковки из карточки товара при выгрузке кодов маркировки по фильтрам · Оценка производителей для некоторых товарных групп.",
+      "id": "chz-a04999a836eeb7c2f2f3",
+      "kind": "Что нового в системе",
+      "published": "2026-12-25",
+      "publisher": "Честный знак",
+      "title": "Что нового в системе с 21.12.2026 по 25.12.2026",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/info/releasenotes/chto-novogo-v-sisteme-s-21-12-2026-po-25-12-2026/",
+      "addedAt": "2026-12-28",
+      "topic": "Сервисы ЦРПТ"
+    },
     {
       "id": "crpt-kb-fba03dc4fa09e6102c01",
       "published": "2026-12-25",
@@ -493,6 +834,16 @@
       "publisher": "Портал документации ЦРПТ",
       "url": "https://docs.crpt.ru/gismt/%D0%A7%D1%82%D0%BE_%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5_21_12_2026_25_12_2026/",
       "addedAt": "2026-12-25",
+      "topic": "Практика"
+    },
+    {
+      "body": "ЦРПТ переносит сообщения об обновлениях системы на портал документации. В переходный период записи дублируются в разделе новостей.",
+      "id": "chz-c9e314a657ac077156f3",
+      "kind": "Что нового в системе",
+      "published": "2026-12-25",
+      "publisher": "Честный знак",
+      "title": "Новости переедут в 2027",
+      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/info/releasenotes/novosti-skoro-pereedut/",
       "topic": "Практика"
     },
     {
@@ -1593,7 +1944,7 @@
       "kind": "Вебинар ЦРПТ",
       "published": "2026-12-22",
       "publisher": "Программа и регистрация",
-      "title": "Маркировка игр и игрушек. Подготовка 1 марта 2027",
+      "title": "Маркировка игр и игрушек. Подготовка к 1 марта 2027",
       "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/lectures/vebinary/?ELEMENT_ID=526175",
       "addedAt": "2026-12-22",
       "topic": "Мероприятия"
@@ -3758,16 +4109,6 @@
       "publisher": "Честный знак",
       "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronika/chto-delat-s-nemarkirovannymi-ostatkami-posle-01-12-26-esli-poyavilas-neobkhodimost-v-oborote-vozvra",
       "addedAt": "2026-12-16",
-      "topic": "Практика"
-    },
-    {
-      "id": "chz-c9e314a657ac077156f3",
-      "published": "2026-12-18",
-      "kind": "Что нового в системе",
-      "title": "Новости скоро переедут",
-      "body": "ЦРПТ переносит сообщения об обновлениях системы на портал документации. В переходный период записи дублируются в разделе новостей.",
-      "publisher": "Честный знак",
-      "url": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/info/releasenotes/novosti-skoro-pereedut/",
       "topic": "Практика"
     },
     {
@@ -10144,9 +10485,8 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1646, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
+            "text": "https://www.alta.ru/tamdoc/26ps1646/",
             "state": "matched",
-            "source": "pravo",
             "operative": "ПП РФ № 1682, п. 2 «а»"
           }
         },
@@ -10159,9 +10499,8 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1646, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
+            "text": "https://www.alta.ru/tamdoc/26ps1646/",
             "state": "matched",
-            "source": "pravo",
             "operative": "ПП РФ № 1682, п. 3 «в5»"
           }
         },
@@ -10174,9 +10513,8 @@
           "lawCheck": {
             "identity": "2027-10-01",
             "point": "ПП РФ № 1646, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
+            "text": "https://www.alta.ru/tamdoc/26ps1646/",
             "state": "matched",
-            "source": "pravo",
             "operative": "ПП РФ № 1682, п. 3 «в5»"
           }
         },
@@ -10189,9 +10527,8 @@
           "lawCheck": {
             "identity": "2028-02-01",
             "point": "ПП РФ № 1646, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
+            "text": "https://www.alta.ru/tamdoc/26ps1646/",
             "state": "matched",
-            "source": "pravo",
             "operative": "ПП РФ № 1682, п. 3 «в5», п. 3 «в6»"
           }
         },
@@ -10204,9 +10541,8 @@
           "lawCheck": {
             "identity": "2029-03-01",
             "point": "ПП РФ № 1646, п. 3, 9",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
+            "text": "https://www.alta.ru/tamdoc/26ps1646/",
             "state": "matched",
-            "source": "pravo",
             "operative": "ПП РФ № 1682, п. 3 «г2», п. 93"
           }
         },
@@ -10219,9 +10555,8 @@
           "lawCheck": {
             "identity": "2030-09-01",
             "point": "ПП РФ № 1646, п. 9",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
+            "text": "https://www.alta.ru/tamdoc/26ps1646/",
             "state": "matched",
-            "source": "pravo",
             "operative": "ПП РФ № 1682, п. 93, п. 131"
           }
         }
@@ -10247,9 +10582,8 @@
           "lawCheck": {
             "identity": "2025-05-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10260,9 +10594,8 @@
           "lawCheck": {
             "identity": "2025-07-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10273,9 +10606,8 @@
           "lawCheck": {
             "identity": "2026-09-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10286,9 +10618,8 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           },
           "scope": "Для продукции, произведённой с 01.12.2027, указывают коды единиц или упаковок."
         }
@@ -10313,9 +10644,8 @@
           "lawCheck": {
             "identity": "2026-09-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10326,9 +10656,8 @@
           "lawCheck": {
             "identity": "2026-12-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10339,9 +10668,8 @@
           "lawCheck": {
             "identity": "2027-11-01",
             "point": "ПП РФ № 1682, п. 3, 86",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           },
           "scope": "Для продукции, произведённой по 30.04.2029 включительно, указывают код товара и количество."
         },
@@ -10353,9 +10681,8 @@
           "lawCheck": {
             "identity": "2029-05-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           },
           "scope": "Для продукции, произведённой с 01.05.2029, указывают коды единиц или упаковок."
         }
@@ -10709,9 +11036,8 @@
           "lawCheck": {
             "identity": "2026-08-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10722,9 +11048,8 @@
           "lawCheck": {
             "identity": "2026-10-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10735,9 +11060,8 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1682, п. 93",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           },
           "scope": "Для продукции, произведённой по 29.02.2028 включительно, указывают код товара, количество и номер партии."
         },
@@ -10749,9 +11073,8 @@
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1682, п. 93",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           },
           "scope": "Для продукции, произведённой с 01.03.2028, указывают коды единиц или упаковок."
         }
@@ -10911,9 +11234,8 @@
           "lawCheck": {
             "identity": "2025-12-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10924,9 +11246,8 @@
           "lawCheck": {
             "identity": "2026-04-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10937,9 +11258,8 @@
           "lawCheck": {
             "identity": "2026-06-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         },
         {
@@ -10950,9 +11270,8 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1682, п. 3, 86",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           },
           "scope": "Для продукции, произведённой по 31.05.2027 включительно, указывают код товара и количество."
         },
@@ -10965,9 +11284,8 @@
           "lawCheck": {
             "identity": "2028-10-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/24ps1682/",
+            "state": "matched"
           }
         }
       ],
@@ -13156,9 +13474,8 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1633, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300115&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1633/",
+            "state": "matched"
           }
         },
         {
@@ -13169,9 +13486,8 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1633, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300115&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1633/",
+            "state": "matched"
           }
         },
         {
@@ -13182,9 +13498,8 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1633, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300115&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1633/",
+            "state": "matched"
           }
         },
         {
@@ -13196,9 +13511,8 @@
           "lawCheck": {
             "identity": "2028-02-29",
             "point": "ПП РФ № 1633, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300115&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1633/",
+            "state": "matched"
           }
         },
         {
@@ -13209,9 +13523,8 @@
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1633, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300115&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1633/",
+            "state": "matched"
           }
         }
       ],
@@ -19816,12 +20129,11 @@
     ]
   },
   "catalogueAudit": {
-    "checkedAt": "2026-12-25",
-    "available": false,
+    "checkedAt": "2026-12-28",
+    "available": true,
     "mode": "snapshot",
     "projects": 53,
-    "mapped": 53,
-    "attemptedAt": "2026-12-27"
+    "mapped": 53
   },
   "deadlineAudit": {
     "schema": 3,
@@ -19963,11 +20275,8 @@
         "mode": "text"
       },
       "24ps1682": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202411300041",
-        "edition": 496345,
-        "editionDate": "20260818"
+        "source": "alta",
+        "mode": "text"
       },
       "24ps1683": {
         "source": "alta",
@@ -20058,11 +20367,8 @@
         "mode": "text"
       },
       "26ps1633": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202611300115",
-        "edition": 501093,
-        "editionDate": "20270301"
+        "source": "alta",
+        "mode": "text"
       },
       "26ps1634": {
         "source": "pravo",
@@ -20072,23 +20378,20 @@
         "editionDate": "20270301"
       },
       "26ps1646": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202612010031",
-        "edition": 501346,
-        "editionDate": "20270301"
+        "source": "alta",
+        "mode": "text"
       }
     },
     "sourceCounts": {
-      "alta": 56,
-      "pravo": 4
+      "alta": 59,
+      "pravo": 1
     },
     "totalGroups": 57,
     "futureTotal": 115,
     "futureBound": 115,
     "futureMatched": 86,
     "checkedAt": "2026-12-16",
-    "attemptedAt": "2026-12-27",
+    "attemptedAt": "2026-12-28",
     "documentsRead": 60,
     "documentsTotal": 60,
     "rules": 225,
@@ -20124,81 +20427,63 @@
   },
   "newsSources": {
     "oneC": {
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "available": true
     },
     "documents": {
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "available": true
     },
     "webinars": {
-      "checkedAt": "2026-12-25",
-      "available": false,
-      "mode": "snapshot",
-      "attemptedAt": "2026-12-27"
+      "checkedAt": "2026-12-28",
+      "available": true,
+      "mode": "snapshot"
     },
     "videos": {
-      "checkedAt": "2026-12-25",
-      "available": false,
-      "mode": "snapshot",
-      "attemptedAt": "2026-12-27"
+      "checkedAt": "2026-12-28",
+      "available": true,
+      "mode": "snapshot"
     },
     "federal": {
       "checkedAt": "2026-12-21",
       "available": false,
-      "attemptedAt": "2026-12-27"
+      "attemptedAt": "2026-12-28"
     },
     "operator": {
-      "available": false,
-      "checkedAt": "2026-12-25",
+      "available": true,
+      "checkedAt": "2026-12-28",
       "mode": "snapshot",
-      "attemptedAt": "2026-12-27"
+      "attemptedAt": "2026-12-28"
     },
     "info": {
-      "checkedAt": "2026-12-25",
-      "available": false,
-      "mode": "snapshot",
-      "attemptedAt": "2026-12-27"
+      "checkedAt": "2026-12-28",
+      "available": true,
+      "mode": "snapshot"
     }
   },
   "knowledgeNews": {
-    "checkedAt": "2026-12-27",
-    "attemptedAt": "2026-12-27",
+    "checkedAt": "2026-12-28",
+    "attemptedAt": "2026-12-28",
     "available": true,
     "seen": {
-      "10977fa94b84815850e4": "2026-12-24T15:50:16+03:00",
-      "47426b54d7e35d9e682f": "2026-12-24T15:45:48+03:00",
       "0aa57f70e197a4a0c8f1": "2026-12-25T15:03:23+03:00",
       "4cd8a9f44109df48453c": "2026-12-25T15:54:24+03:00",
       "cafb5c486a0b974a8f5c": "2026-12-25T15:26:56+03:00",
-      "f12122f8c376e1146c0c": "2026-12-24T09:21:10+03:00",
-      "bd13fcc8ba0b265e2ca9": "2026-12-24T16:01:06+03:00",
       "b3264f06e66c5bfbbf4e": "2026-12-25T10:35:19+03:00",
-      "7fbbbec653c5593bafe0": "2026-12-24T15:39:24+03:00",
       "5cc4952a15a4e6d741ea": "2026-12-25T15:40:16+03:00",
       "86027335732a2cf71994": "2026-12-25T15:47:30+03:00",
-      "d3c501ebc26b365655e8": "2026-12-24T13:18:51+03:00",
       "00420641fb36e4354229": "2026-12-25T15:44:17+03:00",
       "d419ec5fdd79592990cd": "2026-12-25T09:11:22+03:00",
       "7ab06cfba6486da5ef76": "2026-12-25T16:48:30+03:00",
-      "49b80cde8aad3d270002": "2026-12-24T15:30:39+03:00",
-      "957766210d74c0043c9d": "2026-12-24T10:01:15+03:00",
-      "e416e539fe347883a591": "2026-12-24T13:14:46+03:00",
       "4739040774727beac04f": "2026-12-25T14:55:28+03:00",
       "fba03dc4fa09e6102c01": "2026-12-25T16:21:20+03:00",
-      "7c16585cf1a17c63cfb5": "2026-12-24T10:18:48+03:00",
-      "fb32cdaef8f512d9b1b2": "2026-12-24T09:34:48+03:00",
-      "ca6c13db788eb531260e": "2026-12-24T16:28:21+03:00",
       "372c1b4ecd3a702d6de0": "2026-12-25T09:42:34+03:00",
-      "8a1729bff8c96dd8ac52": "2026-12-24T09:31:25+03:00",
-      "aac7b76ced5bcaddff25": "2026-12-24T16:57:12+03:00",
       "1ae42f53c27eb3842ef4": "2026-12-25T13:29:13+03:00",
       "bc2e3a15601be2b06138": "2026-12-25T17:03:36+03:00",
       "c0773e2d3d1ed4f4aa0c": "2026-12-25T17:02:11+03:00",
       "f2857e10aaa7806795e7": "2026-12-25T11:07:23+03:00",
       "827286dfd79f1d2e3a14": "2026-12-25T08:17:14+03:00",
       "fe2668ec31c765e4b861": "2026-12-25T08:15:47+03:00",
-      "1f225e9135a049e1c677": "2026-12-24T16:51:49+03:00",
       "19d306b7ba1758809149": "2026-12-25T08:18:31+03:00",
       "d9ec4d0ba26420de5caf": "2026-12-25T08:27:52+03:00",
       "a2a25024c1e644367ab2": "2026-12-25T08:20:46+03:00",
@@ -20211,14 +20496,33 @@
       "9a8fa89363d3d427a928": "2026-12-25T08:21:47+03:00",
       "2e0fbd375e8d82d61c39": "2026-12-25T08:12:44+03:00",
       "2e90f1594284120e1a9c": "2026-12-25T08:22:43+03:00",
-      "93b47ead5fbc46365661": "2026-12-24T12:19:34+03:00",
-      "c18a868b4b64759dd3fd": "2026-12-24T12:20:01+03:00",
       "bac1dba439e193730044": "2026-12-25T08:14:00+03:00",
       "d840d5cb3d2ea94f3b0b": "2026-12-25T18:29:14+03:00",
       "17006ba0a10d344bbbd8": "2026-12-25T13:36:18+03:00",
       "eeca34b264b6c4ac94d1": "2026-12-25T13:50:39+03:00",
       "b8934c547fae53c02973": "2026-12-25T12:13:21+03:00",
-      "047ab03d20018dc60acc": "2026-12-25T12:51:14+03:00"
+      "047ab03d20018dc60acc": "2026-12-25T12:51:14+03:00",
+      "47e176943c583d7613df": "2026-12-28T10:03:48+03:00",
+      "0aee1e245c04ce4ca949": "2026-12-28T10:16:43+03:00",
+      "cb8fef9c9875e9e3878c": "2026-12-28T10:18:19+03:00",
+      "4a0ce1fdb36fdd07382c": "2026-12-28T10:06:23+03:00",
+      "3c3367f559960cbbbe14": "2026-12-28T10:19:23+03:00",
+      "0a584a381ab8a381105b": "2026-12-28T10:20:27+03:00",
+      "87ddd7872d08612f8128": "2026-12-28T10:22:04+03:00",
+      "1467d73ed8e55c6df8b0": "2026-12-28T10:24:39+03:00",
+      "04c7210be7b29fbe8278": "2026-12-28T10:30:53+03:00",
+      "d3924141ccaee77d1265": "2026-12-28T10:23:26+03:00",
+      "69df527dc56a1d915312": "2026-12-28T10:27:57+03:00",
+      "d32030ae5e3786705c7b": "2026-12-28T10:08:59+03:00",
+      "a8cf72d9c8dd5a024406": "2026-12-28T10:29:15+03:00",
+      "7b4f33ff35f7964cadf6": "2026-12-28T10:26:57+03:00",
+      "8d352dcade77a5617314": "2026-12-28T10:32:00+03:00",
+      "f6b4b7ee23fed5fcbacd": "2026-12-28T10:15:08+03:00",
+      "ff706d21d29ddf82dae6": "2026-12-28T10:33:39+03:00",
+      "4e20b5e9634fd6f777dc": "2026-12-28T10:25:51+03:00",
+      "f2b1569a214cac0f15a8": "2026-12-28T10:13:45+03:00",
+      "c4f40d872b7e47793bec": "2026-12-28T10:11:58+03:00",
+      "d4b5561089d20d5699ea": "2026-12-28T10:07:35+03:00"
     },
     "retry": {}
   }
