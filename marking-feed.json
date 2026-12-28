@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 47,
+  "revision": 48,
   "checkedAt": "2026-12-28",
   "calendarAsOf": "2026-12-28",
   "news": [
@@ -61,6 +61,19 @@
       "topic": "Мероприятия"
     },
     {
+      "id": "crpt-kb-fff896b1ae4af80a4e9a",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Участник продает промаркированный товар другому юридическому лицу для собственных нужд - кто и как выводит из оборота? (Кресла-коляски)",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать сведения в систему…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/kresla-kolyaski/uchastnik-prodaet-promarkirovannyy-tovar-drugomu-yuridicheskomu-litsu-dlya-sobstvennykh-nuzhd-kto-i-kresla-kolyaski",
+      "sourceModified": "2026-12-28T11:57:03+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
       "id": "crpt-kb-ff706d21d29ddf82dae6",
       "published": "2026-12-28",
       "kind": "База знаний ЦРПТ",
@@ -72,6 +85,49 @@
       "indexedChange": "2026-12-28",
       "addedAt": "2026-12-28",
       "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-f7e4699323de760ab5c0",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Организация приобретает мясо и мясные изделия для собственных нужд и не является участником, как осуществить отгрузку товара?",
+      "body": "Если организация НЕ относится к сегменту HoReCa и приобретает товар исключительно для собственных нужд (для целей, не связанных с последующей реализацией), то вывод товара из оборота осуществляет продающая сторона.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/myaso-i-myasnye-izdeliya/organizatsiya-priobretaet-myaso-i-myasnye-izdeliya-dlya-sobstvennykh-nuzhd-i-ne-yavlyaetsya-uchastni",
+      "sourceModified": "2026-12-28T11:21:27+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-f6cab32cc85b4ae90c10",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Каким образом работать аптеке/медицинской организации в упрощенном режиме системы маркировки Честный знак для лекарственных препаратов при обратном порядке акцептования?",
+      "body": "Последовательность передачи сведений в упрощённом режиме работы системы маркировки Честный знак для лекарственных препаратов при обратном порядке: 1.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/kakim-obrazom-rabotat-apteke-meditsinskoy-organizatsii-v-uproshchennom-rezhime-sistemy-markirovki-chestnyy-znak-dlya-lekarstvennykh-preparatov-pri-obratnom-poryadke-aktseptovaniya",
+      "sourceModified": "2026-12-28T13:37:32+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-16",
+      "changedAt": "2026-12-28",
+      "topic": "Практика",
+      "series": "МДЛП · Оборот лекарств"
+    },
+    {
+      "id": "crpt-kb-f6b9c7f9df88a7fa7508",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Лекарственные препараты передаются от поставщика к грузополучателю, но при этом покупателем (кому переходит право собственности) является третье лицо. Как в данном случае регистрировать операции перемещения ЛП?",
+      "body": "Вне зависимости от того, кто производит оплату за товар, применяются стандартные схемы передачи товара 415/416 между поставщиком и грузополучателем, то есть теми, кто физически взаимодействует с товаром.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/lekarstvennye-preparaty-peredayutsya-ot-postavshchika-k-gruzopoluchatelyu-no-pri-etom-pokupatelem-kopokupatelem-komu-perekhodit-pravo-sobstvennosti-yavlyaetsya-trete-litso-kak-v-dannom-sluchae-registrirovat-operatsii-peremeshcheniya-lp",
+      "sourceModified": "2026-12-28T14:39:52+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-16",
+      "changedAt": "2026-12-28",
+      "topic": "Практика",
+      "series": "МДЛП · Оборот лекарств"
     },
     {
       "id": "crpt-kb-f6b4b7ee23fed5fcbacd",
@@ -95,6 +151,241 @@
       "publisher": "Честный знак",
       "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/myaso-i-myasnye-izdeliya/kak-vyvesti-iz-oborota-myaso-i-myasnye-izdeliya-esli-postavshchik-peredal-tovar-nam-dlya-sobstvennykh",
       "sourceModified": "2026-12-28T10:13:45+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-f27c76f45f2713f22da9",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Организация приобретает удобрения для собственных нужд и не является участником, как осуществить отгрузку?",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать сведения в систему…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/ydobreniya/organizatsiya-priobretaet-udobreniya-dlya-sobstvennykh-nuzhd-i-ne-yavlyaetsya-uchastnikom-kak-osushch",
+      "sourceModified": "2026-12-28T11:13:56+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-f23d09e75161e6089565",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Шины приняты в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота? (Шины и покрышки)",
+      "body": "Вывод товара из оборота может осуществить только тот участник оборота товаров, кто по данным системы маркировки «Честный Знак» является его владельцем.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/shini-pokrishki/tovar-prinyat-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oborota-shiny",
+      "sourceModified": "2026-12-28T14:25:07+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-f0ebc2be56653321a74b",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как списать коды маркировки? (Оптоволокно)",
+      "body": "Ф ункционал создания документа «Списание» недоступен.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/optovolokno/kak-spisat-kody-markirovki-optovolokno",
+      "sourceModified": "2026-12-28T10:53:39+03:00",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-f0aa28171a4ee37ae2e6",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Товар принят в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота? (Кресла-коляски)",
+      "body": "Вывод товара из оборота может осуществить только тот участник оборота товаров, кто по данным системы маркировки «Честный Знак» является его владельцем.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/kresla-kolyaski/tovar-prinyat-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oborota-izdeliya",
+      "sourceModified": "2026-12-28T14:29:38+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-f02efde6cead19ff10ae",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как производится вывод ЛП из оборота в больницах и аптеках, относящихся к гос. структурам МВД, МЧС, Министерства обороны и подобным с закрытой лицензией?",
+      "body": "В рамках «закрытой» лицензии вывод из оборота лекарственных препаратов (ЛП) регистрировать не нужно.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/kak-proizvoditsya-vyvod-lp-iz-oborota-v-bolnitsakh-i-aptekakh-otnosyashchikhsya-k-gos-strukturam-mvd-mchs-ministerstva-oborony-i-podobnym-s-zakrytoy-litsenziey",
+      "sourceModified": "2026-12-28T13:10:00+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-ec2505d4925eafc6719c",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Участник продает промаркированные антисептики другому юридическому лицу для собственных нужд - кто и как выводит из оборота?",
+      "body": "При продаже антисептиков/дезинфицирующих средств юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/antiseptiki/uchastnik-prodaet-promarkirovannyy-tovar-drugomu-yuridicheskomu-litsu-dlya-sobstvennykh-nuzhd-kto-i-antiseptiki",
+      "sourceModified": "2026-12-28T11:54:51+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-ebf95d573b709cf966f4",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществить отгрузку товаров (участнику/неучастнику) с выводом из оборота? (не HoReCa)",
+      "body": "Если организация НЕ относится к сегменту HoReCa и приобретает товар исключительно для собственных нужд (для целей, не связанных с последующей реализацией), то вывод товара из оборота осуществляет продающая сторона.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/ikra-lasosevyh-ryb/kak-osushchestvit-otgruzku-ikry-uchastniku-neuchastniku-s-vyvodom-iz-oborota",
+      "sourceModified": "2026-12-28T13:52:27+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-e630ec207f5ac01ec042",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Подача документа \"Приемка\" по отгрузке, отправленной до обязательства использования ЭДО (Фотоаппараты)",
+      "body": "Для подачи сведений о приемке товара через личный кабинет (ЛК) системы маркировки «Честный Знак» в ручном режиме необходимо выполнить следующие действия: 1.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/photoapparati/podacha-dokumenta-priemka-po-otgruzke-otpravlennoy-do-obyazatelstva-ispolzovaniya-edo-photo",
+      "sourceModified": "2026-12-28T14:48:11+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-e61ccd650e73c64c79d1",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Какую версию локального модуля использовать розничным точкам продажи лекарственных препаратов/аптекам?",
+      "body": "С 1 сентября 2025 года стало обязательным использование офлайн-проверок кодов маркировки в рамках разрешительного режима по лекарственным препаратам (ЛП), поэтому установка Локального модуля является обязательной.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/kakuyu-versiyu-lokalnogo-modulya-ispolzovat-roznichnym-tochkam-prodazhi-lekarstvennyykh-preparatov-aptekam",
+      "sourceModified": "2026-12-28T13:54:48+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-e3c5ee0c71308e173c0a",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществить отгрузку кормов (участнику/неучастнику) с выводом из оборота?",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать сведения в систему…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/korma-dlya-zhivotnyh/kak-osushchestvit-otgruzku-kormov-uchastniku-neuchastniku-s-vyvodom-iz-oborota",
+      "sourceModified": "2026-12-28T13:53:59+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-e254a1bf15262af3214a",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Подача документа \"Приемка\" по отгрузке, отправленной до обязательства использования ЭДО (Легкая промышленность)",
+      "body": "Для подачи сведений о приемке товара через личный кабинет (ЛК) системы маркировки «Честный Знак» в ручном режиме необходимо выполнить следующие действия: 1.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/legkaya-promishlennost/podacha-dokumenta-priemka-po-otgruzke-otpravlennoy-do-obyazatelstva-ispolzovaniya-edo-legprom",
+      "sourceModified": "2026-12-28T14:46:39+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-e1ecc8e0e0d96bc182b5",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществить отгрузку товаров (участнику/неучастнику) с выводом из оборота? (не HoReCa)",
+      "body": "Если организация НЕ относится к сегменту HoReCa и приобретает товар исключительно для собственных нужд (для целей, не связанных с последующей реализацией), то вывод товара из оборота осуществляет продающая сторона.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/bezalcohol-napitki/uchastnik-prodaet-promarkirovannyy-tovar-drugomu-yuridicheskomu-litsu-dlya-sobstvennykh-nuzhd-kto-i-ba-pivo-ba-napitki",
+      "sourceModified": "2026-12-28T11:58:37+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-e18051fe72a778563176",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Товар принят в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота? (Безалкогольное пиво)",
+      "body": "Вывод товара из оборота может осуществить только тот участник оборота товаров, кто по данным системы маркировки «Честный Знак» является его владельцем.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/bezalkogolnoe-pivo/tovar-prinyat-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oborota-b",
+      "sourceModified": "2026-12-28T14:12:14+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-e11047c98a4c5af370ad",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Организация приобретает моторные масла для собственных нужд и не является участником, как осуществить отгрузку товара?",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать сведения в систему…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/motornye-masla/organizatsiya-priobretaet-motornye-masla-dlya-sobstvennykh-nuzhd-i-ne-yavlyaetsya-uchastnikom-kak-os",
+      "sourceModified": "2026-12-28T11:19:38+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-e034dc931cda21f13156",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать с кормами для животных в отдаленных и труднодоступных местностях? (Корма для животных)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/korma-dlya-zhivotnyh/kak-rabotat-s-kormami-dlya-zhivotnykh-v-otdalennykh-i-trudnodostupnykh-mestnostyakh",
+      "sourceModified": "2026-12-28T17:03:21+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-e03351750e5c76524ef4",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как списать коды маркировки? (Детские игрушки)",
+      "body": "Ф ункционал создания документа «Списание» недоступен.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/detskie-igrushki/kak-spisat-kody-markirovki-detskie-igrushki",
+      "sourceModified": "2026-12-28T10:51:44+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-df65b06094c3f9f84339",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Подача документа \"Приемка\" по отгрузке, отправленной до обязательства использования ЭДО (Шины)",
+      "body": "Для подачи сведений о приемке товара через личный кабинет (ЛК) системы маркировки «Честный Знак» в ручном режиме необходимо выполнить следующие действия: 1.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/shini-pokrishki/podacha-dokumenta-priemka-po-otgruzke-otpravlennoy-do-obyazatelstva-ispolzovaniya-edo-shiny",
+      "sourceModified": "2026-12-28T14:49:39+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-d819563b78c30f63c1e4",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Натуральный мех принят в рамках договора комиссии/агентского договора. Кто должен выводить его из оборота? (Шубы)",
+      "body": "Вывод товара из оборота может осуществить только тот участник оборота товаров, кто по данным системы маркировки «Честный Знак» является его владельцем.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/meha/naturalnyy-mekh-prinyat-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-ego-iz-o",
+      "sourceModified": "2026-12-28T14:09:52+03:00",
       "indexedChange": "2026-12-28",
       "addedAt": "2026-12-28",
       "topic": "Практика"
@@ -139,6 +430,32 @@
       "topic": "Практика"
     },
     {
+      "id": "crpt-kb-d315acc1e603f193b7ef",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Косметика, бытовая химия и товары личной гигиены приняты в рамках договора комиссии/агентского договора. Кто должен выводить их из оборота?",
+      "body": "Вывод из оборота продукции осуществляет только тот участник оборота товаров, кто является его владельцем на основании универсального передаточного документа (УПД).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/kosmetika-bytovaya-himiya/kosmetika-bytovaya-khimiya-i-tovary-lichnoy-gigieny-prinyaty-v-ramkakh-dogovora-komissii-agentskogo-",
+      "sourceModified": "2026-12-28T14:10:22+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-cd39a87083f5f1db2510",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществлять работу с маркировкой в отдаленных от сетей связи местностях? (Моторные масла)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/motornye-masla/kak-osushchestvlyat-rabotu-s-markirovkoy-v-otdalennykh-ot-setey-svyazi-mestnostyakh-motornye-masla",
+      "sourceModified": "2026-12-28T16:45:41+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
       "id": "crpt-kb-cb8fef9c9875e9e3878c",
       "published": "2026-12-28",
       "kind": "База знаний ЦРПТ",
@@ -147,6 +464,58 @@
       "publisher": "Честный знак",
       "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/upakovannaya-voda/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-tovar-voda",
       "sourceModified": "2026-12-28T10:18:19+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-ca0de62c1ddd8c215112",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Организация приобретает строительные материалы для собственных нужд и не является участником, как осуществить отгрузку?",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать сведения в систему…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/stroitelnye-materialy/organizatsiya-priobretaet-stroitelnye-materialy-dlya-sobstvennykh-nuzhd-i-ne-yavlyaetsya-uchastnikom",
+      "sourceModified": "2026-12-28T11:18:16+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-c977c39d7089676e57f7",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Обязательно ли устанавливать ТС ПИоТ, если касса взаимодействует с системой маркировки и локальным модулем по действующему токену разрешительного режима?",
+      "body": "Продлен ли токен для разрешительного режима?",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/obschie-voprosy-gis/obyazatelno-li-ustanavlivat-ts-piot-esli-kassa-vzaimodeystvuet-s-sistemoy-markirovki-i-lokalnym-modu",
+      "sourceModified": "2026-12-28T12:06:49+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Розница"
+    },
+    {
+      "id": "crpt-kb-c894e4a7d57b0fd1c634",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществить отгрузку (участнику/неучастнику) с выводом из оборота? (Технические средства реабилитации)",
+      "body": "Если организация НЕ относится к протезно-ортопедическому предприятию, которое использует маркированные комплектующие при изготовлении протезно-ортопедических изделий, а также к лечебному-профилактическому учреждению (ЛПУ) / медицинскому учреждению (МУ) / больнице и приобретает товар…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/tehnicheskie-sredstva-reabilitacii/kak-osushchestvit-otgruzku-uchastniku-neuchastniku-s-vyvodom-iz-oborota-tekhnicheskie-sredstva-reabi",
+      "sourceModified": "2026-12-28T13:58:17+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-c54f88db37d6ca58f3f4",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Организация приобретает косметику, бытовую химию и товары личной гигиены для собственных нужд и не является участником, как осуществить отгрузку товара? (Косметика, бытовая химия и товары личной гигиены)",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать сведения в систему…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/kosmetika-bytovaya-himiya/organizatsiya-priobretaet-kosmetiku-bytovuyu-khimiyu-i-tovary-lichnoy-gigieny-dlya-sobstvennykh-nuzh",
+      "sourceModified": "2026-12-28T11:33:54+03:00",
       "indexedChange": "2026-12-28",
       "addedAt": "2026-12-28",
       "topic": "Практика"
@@ -165,6 +534,99 @@
       "topic": "Практика"
     },
     {
+      "id": "crpt-kb-bfa35aca887d01b04219",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Схема 702 - Оприходование",
+      "body": "Назначение механизма оприходования (схема 702 \"Регистрация сведений об оприходовании\"): При возникновении проблем с регистрацией сведений об обороте лекарственных препаратов (ЛП) действует упрощенный процесс осуществления приемки ЛП, не требующий подтверждения приемки ЛП со стороны поставщика.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/skhema-702-oprikhodovanie",
+      "sourceModified": "2026-12-28T13:45:27+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика",
+      "series": "МДЛП · Оборот лекарств"
+    },
+    {
+      "id": "crpt-kb-bd303d5bd420697b7a7e",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как списать коды маркировки? (Титановая металлопродукция)",
+      "body": "Ф ункционал создания документа «Списание» недоступен.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/titanovaya-metalloprodukcia/kak-spisat-kody-markirovki-titanovaya-metalloproduktsiya",
+      "sourceModified": "2026-12-28T10:57:02+03:00",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-b1ce589b94b09cf7a3e2",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как списать коды маркировки? (Электронные системы доставки никотина)",
+      "body": "Ф ункционал создания документа «Списание» недоступен.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronnaya-produkciya-elektronnye-sistemy-dostavki-nikotina/kak-spisat-kody-markirovki-noutbuki-i-smartfony-elektronnye-sistemy-dostavki-nikotina-",
+      "sourceModified": "2026-12-28T11:01:59+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-af11a32aba0c738d3593",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Схема 471 – Смена владельца лекарственных препаратов при поставках в рамках государственного лекарственного обеспечения с использованием промежуточных складов поставщиков логистических услуг",
+      "body": "При осуществлении поставок лекарственных препаратов (далее - ЛП) в рамках государственного лекарственного обеспечения (ГЛО) могут использоваться промежуточные склады поставщиков логистических услуг.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/skhema-471-smena-vladeltsa-pri-postavkakh-v-ramkakh-gosudarstvennogo-lekarstvennogo-obespecheniya",
+      "sourceModified": "2026-12-28T13:25:14+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-16",
+      "changedAt": "2026-12-28",
+      "topic": "Практика",
+      "series": "МДЛП · Оборот лекарств"
+    },
+    {
+      "id": "crpt-kb-ae69a4ea9b1d9a80eff4",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Обувь принята в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота?",
+      "body": "Вывод товара из оборота может осуществить только тот участник оборота товаров, кто по данным системы маркировки «Честный Знак» является его владельцем.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/obuv/tovar-prinyat-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oborota-obuv",
+      "sourceModified": "2026-12-28T14:22:30+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-abf15afcc40d067ba4ae",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Молочная продукция принята в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота?",
+      "body": "Вывод из оборота молочной продукции осуществляет только тот участник оборота товаров, кто является его владельцем на основании универсального передаточного документа (УПД).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/molochnaya-produkciya/tovar-prinyat-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oborota-moloko",
+      "sourceModified": "2026-12-28T14:21:34+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-aa57618fe847d236db26",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Велосипеды приняты в рамках договора комиссии/агентского договора. Кто должен выводить их из оборота?",
+      "body": "Вывод товара из оборота может осуществить только тот участник оборота товаров, кто по данным системы маркировки «Честный Знак» является его владельцем.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/velosipedi/velsoipedy-prinyaty-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-ikh-iz-oboro",
+      "sourceModified": "2026-12-28T14:11:32+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
       "id": "crpt-kb-a8cf72d9c8dd5a024406",
       "published": "2026-12-28",
       "kind": "База знаний ЦРПТ",
@@ -173,6 +635,152 @@
       "publisher": "Честный знак",
       "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/veterinarniye-preparaty/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-veterinarnye-preparaty",
       "sourceModified": "2026-12-28T10:29:15+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-a84ee6ff05efde8faaeb",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Участник продает промаркированные БАД другому юридическому лицу для собственных нужд - кто и как выводит из оборота?",
+      "body": "При продаже биологически активных добавок к пище (БАД) юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/badi/uchastnik-prodaet-promarkirovannyy-tovar-drugomu-yuridicheskomu-litsu-dlya-sobstvennykh-nuzhd-kto-i-bad",
+      "sourceModified": "2026-12-28T11:52:58+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-a8090b8d891d208c2543",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Потеряна упаковка лекарственного препарата при перевозке, как вывести из оборота?",
+      "body": "- В случае утери лекарственного препарата (ЛП) производится списание данного препарата по схеме 552 (Регистрация сведений о выводе из оборота лекарственного препарата по различным причинам) с типом - 11 (недостача). - Если препарат утерян по вине поставщика, списание производится…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/poteryana-upakovka-lekarstvennogo-preparata-pri-perevozke-kak-vyvesti-iz-oborota",
+      "sourceModified": "2026-12-28T13:29:34+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-a63a0ad399ed9faf108c",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Духи приняты в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота? (Духи и туалетная вода)",
+      "body": "Вывод товара из оборота может осуществить только тот участник оборота товаров, кто по данным системы маркировки «Честный Знак» является его владельцем.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/parfumeriya/tovar-prinyat-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oborota-duhi",
+      "sourceModified": "2026-12-28T14:26:06+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-a5587de1daaa66f6ed2e",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как производить вывод из оборота ЛП ВЗН, которые отгружаются по гос. контракту в рамках \"закрытой\" лицензии?",
+      "body": "В рамках программы ВЗН закрытых закупок нет.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/kak-proizvodit-vyvod-iz-oborota-lp-7vzn-kotorye-otgruzhayutsya-po-gos-kontraktu-v-ramkakh-zakrytoy-litsenzii",
+      "sourceModified": "2026-12-28T13:06:17+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-9fea100bd4d401fbb024",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Организация приобретает товар для собственных нужд и не является участником, как осуществить отгрузку товара? (Ноутбуки и смартфоны)",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать сведения в систему…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronnaya-produktsiya-noutbuki-i-smartfony/organizatsiya-priobretaet-tovar-dlya-sobstvennykh-nuzhd-i-ne-yavlyaetsya-noytbyki-i-smartfony",
+      "sourceModified": "2026-12-28T11:30:10+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-9e2f6d064988b2acbf2c",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществить отгрузку товара (участнику/неучастнику) с выводом из оборота? (МОТП, АТП, НСП, НСЖ)",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо подать сведения посредством…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/tabachniye-izdeliya/kak-osushchestvit-otgruzku-tovara-uchastniku-neuchastniku-s-vyvodom-iz-oborota-tabak",
+      "sourceModified": "2026-12-28T11:48:24+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-9af1b3dacd7d0de38580",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Можно ли провести операцию отмены 416 схемы после авторазагрегации?",
+      "body": "Отзыв 416 операции после авторазагрегации возможен.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/agregirovaniye-mdlp/mozhno-li-provesti-operatsiyu-otmeny-416-skhemy-posle-avtorazagregatsii",
+      "sourceModified": "2026-12-28T13:12:40+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика",
+      "series": "МДЛП · Инструкции по работе с лекарствами"
+    },
+    {
+      "id": "crpt-kb-9a57840a241f4ea03da9",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществить отгрузку растительных масел (участнику/неучастнику) с выводом из оборота?",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать сведения в систему…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/rastitelnye-masla/kak-osushchestvit-otgruzku-rastitelnykh-masel-uchastniku-neuchastniku-s-vyvodom-iz-oborota",
+      "sourceModified": "2026-12-28T11:23:53+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-99b1a24f3eb8e37d529f",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Подача документа \"Приемка\" по отгрузке, отправленной до обязательства использования ЭДО (Обувь)",
+      "body": "Для подачи сведений о приемке товара через личный кабинет (ЛК) системы маркировки «Честный Знак» в ручном режиме необходимо выполнить следующие действия: 1.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/obuv/podacha-dokumenta-priemka-po-otgruzke-otpravlennoy-do-obyazatelstva-ispolzovaniya-edo-obuv",
+      "sourceModified": "2026-12-28T14:43:57+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-989863d49f6e9af144bd",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Товар принят в рамках договора комиссии/агентского договора. Кто должен выводить из оборота? (Легкая промышленность)",
+      "body": "Вывод товара из оборота может осуществить только тот участник оборота товаров, кто по данным системы маркировки «Честный Знак» является его владельцем.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/legkaya-promishlennost/tovar-prinyat-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oborota-legprom",
+      "sourceModified": "2026-12-28T14:23:01+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-8f0c29a2c2950ce39e15",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Безалкогольные напитки приняты в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота?",
+      "body": "Вывод из оборота безалкогольных напитков осуществляет только тот участник оборота товаров, кто является его владельцем на основании универсального передаточного документа (УПД).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/bezalcohol-napitki/tovar-prinyat-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oborota-ba-napitki",
+      "sourceModified": "2026-12-28T14:30:12+03:00",
       "indexedChange": "2026-12-28",
       "addedAt": "2026-12-28",
       "topic": "Практика"
@@ -204,6 +812,71 @@
       "topic": "Практика"
     },
     {
+      "id": "crpt-kb-873013b245120f1fcdcf",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как списать коды маркировки? (Бакалейная продукция)",
+      "body": "Ф ункционал создания документа «Списание» недоступен.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/bakaleinaya-produkciya/kak-spisat-kody-markirovki-bakaleya",
+      "sourceModified": "2026-12-28T10:55:07+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-85968f37267762bad398",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществить отгрузку фототоваров (участнику/неучастнику) с выводом из оборота?",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать сведения в систему…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/photoapparati/kak-osushchestvit-otgruzku-tovara-uchastniku-neuchastniku-s-vyvodom-iz-oborota-photo",
+      "sourceModified": "2026-12-28T11:46:02+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-8369ec7b12a7dc6e311a",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Корма приняты в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота? (Корма для животных)",
+      "body": "Вывод из оборота продукции осуществляет только тот участник оборота товаров, кто является его владельцем на основании универсального передаточного документа (УПД).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/korma-dlya-zhivotnyh/korma-prinyaty-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oborota",
+      "sourceModified": "2026-12-28T14:31:15+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-822a4f99957b461025c7",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как списать коды маркировки? (Консервированная продукция)",
+      "body": "Ф ункционал создания документа «Списание» недоступен.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/otdelnye-vidy-konservirovannyx-produktov/kak-spisat-kody-markirovki-konservirovannaya-produktsiya",
+      "sourceModified": "2026-12-28T10:49:18+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-80c017b343fccf7edc7c",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Фототовары приняты в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота? (Фотоаппараты и лампы-вспышки)",
+      "body": "Вывод товара из оборота может осуществить только тот участник оборота товаров, кто по данным системы маркировки «Честный Знак» является его владельцем.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/photoapparati/tovar-prinyat-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oborota-photo",
+      "sourceModified": "2026-12-28T14:23:33+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
       "id": "crpt-kb-7b4f33ff35f7964cadf6",
       "published": "2026-12-28",
       "kind": "База знаний ЦРПТ",
@@ -212,6 +885,32 @@
       "publisher": "Честный знак",
       "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/rastitelnye-masla/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-rastitelnye-masla",
       "sourceModified": "2026-12-28T10:26:57+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-7ac430bb186a43633fb4",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Вода принята в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота? (Упакованная вода)",
+      "body": "Вывод из оборота маркированной воды осуществляет только тот участник оборота товаров, кто является его владельцем на основании универсального передаточного документа (УПД).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/upakovannaya-voda/tovar-prinyat-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oborota-voda",
+      "sourceModified": "2026-12-28T14:20:06+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-73e7b0b48efecf034ebc",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как списать коды маркировки? (Ветеринарные препараты)",
+      "body": "Ф ункционал создания документа «Списание» недоступен.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/veterinarniye-preparaty/kak-spisat-kody-markirovki-veterinarnye-preparaty",
+      "sourceModified": "2026-12-28T10:50:59+03:00",
       "indexedChange": "2026-12-28",
       "addedAt": "2026-12-28",
       "topic": "Практика"
@@ -230,6 +929,45 @@
       "topic": "Сервисы ЦРПТ"
     },
     {
+      "id": "crpt-kb-688484f147d58788a3c1",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Консервы приняты в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота? (Отдельные виды консервированных продуктов)",
+      "body": "Вывод из оборота продукции осуществляет только тот участник оборота товаров, кто является его владельцем на основании универсального передаточного документа (УПД).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/otdelnye-vidy-konservirovannyx-produktov/konservy-prinyaty-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oboro",
+      "sourceModified": "2026-12-28T14:31:42+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-6160b747c058fccd5c2f",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Участник продает промаркированную молочную продукцию другому юридическому лицу для собственных нужд - кто и как выводит из оборота? (Молочная продукция)",
+      "body": "Подать сведения о передаче продукции организации, приобретающей товар для собственных нужд, можно одним из способов: через универсальный передаточный документ (УПД) с указанием причины выбытия «1 — Использование для собственных нужд» или «3 – Использование для производственных целей».",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/molochnaya-produkciya/uchastnik-prodaet-promarkirovannyy-tovar-drugomu-yuridicheskomu-litsu-dlya-sobstvennykh-nuzhd-kto-i-moloko",
+      "sourceModified": "2026-12-28T11:50:28+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-58d33a2e86b6367f6a61",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществить отгрузку товара (участнику/неучастнику) с выводом из оборота?",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать сведения в систему…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/legkaya-promishlennost/kak-osushchestvit-otgruzku-tovara-uchastniku-neuchastniku-s-vyvodom-iz-oborota-legprom-velo",
+      "sourceModified": "2026-12-28T11:35:19+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
       "id": "crpt-kb-4e20b5e9634fd6f777dc",
       "published": "2026-12-28",
       "kind": "База знаний ЦРПТ",
@@ -243,6 +981,19 @@
       "topic": "Практика"
     },
     {
+      "id": "crpt-kb-4bff354b5129e5cc126e",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать с ветеринарными препаратами в отдаленных и труднодоступных местностях? (Лекарственные препараты для ветеринарного применения)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/veterinarniye-preparaty/kak-rabotat-s-veterinarnymi-preparatami-v-otdalennykh-i-trudnodostupnykh-mestnostyakh",
+      "sourceModified": "2026-12-28T16:52:17+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
       "id": "crpt-kb-4a0ce1fdb36fdd07382c",
       "published": "2026-12-28",
       "kind": "База знаний ЦРПТ",
@@ -254,6 +1005,20 @@
       "indexedChange": "2026-12-28",
       "addedAt": "2026-12-28",
       "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-480d07dd6a266e18fc14",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Требуется ли устанавливать локальный модуль (ЛМ) при работе с автономными кассами",
+      "body": "Что делать аптеке в удаленной местности без интернета?",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/trebuetsya-li-ustanavlivat-lokalnyy-modul-lm-pri-rabote-s-avtonomnymi-kassami",
+      "sourceModified": "2026-12-28T14:00:19+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Розница",
+      "series": "МДЛП · Вывод из оборота"
     },
     {
       "id": "crpt-kb-47e176943c583d7613df",
@@ -270,6 +1035,61 @@
       "series": "МДЛП · Инструкции по работе с лекарствами"
     },
     {
+      "id": "crpt-kb-45bbf68a88ded6c1316c",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать с упакованной водой в отдаленных и труднодоступных местностях? (Упакованная вода)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/upakovannaya-voda/kak-rabotat-s-upakovannoy-vodoy-v-otdalennykh-i-trudnodostupnykh-mestnostyakh",
+      "sourceModified": "2026-12-28T14:39:38+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-3fce791557ab2189db7e",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Вывод препаратов из оборота без использования регистратора выбытия",
+      "body": "Лекарственные препараты, используемые для медицинского применения и для бесплатной выдачи по рецепту (без использования контрольно-кассовой техники) должны выводиться с помощью регистратора выбытия (РВ) согласно пункту 51 ППРФ №1556.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/registrator-vybytiya-mdlp/vyvod-preparatov-iz-oborota-bez-ispolzovaniya-registratora-vybytiya",
+      "sourceModified": "2026-12-28T15:55:15+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика",
+      "series": "МДЛП · Регистратор выбытия"
+    },
+    {
+      "id": "crpt-kb-3f429266b94cd51ae001",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Могут ли в одной третичной упаковке (SSCC) находиться лекарственные препараты с разным GTIN?",
+      "body": "При агрегировании лекарственных препаратов в одну транспортную упаковку (SSCC) возможно агрегировать SGTIN только с одинаковым GTIN и производственной серией (моноагрегат).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/agregirovaniye-mdlp/mogut-li-v-odnoy-tretichnoy-upakovke-sscc-nakhoditsya-lekarstvennye-preparaty-s-raznym-gtin",
+      "sourceModified": "2026-12-28T14:51:40+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика",
+      "series": "МДЛП · Инструкции по работе с лекарствами"
+    },
+    {
+      "id": "crpt-kb-3d137c072637c8d7ba34",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Возможно ли через РВ выбытие третичной упаковки, чтобы сканировать не каждый SGTIN, а выбыть сразу коробку?",
+      "body": "Отпуск групповой упаковки (кода SSCC) через регистратор выбытия (далее - РВ) не предусмотрен.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/registrator-vybytiya-mdlp/vozmozhno-li-cherez-rv-vybytie-tretichnoy-upakovki-chtoby-skanirovat-ne-kazhdyy-sgtin-a-vybyt-srazu-korobku",
+      "sourceModified": "2026-12-28T16:21:41+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика",
+      "series": "МДЛП · Регистратор выбытия"
+    },
+    {
       "id": "crpt-kb-3c3367f559960cbbbe14",
       "published": "2026-12-28",
       "kind": "База знаний ЦРПТ",
@@ -283,6 +1103,190 @@
       "topic": "Практика"
     },
     {
+      "id": "crpt-kb-3c1ec08df6734dc27061",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать со сладостями и кондитерскими изделиями в отдаленных и труднодоступных местностях? (Сладости и кондитерские изделия)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/sladosti-i-konditerskie-izdeliya/kak-rabotat-so-sladostyami-i-konditerskimi-izdeliyami-v-otdalennykh-i-trudnodostupnykh-mestnostyakh-",
+      "sourceModified": "2026-12-28T16:43:48+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-3c19b5ee0b0cc4489f22",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Антисептики приняты в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота?",
+      "body": "Вывод из оборота антисептиков осуществляет только тот участник оборота товаров, кто является его владельцем на основании универсального передаточного документа (УПД).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/antiseptiki/tovar-prinyat-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oborota-antiseptiki",
+      "sourceModified": "2026-12-28T14:29:12+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-3bb62bac022cf51f6bdc",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Организация приобретает детские игрушки для собственных нужд и не является участником, как осуществить отгрузку товара?",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать сведения в систему…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/detskie-igrushki/organizatsiya-priobretaet-detskie-igrushki-dlya-sobstvennykh-nuzhd-i-ne-yavlyaetsya-uchastnikom-kak-",
+      "sourceModified": "2026-12-28T11:15:36+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-362416797e99ec76badd",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Фасовка радиоэлектронной продукции в розничной точке в целях реализации потребителю (Радиоэлектроника)",
+      "body": "В обороте может находиться только маркированная продукция.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronika/fasovka-radioelektronnoy-produktsii-v-roznichnoy-tochke-v-tselyakh-realizatsii-potrebitelyu",
+      "sourceModified": "2026-12-28T17:02:35+03:00",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-35a52c0b4e703935bfbb",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Организация приобретает товар для собственных нужд и не является участником, как осуществить отгрузку товара? (Радиоэлектроника)",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать сведения в систему…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronika/organizatsiya-priobretaet-tovar-dlya-sobstvennykh-nuzhd-i-ne-yavlyaetsya-uchastnikom-rep",
+      "sourceModified": "2026-12-28T11:31:59+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-337fcfbb7d6b9e93970c",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Схема 332 - Регистрация сведений об отгрузке лекарственных препаратов в РФ - обратный порядок. Ввоз ЛП в РФ при иностранном производстве (не ЕАЭС)",
+      "body": "Схема 332 - ввоз лекарственных препаратов в РФ.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/import-lp-mdlp/skhema-332-registratsiya-svedeniy-ob-otgruzke-lekarstvennykh-preparatov-v-rf-obratnyy-poryadok-vvoz-lp-v-rf-pri-inostrannom-proizvodstve-ne-eaes",
+      "sourceModified": "2026-12-28T13:00:52+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Сервисы ЦРПТ",
+      "series": "МДЛП · Инструкции по работе с лекарствами"
+    },
+    {
+      "id": "crpt-kb-316d06484805238d9574",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Возможно ли частично списать остаток лекарства, например, в случае истечения срока годности?",
+      "body": "Возможно списание частично использованной упаковки лекарственного препарата по схеме 552 (Регистрация сведений о выводе из оборота лекарственного препарата по различным причинам) с типом 16 - списание разукомплектованной потребительской упаковки.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/vozmozhno-li-chastichno-spisat-ostatok-lekarstva-naprimer-v-sluchae-istecheniya-sroka-godnosti",
+      "sourceModified": "2026-12-28T16:45:59+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Товарные группы",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-3066fbd1eb6609388581",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать с растительными маслами в отдаленных и труднодоступных местностях? (Растительные масла)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/rastitelnye-masla/kak-rabotat-s-rastitelnymi-maslami-v-otdalennykh-i-trudnodostupnykh-mestnostyakh",
+      "sourceModified": "2026-12-28T16:56:07+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-2f54d11199d259f690f6",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "БАД приняты в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота?",
+      "body": "Вывод из оборота биологически активных добавок к пище (БАД) осуществляет только тот участник оборота товаров, кто является его владельцем на основании универсального передаточного документа (УПД).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/badi/tovar-prinyat-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oborota-bad",
+      "sourceModified": "2026-12-28T14:26:49+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-2beebf84ecf6831801ff",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществить отгрузку духов (участнику/неучастнику) с выводом из оборота?",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать сведения в систему…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/parfumeriya/kak-osushchestvit-otgruzku-tovara-uchastniku-neuchastniku-s-vyvodom-iz-oborota-duhi",
+      "sourceModified": "2026-12-28T11:41:54+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-22d9e847382d194497eb",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществить отгрузку шин (участнику/неучастнику) с выводом из оборота?",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать сведения в систему…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/shini-pokrishki/kak-osushchestvit-otgruzku-tovara-uchastniku-neuchastniku-s-vyvodom-iz-oborota-shiny",
+      "sourceModified": "2026-12-28T11:43:26+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-1c0541c7040c217296da",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществить отгрузку медицинских изделий (участнику/неучастнику) с выводом из оборота?",
+      "body": "Если организация НЕ относится к лечебному-профилактическому учреждению (ЛПУ) / медицинскому учреждению (МУ) / больнице и приобретает товар исключительно для собственных нужд (для целей, не связанных с последующей реализацией), то вывод товара из оборота осуществляет продающая сторона в…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/medicinskie-izdeliya/kak-osushchestvit-otgruzku-meditsinskikh-izdeliy-uchastniku-neuchastniku-s-vyvodom-iz-oborota",
+      "sourceModified": "2026-12-28T12:00:22+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-18ea988e686d791f87a8",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Подача документа \"Приемка\" по отгрузке, отправленной до обязательства использования ЭДО (Духи и туалетная вода)",
+      "body": "Для подачи сведений о приемке товара через личный кабинет (ЛК) системы маркировки «Честный Знак» в ручном режиме необходимо выполнить следующие действия: 1.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/parfumeriya/podacha-dokumenta-priemka-po-otgruzke-otpravlennoy-do-obyazatelstva-ispolzovaniya-edo-duhi",
+      "sourceModified": "2026-12-28T14:51:18+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-1849bb663bf5e52b2942",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Схема 461 - Регистрация сведений о вывозе лекарственных препаратов с территории РФ на территорию государства члена ЕАЭС",
+      "body": "В случае вывоза лекарственных препаратов (ЛП) с территории Российской Федерации на территорию государства-члена ЕАЭС субъект обращения (владелец) лекарственных средств, осуществляющий вывоз, загружает в систему маркировки Честный знак для лекарственных препаратов 461 документ «Регистрация…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/skhema-461-registratsiya-svedeniy-o-vyvoze-lekarstvennykh-preparatov-s-territorii-rf-na-territoriyu-gosudarstva-chlena-eaes",
+      "sourceModified": "2026-12-28T14:18:52+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Сервисы ЦРПТ",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
       "id": "crpt-kb-1467d73ed8e55c6df8b0",
       "published": "2026-12-28",
       "kind": "База знаний ЦРПТ",
@@ -291,6 +1295,32 @@
       "publisher": "Честный знак",
       "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/medicinskie-izdeliya/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-tovar-meditsinskie-izde",
       "sourceModified": "2026-12-28T10:24:39+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-0f666d07fee53146eff3",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Товар принят в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота? (Растительные масла)",
+      "body": "Вывод из оборота растительных масел осуществляет только тот участник оборота товаров, кто является его владельцем на основании универсального передаточного документа (УПД).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/rastitelnye-masla/tovar-prinyat-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oborota-r",
+      "sourceModified": "2026-12-28T14:19:11+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-0dfb3b481adc9da06785",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществить отгрузку товара (участнику/неучастнику) с выводом из оборота? (Обувь)",
+      "body": "При продаже маркированных товаров юридическим лицам (ЮЛ) и индивидуальным предпринимателям (ИП) в целях использования для собственных нужд, не связанных с их последующей реализацией (продажей), участнику, который осуществляет передачу данных товаров, необходимо передать сведения в систему…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/obuv/kak-osushchestvit-otgruzku-tovara-uchastniku-neuchastniku-s-vyvodom-iz-oborota-obuv",
+      "sourceModified": "2026-12-28T11:39:35+03:00",
       "indexedChange": "2026-12-28",
       "addedAt": "2026-12-28",
       "topic": "Практика"
@@ -322,6 +1352,19 @@
       "topic": "Практика"
     },
     {
+      "id": "crpt-kb-05cc50d9bc53caf21cc3",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как передавать функциональные узлы/модули протезно-ортопедическим предприятиям, которые используют данные комплектующие для изготовления протезно-ортопедических изделий? (Технические средства реабилитации)",
+      "body": "С 1 сентября 2025 г. — для всех участников оборота наступает обязанность передачи сведений об обороте технических средств реабилитации (поэкземплярный учет).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/tehnicheskie-sredstva-reabilitacii/kak-peredavat-funktsionalnye-uzly-moduli-protezno-ortopedicheskim-predpriyatiyam-kotorye-ispolzuyut-",
+      "sourceModified": "2026-12-28T11:03:26+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
       "id": "crpt-kb-04c7210be7b29fbe8278",
       "published": "2026-12-28",
       "kind": "База знаний ЦРПТ",
@@ -330,6 +1373,45 @@
       "publisher": "Честный знак",
       "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/ikra-lasosevyh-ryb/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-ikru-ryb",
       "sourceModified": "2026-12-28T10:30:53+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-03acb9f678f7278d8332",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как списать коды маркировки? (Радиоэлектроника)",
+      "body": "Ф ункционал создания документа «Списание» недоступен.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronika/kak-spisat-kody-markirovki-radioelektronika",
+      "sourceModified": "2026-12-28T11:01:46+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-02882bf4eff728ed72c6",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Икра принята в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота? (Морепродукты (икра))",
+      "body": "Вывод из оборота икры осетровых и икры лососевых (красная икра) осуществляет только тот участник оборота товаров, кто является его владельцем на основании универсального передаточного документа (УПД).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/ikra-lasosevyh-ryb/tovar-prinyat-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz-oborota-ikra",
+      "sourceModified": "2026-12-28T14:30:48+03:00",
+      "indexedChange": "2026-12-28",
+      "addedAt": "2026-12-28",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-021e55b7bfd452d2e614",
+      "published": "2026-12-28",
+      "kind": "База знаний ЦРПТ",
+      "title": "Моторные масла приняты в рамках договора комиссии/агентского договора. Кто должен выводить товар из оборота?",
+      "body": "Вывод товара из оборота может осуществить только тот участник оборота товаров, кто по данным системы маркировки «Честный Знак» является его владельцем.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/motornye-masla/motornye-masla-prinyaty-v-ramkakh-dogovora-komissii-agentskogo-dogovora-kto-dolzhen-vyvodit-tovar-iz",
+      "sourceModified": "2026-12-28T14:10:52+03:00",
       "indexedChange": "2026-12-28",
       "addedAt": "2026-12-28",
       "topic": "Практика"
@@ -8961,18 +10043,6 @@
       "series": "МДЛП · Справочные материалы"
     },
     {
-      "id": "crpt-kb-af11a32aba0c738d3593",
-      "published": "2026-12-07",
-      "kind": "База знаний ЦРПТ",
-      "title": "Схема 471 – Смена владельца лекарственных препаратов при поставках в рамках государственного лекарственного обеспечения с использованием промежуточных складов поставщиков логистических услуг",
-      "body": "При осуществлении поставок лекарственных препаратов (далее - ЛП) в рамках государственного лекарственного обеспечения (ГЛО) могут использоваться промежуточные склады поставщиков логистических услуг.",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/skhema-471-smena-vladeltsa-pri-postavkakh-v-ramkakh-gosudarstvennogo-lekarstvennogo-obespecheniya",
-      "addedAt": "2026-12-16",
-      "topic": "Практика",
-      "series": "МДЛП · Оборот лекарств"
-    },
-    {
       "id": "crpt-kb-ac4e68f4c5f910294aee",
       "published": "2026-12-07",
       "kind": "База знаний ЦРПТ",
@@ -9312,30 +10382,6 @@
       "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/lekarstvennye-preparaty-eshche-ne-byli-vvedeny-v-oborot-i-u-nikh-istek-srok-godnosti-kak-korrektno-provesti-vozvrat-ot-vladeltsa-k-kontraktnomu-proizvoditelyu",
       "addedAt": "2026-12-16",
       "topic": "Товарные группы",
-      "series": "МДЛП · Оборот лекарств"
-    },
-    {
-      "id": "crpt-kb-f6cab32cc85b4ae90c10",
-      "published": "2026-12-04",
-      "kind": "База знаний ЦРПТ",
-      "title": "Каким образом работать аптеке/медицинской организации в упрощенном режиме системы маркировки Честный знак для лекарственных препаратов при обратном порядке акцептования?",
-      "body": "Последовательность передачи сведений в упрощённом режиме работы системы маркировки Честный знак для лекарственных препаратов при обратном порядке: 1.",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/kakim-obrazom-rabotat-apteke-meditsinskoy-organizatsii-v-uproshchennom-rezhime-sistemy-markirovki-chestnyy-znak-dlya-lekarstvennykh-preparatov-pri-obratnom-poryadke-aktseptovaniya",
-      "addedAt": "2026-12-16",
-      "topic": "Практика",
-      "series": "МДЛП · Оборот лекарств"
-    },
-    {
-      "id": "crpt-kb-f6b9c7f9df88a7fa7508",
-      "published": "2026-12-04",
-      "kind": "База знаний ЦРПТ",
-      "title": "Лекарственные препараты передаются от поставщика к грузополучателю, но при этом покупателем (кому переходит право собственности) является третье лицо. Как в данном случае регистрировать операции перемещения ЛП?",
-      "body": "Вне зависимости от того, кто производит оплату за товар, применяются стандартные схемы передачи товара 415/416 между поставщиком и грузополучателем, то есть теми, кто физически взаимодействует с товаром.",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/lekarstvennye-preparaty-peredayutsya-ot-postavshchika-k-gruzopoluchatelyu-no-pri-etom-pokupatelem-kopokupatelem-komu-perekhodit-pravo-sobstvennosti-yavlyaetsya-trete-litso-kak-v-dannom-sluchae-registrirovat-operatsii-peremeshcheniya-lp",
-      "addedAt": "2026-12-16",
-      "topic": "Практика",
       "series": "МДЛП · Оборот лекарств"
     },
     {
@@ -10485,8 +11531,9 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1646, п. 2",
-            "text": "https://www.alta.ru/tamdoc/26ps1646/",
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
             "state": "matched",
+            "source": "pravo",
             "operative": "ПП РФ № 1682, п. 2 «а»"
           }
         },
@@ -10499,8 +11546,9 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1646, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1646/",
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
             "state": "matched",
+            "source": "pravo",
             "operative": "ПП РФ № 1682, п. 3 «в5»"
           }
         },
@@ -10513,8 +11561,9 @@
           "lawCheck": {
             "identity": "2027-10-01",
             "point": "ПП РФ № 1646, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1646/",
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
             "state": "matched",
+            "source": "pravo",
             "operative": "ПП РФ № 1682, п. 3 «в5»"
           }
         },
@@ -10527,8 +11576,9 @@
           "lawCheck": {
             "identity": "2028-02-01",
             "point": "ПП РФ № 1646, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1646/",
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
             "state": "matched",
+            "source": "pravo",
             "operative": "ПП РФ № 1682, п. 3 «в5», п. 3 «в6»"
           }
         },
@@ -10541,8 +11591,9 @@
           "lawCheck": {
             "identity": "2029-03-01",
             "point": "ПП РФ № 1646, п. 3, 9",
-            "text": "https://www.alta.ru/tamdoc/26ps1646/",
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
             "state": "matched",
+            "source": "pravo",
             "operative": "ПП РФ № 1682, п. 3 «г2», п. 93"
           }
         },
@@ -10555,8 +11606,9 @@
           "lawCheck": {
             "identity": "2030-09-01",
             "point": "ПП РФ № 1646, п. 9",
-            "text": "https://www.alta.ru/tamdoc/26ps1646/",
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202612010031&ttl=3",
             "state": "matched",
+            "source": "pravo",
             "operative": "ПП РФ № 1682, п. 93, п. 131"
           }
         }
@@ -10582,8 +11634,9 @@
           "lawCheck": {
             "identity": "2025-05-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10594,8 +11647,9 @@
           "lawCheck": {
             "identity": "2025-07-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10606,8 +11660,9 @@
           "lawCheck": {
             "identity": "2026-09-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10618,8 +11673,9 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой с 01.12.2027, указывают коды единиц или упаковок."
         }
@@ -10644,8 +11700,9 @@
           "lawCheck": {
             "identity": "2026-09-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10656,8 +11713,9 @@
           "lawCheck": {
             "identity": "2026-12-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -10668,8 +11726,9 @@
           "lawCheck": {
             "identity": "2027-11-01",
             "point": "ПП РФ № 1682, п. 3, 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой по 30.04.2029 включительно, указывают код товара и количество."
         },
@@ -10681,8 +11740,9 @@
           "lawCheck": {
             "identity": "2029-05-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой с 01.05.2029, указывают коды единиц или упаковок."
         }
@@ -11036,8 +12096,9 @@
           "lawCheck": {
             "identity": "2026-08-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -11048,8 +12109,9 @@
           "lawCheck": {
             "identity": "2026-10-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -11060,8 +12122,9 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1682, п. 93",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой по 29.02.2028 включительно, указывают код товара, количество и номер партии."
         },
@@ -11073,8 +12136,9 @@
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1682, п. 93",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой с 01.03.2028, указывают коды единиц или упаковок."
         }
@@ -11234,8 +12298,9 @@
           "lawCheck": {
             "identity": "2025-12-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -11246,8 +12311,9 @@
           "lawCheck": {
             "identity": "2026-04-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -11258,8 +12324,9 @@
           "lawCheck": {
             "identity": "2026-06-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -11270,8 +12337,9 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1682, п. 3, 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой по 31.05.2027 включительно, указывают код товара и количество."
         },
@@ -11284,8 +12352,9 @@
           "lawCheck": {
             "identity": "2028-10-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         }
       ],
@@ -13376,8 +14445,9 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1630, п. 2",
-            "text": "https://www.alta.ru/tamdoc/26ps1630/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300132&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -13388,8 +14458,9 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1630, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1630/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300132&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -13400,8 +14471,9 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1630, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1630/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300132&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -13413,8 +14485,9 @@
           "lawCheck": {
             "identity": "2028-02-29",
             "point": "ПП РФ № 1630, п. 3, 6",
-            "text": "https://www.alta.ru/tamdoc/26ps1630/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300132&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -13425,8 +14498,9 @@
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1630, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1630/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300132&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         }
       ],
@@ -13474,8 +14548,9 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1633, п. 2",
-            "text": "https://www.alta.ru/tamdoc/26ps1633/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300115&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -13486,8 +14561,9 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1633, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1633/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300115&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -13498,8 +14574,9 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1633, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1633/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300115&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -13511,8 +14588,9 @@
           "lawCheck": {
             "identity": "2028-02-29",
             "point": "ПП РФ № 1633, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1633/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300115&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -13523,8 +14601,9 @@
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1633, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1633/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300115&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         }
       ],
@@ -20275,8 +21354,11 @@
         "mode": "text"
       },
       "24ps1682": {
-        "source": "alta",
-        "mode": "text"
+        "source": "pravo",
+        "mode": "text",
+        "publication": "0001202411300041",
+        "edition": 496345,
+        "editionDate": "20260818"
       },
       "24ps1683": {
         "source": "alta",
@@ -20355,8 +21437,11 @@
         "mode": "text"
       },
       "26ps1630": {
-        "source": "alta",
-        "mode": "text"
+        "source": "pravo",
+        "mode": "text",
+        "publication": "0001202611300132",
+        "edition": 501096,
+        "editionDate": "20270301"
       },
       "26ps1631": {
         "source": "alta",
@@ -20367,8 +21452,11 @@
         "mode": "text"
       },
       "26ps1633": {
-        "source": "alta",
-        "mode": "text"
+        "source": "pravo",
+        "mode": "text",
+        "publication": "0001202611300115",
+        "edition": 501093,
+        "editionDate": "20270301"
       },
       "26ps1634": {
         "source": "pravo",
@@ -20378,13 +21466,16 @@
         "editionDate": "20270301"
       },
       "26ps1646": {
-        "source": "alta",
-        "mode": "text"
+        "source": "pravo",
+        "mode": "text",
+        "publication": "0001202612010031",
+        "edition": 501346,
+        "editionDate": "20270301"
       }
     },
     "sourceCounts": {
-      "alta": 59,
-      "pravo": 1
+      "alta": 55,
+      "pravo": 5
     },
     "totalGroups": 57,
     "futureTotal": 115,
@@ -20467,6 +21558,7 @@
     "available": true,
     "seen": {
       "0aa57f70e197a4a0c8f1": "2026-12-25T15:03:23+03:00",
+      "47e176943c583d7613df": "2026-12-28T10:03:48+03:00",
       "4cd8a9f44109df48453c": "2026-12-25T15:54:24+03:00",
       "cafb5c486a0b974a8f5c": "2026-12-25T15:26:56+03:00",
       "b3264f06e66c5bfbbf4e": "2026-12-25T10:35:19+03:00",
@@ -20483,46 +21575,127 @@
       "c0773e2d3d1ed4f4aa0c": "2026-12-25T17:02:11+03:00",
       "f2857e10aaa7806795e7": "2026-12-25T11:07:23+03:00",
       "827286dfd79f1d2e3a14": "2026-12-25T08:17:14+03:00",
-      "fe2668ec31c765e4b861": "2026-12-25T08:15:47+03:00",
-      "19d306b7ba1758809149": "2026-12-25T08:18:31+03:00",
-      "d9ec4d0ba26420de5caf": "2026-12-25T08:27:52+03:00",
-      "a2a25024c1e644367ab2": "2026-12-25T08:20:46+03:00",
-      "b910ac4135c265695f58": "2026-12-25T08:19:49+03:00",
-      "39983ed0f6fd996be40c": "2026-12-25T09:29:21+03:00",
-      "0987e7ef734da9338a9a": "2026-12-25T08:32:10+03:00",
-      "708a4262536e64f3057e": "2026-12-25T09:23:56+03:00",
-      "2e7f88e2bec3e9bacef8": "2026-12-25T13:33:48+03:00",
-      "67fd8bb8770f078e18c3": "2026-12-25T08:11:22+03:00",
-      "9a8fa89363d3d427a928": "2026-12-25T08:21:47+03:00",
-      "2e0fbd375e8d82d61c39": "2026-12-25T08:12:44+03:00",
-      "2e90f1594284120e1a9c": "2026-12-25T08:22:43+03:00",
-      "bac1dba439e193730044": "2026-12-25T08:14:00+03:00",
-      "d840d5cb3d2ea94f3b0b": "2026-12-25T18:29:14+03:00",
-      "17006ba0a10d344bbbd8": "2026-12-25T13:36:18+03:00",
-      "eeca34b264b6c4ac94d1": "2026-12-25T13:50:39+03:00",
-      "b8934c547fae53c02973": "2026-12-25T12:13:21+03:00",
-      "047ab03d20018dc60acc": "2026-12-25T12:51:14+03:00",
-      "47e176943c583d7613df": "2026-12-28T10:03:48+03:00",
       "0aee1e245c04ce4ca949": "2026-12-28T10:16:43+03:00",
+      "fe2668ec31c765e4b861": "2026-12-25T08:15:47+03:00",
       "cb8fef9c9875e9e3878c": "2026-12-28T10:18:19+03:00",
       "4a0ce1fdb36fdd07382c": "2026-12-28T10:06:23+03:00",
       "3c3367f559960cbbbe14": "2026-12-28T10:19:23+03:00",
       "0a584a381ab8a381105b": "2026-12-28T10:20:27+03:00",
+      "19d306b7ba1758809149": "2026-12-25T08:18:31+03:00",
       "87ddd7872d08612f8128": "2026-12-28T10:22:04+03:00",
+      "d9ec4d0ba26420de5caf": "2026-12-25T08:27:52+03:00",
       "1467d73ed8e55c6df8b0": "2026-12-28T10:24:39+03:00",
+      "a2a25024c1e644367ab2": "2026-12-25T08:20:46+03:00",
       "04c7210be7b29fbe8278": "2026-12-28T10:30:53+03:00",
       "d3924141ccaee77d1265": "2026-12-28T10:23:26+03:00",
+      "b910ac4135c265695f58": "2026-12-25T08:19:49+03:00",
+      "39983ed0f6fd996be40c": "2026-12-25T09:29:21+03:00",
       "69df527dc56a1d915312": "2026-12-28T10:27:57+03:00",
+      "0987e7ef734da9338a9a": "2026-12-25T08:32:10+03:00",
+      "708a4262536e64f3057e": "2026-12-25T09:23:56+03:00",
       "d32030ae5e3786705c7b": "2026-12-28T10:08:59+03:00",
+      "2e7f88e2bec3e9bacef8": "2026-12-25T13:33:48+03:00",
       "a8cf72d9c8dd5a024406": "2026-12-28T10:29:15+03:00",
       "7b4f33ff35f7964cadf6": "2026-12-28T10:26:57+03:00",
+      "67fd8bb8770f078e18c3": "2026-12-25T08:11:22+03:00",
       "8d352dcade77a5617314": "2026-12-28T10:32:00+03:00",
+      "9a8fa89363d3d427a928": "2026-12-25T08:21:47+03:00",
+      "2e0fbd375e8d82d61c39": "2026-12-25T08:12:44+03:00",
       "f6b4b7ee23fed5fcbacd": "2026-12-28T10:15:08+03:00",
       "ff706d21d29ddf82dae6": "2026-12-28T10:33:39+03:00",
+      "2e90f1594284120e1a9c": "2026-12-25T08:22:43+03:00",
       "4e20b5e9634fd6f777dc": "2026-12-28T10:25:51+03:00",
+      "bac1dba439e193730044": "2026-12-25T08:14:00+03:00",
       "f2b1569a214cac0f15a8": "2026-12-28T10:13:45+03:00",
       "c4f40d872b7e47793bec": "2026-12-28T10:11:58+03:00",
-      "d4b5561089d20d5699ea": "2026-12-28T10:07:35+03:00"
+      "d840d5cb3d2ea94f3b0b": "2026-12-25T18:29:14+03:00",
+      "17006ba0a10d344bbbd8": "2026-12-25T13:36:18+03:00",
+      "eeca34b264b6c4ac94d1": "2026-12-25T13:50:39+03:00",
+      "d4b5561089d20d5699ea": "2026-12-28T10:07:35+03:00",
+      "b8934c547fae53c02973": "2026-12-25T12:13:21+03:00",
+      "047ab03d20018dc60acc": "2026-12-25T12:51:14+03:00",
+      "3f429266b94cd51ae001": "2026-12-28T14:51:40+03:00",
+      "9af1b3dacd7d0de38580": "2026-12-28T13:12:40+03:00",
+      "337fcfbb7d6b9e93970c": "2026-12-28T13:00:52+03:00",
+      "af11a32aba0c738d3593": "2026-12-28T13:25:14+03:00",
+      "bfa35aca887d01b04219": "2026-12-28T13:45:27+03:00",
+      "f6cab32cc85b4ae90c10": "2026-12-28T13:37:32+03:00",
+      "f6b9c7f9df88a7fa7508": "2026-12-28T14:39:52+03:00",
+      "a8090b8d891d208c2543": "2026-12-28T13:29:34+03:00",
+      "1849bb663bf5e52b2942": "2026-12-28T14:18:52+03:00",
+      "316d06484805238d9574": "2026-12-28T16:45:59+03:00",
+      "a5587de1daaa66f6ed2e": "2026-12-28T13:06:17+03:00",
+      "f02efde6cead19ff10ae": "2026-12-28T13:10:00+03:00",
+      "e61ccd650e73c64c79d1": "2026-12-28T13:54:48+03:00",
+      "480d07dd6a266e18fc14": "2026-12-28T14:00:19+03:00",
+      "3fce791557ab2189db7e": "2026-12-28T15:55:15+03:00",
+      "3d137c072637c8d7ba34": "2026-12-28T16:21:41+03:00",
+      "c977c39d7089676e57f7": "2026-12-28T12:06:49+03:00",
+      "6160b747c058fccd5c2f": "2026-12-28T11:50:28+03:00",
+      "abf15afcc40d067ba4ae": "2026-12-28T14:21:34+03:00",
+      "45bbf68a88ded6c1316c": "2026-12-28T14:39:38+03:00",
+      "7ac430bb186a43633fb4": "2026-12-28T14:20:06+03:00",
+      "9e2f6d064988b2acbf2c": "2026-12-28T11:48:24+03:00",
+      "58d33a2e86b6367f6a61": "2026-12-28T11:35:19+03:00",
+      "989863d49f6e9af144bd": "2026-12-28T14:23:01+03:00",
+      "e254a1bf15262af3214a": "2026-12-28T14:46:39+03:00",
+      "0dfb3b481adc9da06785": "2026-12-28T11:39:35+03:00",
+      "ae69a4ea9b1d9a80eff4": "2026-12-28T14:22:30+03:00",
+      "99b1a24f3eb8e37d529f": "2026-12-28T14:43:57+03:00",
+      "d819563b78c30f63c1e4": "2026-12-28T14:09:52+03:00",
+      "2beebf84ecf6831801ff": "2026-12-28T11:41:54+03:00",
+      "a63a0ad399ed9faf108c": "2026-12-28T14:26:06+03:00",
+      "18ea988e686d791f87a8": "2026-12-28T14:51:18+03:00",
+      "22d9e847382d194497eb": "2026-12-28T11:43:26+03:00",
+      "f23d09e75161e6089565": "2026-12-28T14:25:07+03:00",
+      "df65b06094c3f9f84339": "2026-12-28T14:49:39+03:00",
+      "85968f37267762bad398": "2026-12-28T11:46:02+03:00",
+      "80c017b343fccf7edc7c": "2026-12-28T14:23:33+03:00",
+      "e630ec207f5ac01ec042": "2026-12-28T14:48:11+03:00",
+      "a84ee6ff05efde8faaeb": "2026-12-28T11:52:58+03:00",
+      "2f54d11199d259f690f6": "2026-12-28T14:26:49+03:00",
+      "ec2505d4925eafc6719c": "2026-12-28T11:54:51+03:00",
+      "3c19b5ee0b0cc4489f22": "2026-12-28T14:29:12+03:00",
+      "fff896b1ae4af80a4e9a": "2026-12-28T11:57:03+03:00",
+      "f0aa28171a4ee37ae2e6": "2026-12-28T14:29:38+03:00",
+      "aa57618fe847d236db26": "2026-12-28T14:11:32+03:00",
+      "1c0541c7040c217296da": "2026-12-28T12:00:22+03:00",
+      "02882bf4eff728ed72c6": "2026-12-28T14:30:48+03:00",
+      "ebf95d573b709cf966f4": "2026-12-28T13:52:27+03:00",
+      "e1ecc8e0e0d96bc182b5": "2026-12-28T11:58:37+03:00",
+      "8f0c29a2c2950ce39e15": "2026-12-28T14:30:12+03:00",
+      "bd303d5bd420697b7a7e": "2026-12-28T10:57:02+03:00",
+      "e03351750e5c76524ef4": "2026-12-28T10:51:44+03:00",
+      "3bb62bac022cf51f6bdc": "2026-12-28T11:15:36+03:00",
+      "c894e4a7d57b0fd1c634": "2026-12-28T13:58:17+03:00",
+      "05cc50d9bc53caf21cc3": "2026-12-28T11:03:26+03:00",
+      "03acb9f678f7278d8332": "2026-12-28T11:01:46+03:00",
+      "35a52c0b4e703935bfbb": "2026-12-28T11:31:59+03:00",
+      "362416797e99ec76badd": "2026-12-28T17:02:35+03:00",
+      "f0ebc2be56653321a74b": "2026-12-28T10:53:39+03:00",
+      "4bff354b5129e5cc126e": "2026-12-28T16:52:17+03:00",
+      "73e7b0b48efecf034ebc": "2026-12-28T10:50:59+03:00",
+      "3066fbd1eb6609388581": "2026-12-28T16:56:07+03:00",
+      "0f666d07fee53146eff3": "2026-12-28T14:19:11+03:00",
+      "9a57840a241f4ea03da9": "2026-12-28T11:23:53+03:00",
+      "e034dc931cda21f13156": "2026-12-28T17:03:21+03:00",
+      "e3c5ee0c71308e173c0a": "2026-12-28T13:53:59+03:00",
+      "8369ec7b12a7dc6e311a": "2026-12-28T14:31:15+03:00",
+      "c54f88db37d6ca58f3f4": "2026-12-28T11:33:54+03:00",
+      "d315acc1e603f193b7ef": "2026-12-28T14:10:22+03:00",
+      "688484f147d58788a3c1": "2026-12-28T14:31:42+03:00",
+      "822a4f99957b461025c7": "2026-12-28T10:49:18+03:00",
+      "ca0de62c1ddd8c215112": "2026-12-28T11:18:16+03:00",
+      "e18051fe72a778563176": "2026-12-28T14:12:14+03:00",
+      "873013b245120f1fcdcf": "2026-12-28T10:55:07+03:00",
+      "cd39a87083f5f1db2510": "2026-12-28T16:45:41+03:00",
+      "021e55b7bfd452d2e614": "2026-12-28T14:10:52+03:00",
+      "e11047c98a4c5af370ad": "2026-12-28T11:19:38+03:00",
+      "3c1ec08df6734dc27061": "2026-12-28T16:43:48+03:00",
+      "f7e4699323de760ab5c0": "2026-12-28T11:21:27+03:00",
+      "9fea100bd4d401fbb024": "2026-12-28T11:30:10+03:00",
+      "b1ce589b94b09cf7a3e2": "2026-12-28T11:01:59+03:00",
+      "f27c76f45f2713f22da9": "2026-12-28T11:13:56+03:00"
     },
     "retry": {}
   }
