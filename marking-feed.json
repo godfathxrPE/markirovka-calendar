@@ -1,9 +1,20 @@
 {
   "schema": 1,
-  "revision": 49,
+  "revision": 50,
   "checkedAt": "2026-12-29",
   "calendarAsOf": "2026-12-29",
   "news": [
+    {
+      "id": "one-c-04fd0db43b3cbeb8a9fc",
+      "published": "2026-12-29",
+      "kind": "Проект",
+      "title": "Проект · Термометры и ирригаторы предложили включить в эксперимент по маркировке",
+      "body": "Минпромторг России предложил с 1 марта 2027 года расширить перечень медицинских изделий, на которых тестируют маркировку средствами идентификации.",
+      "publisher": "1С",
+      "url": "https://torg.1c.ru/news/termometry-i-irrigatory-predlozhili-vklyuchit-v-eksperiment-po-markirovke/",
+      "addedAt": "2026-12-29",
+      "topic": "Законодательство"
+    },
     {
       "body": "Онлайн-встреча 20.01.2027 в 11:00 МСК. Спикер — Ангелина Тиханова.",
       "dateType": "event",
@@ -19,6 +30,32 @@
       "topic": "Мероприятия"
     },
     {
+      "id": "crpt-kb-fc63d3363b8b89f5115f",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать с медицинскими издедиями в отдаленных и труднодоступных местностях? (Медицинские изделия)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/medicinskie-izdeliya/kak-rabotat-s-meditsinskimi-izdediyami-v-otdalennykh-i-trudnodostupnykh-mestnostyakh",
+      "sourceModified": "2026-12-29T11:04:30+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-f8509a332484e94bfdae",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществлять работу с пивной продукцией в отдаленных от сетей связи местностях? (Пиво и пивные напитки)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/pivo-pivniye-napitki/kak-osushchestvlyat-rabotu-v-otdalennykh-ot-setey-svyazi-mestnostyakh-pivo",
+      "sourceModified": "2026-12-29T10:46:16+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
       "id": "crpt-kb-f6f9f7973010508949cd",
       "published": "2026-12-29",
       "kind": "База знаний ЦРПТ",
@@ -30,6 +67,246 @@
       "indexedChange": "2026-12-29",
       "addedAt": "2026-12-29",
       "topic": "Товарные группы",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-f40cf098e34560ea9955",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил упакованную воду без кодов маркировки? (Упакованная вода)",
+      "body": "В соответствии с ПП РФ № 841 от 31 мая 2021 года : - с 01.12.2021 года подача сведений о нанесении средств идентификации и вводе в оборот становится обязательной для категории «минеральная вода»; с 01.03.2022 года маркировка становится обязательной для прочих категорий питьевой воды ; с…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/upakovannaya-voda/chto-delat-esli-kontragent-napravil-tovar-bez-kodov-markirovki-voda",
+      "sourceModified": "2026-12-29T14:31:56+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-f20d3f003ca6f78182b2",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил велосипеды без кодов маркировки?",
+      "body": "В соответствии с ПП РФ от 23.05.2024 № 645 с 1 сентября 2024 г. началась обязательная маркировка велосипедов и велосипедных рам.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/velosipedi/chto-delat-esli-kontragent-napravil-velosipedy-bez-kodov-markirovki",
+      "sourceModified": "2026-12-29T14:48:12+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-f15355d5301919e90e70",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил шины без кодов маркировки? (Шины и покрышки)",
+      "body": "В соответствии с ПП РФ от 31 декабря 2019 г. №1958 оборот немаркированных шин и покрышек запрещен с 15 д екабря 2020 года.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/shini-pokrishki/chto-delat-esli-kontragent-napravil-tovar-bez-kodov-markirovki-shiny",
+      "sourceModified": "2026-12-29T14:27:11+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-f0fdaf1937306a9e9970",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил растительные масла без кодов маркировки?",
+      "body": "В соответствии с ПП РФ от 27.05.2024 №676 утверждены следующие даты обязательной маркировки: с 1 октября 2024 г. — первый этап маркировки : обязательная маркировка отдельных видов растительных масел, упакованных в стеклянную или полимерную потребительские упаковки ; с 1 февраля 2025 г. …",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/rastitelnye-masla/chto-delat-esli-kontragent-napravil-rastitelnye-masla-bez-kodov-markirovki",
+      "sourceModified": "2026-12-29T14:47:30+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-ec613cf3435bfd8dcce3",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил кресла-коляски без кодов маркировки?",
+      "body": "В соответствии с ПП РФ от 31.05.2023 № 885 с 1 октября 2023 года началась обязательная маркировка кресел-колясок.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/kresla-kolyaski/chto-delat-esli-kontragent-napravil-tovar-bez-kodov-markirovki-kresla-kolyaski",
+      "sourceModified": "2026-12-29T14:42:14+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-ea58434bf5e663196560",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Обязательные параметры \"doc_num\" и \"doc_date\" при загрузке схемы 552 с типом 11, 12, 13, 14, 15, 16, 21, 24, 26, 28",
+      "body": "В документе 552 (Регистрация сведений о выводе из оборота лекарственного препарата по различным причинам) присутствуют параметры \"Регистрационный номер документа\" (doc_num) и \"Дата регистрации документа\" (doc_date), которые обязательны к заполнению, если в схеме 552 указывается один из…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/obyazatelnye-parametry-doc-num-i-doc-date-pri-zagruzke-skhemy-552-s-tipom-11-12-13-14-15-16-21-24-ili-26",
+      "sourceModified": "2026-12-29T14:46:35+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-e5e3e6807da76dacbeac",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил ветеринарные препараты без кодов маркировки? (Лекарственные препараты для ветеринарного применения)",
+      "body": "В соответствии с ПП РФ от 27.05.2024 №675 с 1 октября 2024 г. началась обязательная маркировка лекарственных препаратов для ветеринарного применения.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/veterinarniye-preparaty/chto-delat-esli-kontragent-napravil-veterinarnye-preparaty-bez-kodov-markirovki",
+      "sourceModified": "2026-12-29T14:45:35+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-ddf150fc56809bc4d231",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил пиво без кодов маркировки? (Пиво и пивные напитки)",
+      "body": "В соответствии с ПП РФ от 30.11.2022 №2173 утверждены следующие даты обязательной маркировки: с 1 апреля 2023 г. — обязательная маркировка пива и слабоалкогольных напитков в специализированной упаковке (кеги) ; с 1 октября 2023 г. — обязательная маркировка продукции в ПЭТ и стеклянной…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/pivo-pivniye-napitki/chto-delat-esli-kontragent-napravil-tovar-bez-kodov-markirovki-pivo",
+      "sourceModified": "2026-12-29T14:33:59+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-daef5baf12e4aceb892f",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил товар без кодов маркировки? (Легкая промышленность)",
+      "body": "В соответствии с ПП РФ от 31.12.2019 № 1956, с ППРФ от 13.11.2023 № 1899 и с ППРФ от 29.06.2024 № 883 : с 1 января 2021 г. — наступила обязательная маркировка первой волны маркировки товаров легкой промышленности; с 1 апреля 2024 г. — введена обязательная маркировка второй волны…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/legkaya-promishlennost/chto-delat-esli-kontragent-napravil-tovar-bez-kodov-markirovki-legprom",
+      "sourceModified": "2026-12-29T14:24:21+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-16",
+      "changedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-c7fd79b5e1905c0a4a73",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществить возврат после схемы 471? Отмена 471",
+      "body": "Если операция 471 (Регистрация сведений о смене владельца лекарственных препаратов в рамках государственного лекарственного обеспечения) была подтверждена схемой 701 (Регистрация подтверждения (акцептования) сведений), то возврат возможен посредством отправки схемы 471 с указанием…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/kak-osushchestvit-vozvrat-posle-skhemy-471-otmena-471",
+      "sourceModified": "2026-12-29T13:16:45+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика",
+      "series": "МДЛП · Оборот лекарств"
+    },
+    {
+      "id": "crpt-kb-c74fa12b4108aa335ce5",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать с товаром в отдаленных и труднодоступных местностях? (Легкая промышленность)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/legkaya-promishlennost/kak-rabotat-s-tovarom-v-otdalennykh-i-trudnodostupnykh-mestnostyakhl",
+      "sourceModified": "2026-12-29T11:07:03+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-c198c2fbf77ced996777",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как определить мясо и мясные изделия с переменным весом?",
+      "body": "Главные отличия единицы товара с фиксированным весом от единицы товара с переменным весом заключаются в следующем: товары с фиксированным весом идентичны по содержанию и измерению, каждая единица имеет постоянную стоимость (товары с фиксированным весом имеют идентичный состав, вес и…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/myaso-i-myasnye-izdeliya/kak-opredelit-myaso-i-myasnye-izdeliya-s-peremennym-vesom",
+      "sourceModified": "2026-12-29T14:18:55+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-ba4dbe1e666979729f60",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Какой тип вывода из оборота нужно выбрать при сдаче в лабораторию образцов на ежегодные испытания серии?",
+      "body": "При сдаче в лабораторию образцов на ежегодные испытания в системе маркировки Честный знак для лекарственных препаратов данные препараты необходимо выводить из оборота схемой 552 (Регистрация сведений о выводе из оборота лекарственного препарата по различным причинам) с указанием типа 19…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/kakoy-tip-vyvoda-iz-oborota-nuzhno-vybrat-pri-sdache-v-laboratoriyu-obraztsov-na-ezhegodnye-ispytaniya-serii",
+      "sourceModified": "2026-12-29T14:26:06+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-b435d330829625b77729",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать с велосипедами в отдаленных и труднодоступных местностях? (Велосипеды)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/velosipedi/kak-rabotat-s-velosipedami-v-otdalennykh-i-trudnodostupnykh-mestnostyakh",
+      "sourceModified": "2026-12-29T10:58:43+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-b1ce589b94b09cf7a3e2",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как списать коды маркировки? (Электронные системы доставки никотина, Ноутбуки и смартфоны))",
+      "body": "В случае необходимости участник оборота товаров может списать коды идентификации (КИ).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronnaya-produkciya-elektronnye-sistemy-dostavki-nikotina/kak-spisat-kody-markirovki-noutbuki-i-smartfony-elektronnye-sistemy-dostavki-nikotina-",
+      "sourceModified": "2026-12-29T11:30:00+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-28",
+      "changedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-aff3b87fc7d6f0efbe8a",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как определить молочную продукцию с переменным весом? (Молочная продукция)",
+      "body": "Обязательство заполнения атрибута «Товар с переменным количеством» в карточке товара и заполнения веса на уровне кода маркировки (КМ) в документе «Отчет о нанесении» вступило в силу с 1 марта 2022 года в соответствии с ПП РФ от 15.12.2020 №2099 и ПП РФ от 30.11.2021 № 2100.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/molochnaya-produkciya/kak-opredelit-molochnuyu-produktsiyu-s-peremennym-vesom",
+      "sourceModified": "2026-12-29T14:14:50+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-aa9f7c1a6ba88c4653f6",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил антисептики без кодов маркировки?",
+      "body": "В соответствии с ПП РФ от 30.05.2023 № 870 с 1 октября 2023 года началась обязательная маркировка антисептиков и дезинфицирующих средств.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/antiseptiki/chto-delat-esli-kontragent-napravil-tovar-bez-kodov-markirovki-antiseptiki",
+      "sourceModified": "2026-12-29T14:38:03+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-a82e8c7439e8c5bb7b9a",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Каким образом уничтожить ЛП, по которым был обнаружен брак после нанесения, но до ввода в оборот?",
+      "body": "Если в отношении партии препаратов уже передана в систему маркировки Честный знак для лекарственных препаратов операция 10311/10319 и выявлен брак до ввода в оборот, в таком случае могут быть применены следующие операции: - схема 552 с типом 15 - производственный брак, если утилизация…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/kakim-obrazom-unichtozhit-lp-po-kotorym-byl-obnaruzhen-brak-posle-naneseniya-no-do-vvoda-v-oborot",
+      "sourceModified": "2026-12-29T14:36:38+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика",
       "series": "МДЛП · Вывод из оборота"
     },
     {
@@ -47,6 +324,98 @@
       "series": "МДЛП · Фарма.Просто"
     },
     {
+      "id": "crpt-kb-9ad01a6e3c72686da093",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать с техническими средствами реабилитации в отдаленных и труднодоступных местностях? (Технические средства реабилитации)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/tehnicheskie-sredstva-reabilitacii/kak-rabotat-s-tekh-sredstvami-reabilitatsii-v-otdalennykh-i-trudnodostupnykh-mestnostyakh",
+      "sourceModified": "2026-12-29T10:58:06+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-960573651f4d79cb91c0",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать с икрой в отдаленных и труднодоступных местностях? (Морепродукты (икра))",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/ikra-lasosevyh-ryb/kak-rabotat-s-moreproduktami-v-otdalennykh-i-trudnodostupnykh-mestnostyakh",
+      "sourceModified": "2026-12-29T10:42:26+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-921b3f03d52e169d289b",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил безалкогольные напитки без кодов маркировки?",
+      "body": "В соответствии с ПП РФ от 31.05.2023 № 887 утверждены следующие даты обязательной маркировки: с 1 декабря 2023 г. — старт обязательной маркировки первого этапа отдельных видов безалкогольных напитков, в том числе с соком, упакованных в стеклянную или полимерную потребительские упаковки …",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/bezalcohol-napitki/chto-delat-esli-kontragent-napravil-tovar-bez-kodov-markirovki-ba-napitki",
+      "sourceModified": "2026-12-29T14:35:19+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-7206287e42e10c6fdeaf",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил товар без кодов маркировки? (Обувь)",
+      "body": "В соответствии с ПП РФ от 05.07.2019 N 860 оборот немаркированных обувных товаров запрещен с 1 июля 2020 года.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/obuv/chto-delat-esli-kontragent-napravil-tovar-bez-kodov-markirovki-obuv",
+      "sourceModified": "2026-12-29T14:22:17+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-70d84ee611e4bbb838c0",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как определить полуфабрикаты и замороженную пищевую продукцию с переменным весом? (Полуфабрикаты и замороженная пищевая продукция)",
+      "body": "Главные отличия единицы товара с фиксированным весом от единицы товара с переменным весом заключаются в следующем: товары с фиксированным весом идентичны по содержанию и измерению, каждая единица имеет постоянную стоимость (товары с фиксированным весом имеют идентичный состав, вес и…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/polufabrikaty-i-zamorozhennaya-pishchevaya-produktsiya/kak-opredelit-polufabrikaty-i-zamorozhennuyu-pishchevuyu-produktsiyu-s-peremennym-vesom",
+      "sourceModified": "2026-12-29T14:19:05+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-6f0e25dc7cc795b6bfc6",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил корма без кодов маркировки? (Корма для животных)",
+      "body": "В соответствии с ПП РФ от 27.05.2024 №674 утверждены следующие даты обязательной маркировки: с 1 октября 2024 г. — первый этап маркировки : обязательная маркировка сухих кормов и лакомств для животных; с 1 марта 2025 г. — второй этап маркировки : старт обязательной маркировки влажных кормов для животных.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/korma-dlya-zhivotnyh/chto-delat-esli-kontragent-napravil-korma-bez-kodov-markirovki",
+      "sourceModified": "2026-12-29T14:43:55+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-6c27bd461a4329e32fc4",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Схема 10319 - Регистрация сведений об упаковке лекарственного препарата и нанесении средств идентификации за пределами территории РФ",
+      "body": "После получения кодов маркировки Участник оборота лекарственных препаратов производит нанесение/печать средств идентификации на упаковку лекарственных препаратов.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/zakaz-kodov-mdlp/skhema-10319-registratsiya-svedeniy-ob-upakovke-lekarstvennogo-preparata-i-nanesenii-sredstv-identif",
+      "sourceModified": "2026-12-29T12:45:16+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Сервисы ЦРПТ",
+      "series": "МДЛП · Заказ кодов"
+    },
+    {
       "id": "crpt-kb-6b19f88cd0f79d90cb2d",
       "published": "2026-12-29",
       "kind": "База знаний ЦРПТ",
@@ -61,6 +430,247 @@
       "series": "МДЛП · Вывод из оборота"
     },
     {
+      "id": "crpt-kb-691b294814bad87b245f",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать с безалкогольным пивом в отдаленных и труднодоступных местностях? (Безалкогольное пиво)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/bezalkogolnoe-pivo/kak-rabotat-s-bezalkogolnym-pivom-v-otdalennykh-i-trudnodostupnykh-mestnostyakh",
+      "sourceModified": "2026-12-29T10:41:28+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-650d5b45aad45ee90a6b",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Нужно ли регистрировать лекарственные препараты, которые изначально производятся для клинических исследований?",
+      "body": "Лекарственные препараты, которые изначально производятся для клинических исследований, не подлежат госрегистрации и маркировке.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/rabota-v-lk-mdlp/nuzhno-li-registrirovat-lekarstvennye-preparaty-kotorye-iznachalno-proizvodyatsya-dlya-klinicheskikh-issledovaniy",
+      "sourceModified": "2026-12-29T12:56:10+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-16",
+      "changedAt": "2026-12-29",
+      "topic": "Практика",
+      "series": "МДЛП · Личный кабинет"
+    },
+    {
+      "id": "crpt-kb-614d2b94104b74ffecad",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как осуществлять работу с консервированной продукцией в отдаленных от сетей связи местностях? (Отдельные виды консервированных продуктов)",
+      "body": "Согласно Федеральному закону от 22.05.2003 №54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/otdelnye-vidy-konservirovannyx-produktov/kak-osushchestvlyat-rabotu-s-konservirovannoy-produktsiey-v-otdalennykh-ot-setey-svyazi-mestnostyakh",
+      "sourceModified": "2026-12-29T10:53:34+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-5816ae8731b1b81e20a2",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил консервы без кодов маркировки? (Отдельные виды консервированных продуктов)",
+      "body": "В соответствии с ПП РФ от 27.05.2024 №677 утверждены следующие даты обязательной маркировки: с 1 декабря 2024 г. — первый этап маркировки : обязательная маркировка отдельных видов консервированной продукции из рыбы, водных беспозвоночных, водных млекопитающих и других водных животных, а…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/otdelnye-vidy-konservirovannyx-produktov/chto-delat-esli-kontragent-napravil-konservy-bez-kodov-markirovki",
+      "sourceModified": "2026-12-29T14:44:44+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-566c6382d437ca3665fa",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать с антисептиками в отдаленных и труднодоступных местностях? (Антисептики)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/antiseptiki/kak-rabotat-s-velosipedami-v-otdalennykh-i-trudnodostupnykh-mestnostyakh-antiseptiki",
+      "sourceModified": "2026-12-29T11:01:59+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-55c02bfbb063b107e66d",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "При отгрузке лекарственных препаратов в параметре \"cost\" цена указывается с учетом или без учета НДС?",
+      "body": "При осуществлении отгрузки лекарственных препаратов в xml-документах, загружаемых в систему маркировки Честный знак для лекарственных препаратов, поле \"cost\" - стоимость единицы продукции с учетом НДС.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/pri-otgruzke-lekarstvennykh-preparatov-v-parametre-cost-tsena-ukazyvaetsya-s-uchetom-ili-bez-ucheta-nds",
+      "sourceModified": "2026-12-29T12:28:56+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика",
+      "series": "МДЛП · Оборот лекарств"
+    },
+    {
+      "id": "crpt-kb-4e21f5bcd77cd706757e",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Можно ли провести операцию реекспорта для товаров, оборот которых был приостановлен?",
+      "body": "Для SGTIN, выпущенных за пределами РФ и находящихся в статусе «Оборот приостановлен», доступно проведение операции 335 «Регистрация сведений о результатах таможенного оформления (335-fts_data.xsd)» с типом 31 (реэкспорт).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/import-lp-mdlp/mozhno-li-provesti-operatsiyu-reeksporta-dlya-tovarov-oborot-kotorykh-byl-priostanovlen",
+      "sourceModified": "2026-12-29T13:27:10+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика",
+      "series": "МДЛП · Инструкции по работе с лекарствами"
+    },
+    {
+      "id": "crpt-kb-42aab05ff2e40356e799",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать с креслами-колясками в отдаленных и труднодоступных местностях? (Кресла-коляски)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/kresla-kolyaski/kak-rabotat-s-kreslami-kolyaskami-v-otdalennykh-i-trudnodostupnykh-mestnostyakh",
+      "sourceModified": "2026-12-29T10:54:24+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-421d17c13cef0b9c92a6",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил духи без кодов маркировки? (Духи и туалетная вода)",
+      "body": "В соответствии с ПП РФ от 31 декабря 2019 г. № 1957 продукция произведенная/ввезенная на территорию Российской Федерации с 1 октября 2020 года должна быть промаркирована, запрещается передача таких товаров без маркировки.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/parfumeriya/chto-delat-esli-kontragent-napravil-tovar-bez-kodov-markirovki-duhi",
+      "sourceModified": "2026-12-29T14:28:50+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-3dcf4ae2df0345aee00c",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать с бакалейной продукцией в отдаленных и труднодоступных местностях? (Бакалейная продукция)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/bakaleinaya-produkciya/kak-rabotat-s-bakaleynoy-produktsiey-v-otdalennykh-i-trudnodostupnykh-mestnostyakh",
+      "sourceModified": "2026-12-29T11:05:31+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-393e23042466f78076cf",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил фототовары без кодов маркировки? (Фотоаппараты и лампы-вспышки)",
+      "body": "В соответствии с ПП РФ от 31.12.2019 № 1953 оборот немаркированных фототоваров запрещен с 1 октября 2020 года.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/photoapparati/chto-delat-esli-kontragent-napravil-tovar-bez-kodov-markirovki-photo",
+      "sourceModified": "2026-12-29T14:26:08+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-3867264c4b04cf175fcf",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил технические средства реабилитации без кодов маркировки?",
+      "body": "В соответствии с ПП РФ от 31.05.2024 №744 с 1 октября 2024 г. началась обязательная маркировка отдельных видов технических средств реабилитации.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/tehnicheskie-sredstva-reabilitacii/chto-delat-esli-kontragent-napravil-tekhnicheskie-sredstva-reabilitatsii-bez-kodov-markirovki",
+      "sourceModified": "2026-12-29T14:46:33+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-35305593cf3ebb65c151",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил молочную продукцию без кодов маркировки? (Молочная продукция)",
+      "body": "В соответствии с ПП РФ от 15 декабря 2020 г. №2099 и с ПП РФ от 15.06.2026 г. № 745 «О внесении изменений в постановление Правительства Российской Федерации от 15 декабря 2020 г. № 2099»: Старт обязательной маркировки: с 1 июня 2021 года - сыр и мороженое; с 1 сентября 2021 года -…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/molochnaya-produkciya/chto-delat-esli-kontragent-napravil-tovar-bez-kodov-markirovki-moloko",
+      "sourceModified": "2026-12-29T14:30:38+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-331386e7e893e62597a6",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Кто может пользоваться схемой 702?",
+      "body": "Использование схемы 702 (Регистрация сведений об оприходовании) доступно всем Участникам, включая дистрибьюторов, но с учётом ограничений, вступивших в силу 01.02.2022 г. (в соответствии с постановлением Правительства Российской Федерации от 31.01.2022 г. № 73): 1) Необходимость указания…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/kto-mozhet-polzovatsya-skhemoy-702",
+      "sourceModified": "2026-12-29T12:39:52+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-16",
+      "changedAt": "2026-12-29",
+      "topic": "Практика",
+      "series": "МДЛП · Оборот лекарств"
+    },
+    {
+      "id": "crpt-kb-299b7e0b0360b8edf903",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "В каких случаях использовать списание без передачи на уничтожение (552/13), а в каких с передачей на уничтожение (541->542)?",
+      "body": "Рекомендуется воспользоваться наиболее подходящей операцией, соответствующей реальной ситуации. — Если по решению владельца лекарственных препаратов (ЛП), решению Росздравнадзора в отношении этих ЛП они подлежат уничтожению, то необходимо использовать схемы 541->542.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/v-kakikh-sluchayakh-ispolzovat-spisanie-bez-peredachi-na-unichtozhenie-552-13-a-v-kakikh-s-peredachey-na-unichtozhenie-541-542",
+      "sourceModified": "2026-12-29T13:48:40+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-248e915f7d853b4df5f1",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил медицинские изделия без кодов маркировки?",
+      "body": "В соответствии с ПП РФ от 31.05.2023 № 894 утверждены следующие даты обязательной маркировки: с 1 октября 2023 г. — старт обязательной маркировки для видов медицинских изделий: обеззараживатели-очистители воздуха, обувь ортопедическая и вкладные корригирующие элементы для обуви…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/medicinskie-izdeliya/chto-delat-esli-kontragent-napravil-tovar-bez-kodov-markirovki-medizdeliya",
+      "sourceModified": "2026-12-29T14:41:19+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-1c2309a28689452af0a2",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать с БАД в отдаленных и труднодоступных местностях?",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/badi/kak-rabotat-s-bad-v-otdalennykh-i-trudnodostupnykh-mestnostyakh",
+      "sourceModified": "2026-12-29T10:50:00+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-1b5cd1d889e9d79d994f",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил икру без кодов маркировки? (Морепродукты (икра))",
+      "body": "В соответствии с ПП РФ от 29.11.2023 № 2028 с 1 мая 2024 года началась обязательная маркировка икры осетровых и икры лососевых (красная икра).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/ikra-lasosevyh-ryb/chto-delat-esli-kontragent-napravil-tovar-bez-kodov-markirovki-ikra",
+      "sourceModified": "2026-12-29T14:42:44+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
       "id": "crpt-kb-1b147e02cc57f1778e55",
       "published": "2026-12-29",
       "kind": "База знаний ЦРПТ",
@@ -73,6 +683,85 @@
       "addedAt": "2026-12-29",
       "topic": "Практика",
       "series": "МДЛП · Инструкции по работе с лекарствами"
+    },
+    {
+      "id": "crpt-kb-0eaa373e1a16fae09170",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Расформирование SSCC при проведении операции 335 (10, 31, 80, 93, 94), переводящей SGTIN в конечный статус",
+      "body": "Расформирование SSCC при проведении операции 335 (Регистрация сведений о результатах таможенного оформления) с типами, переводящими SGTIN в конечный статус.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/agregirovaniye-mdlp/rasformirovanie-sscc-pri-provedenii-operatsii-335-10-31-80-93-94-perevodyashchey-sgtin-v-konechnyy-status",
+      "sourceModified": "2026-12-29T12:22:48+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика",
+      "series": "МДЛП · Инструкции по работе с лекарствами"
+    },
+    {
+      "id": "crpt-kb-0baf80937428910bee15",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как работать с безалкогольными напитками в отдаленных и труднодоступных местностях? (Безалкогольные напитки)",
+      "body": "Согласно Федеральному закону от 22.05.2003 № 54-ФЗ выделяется два вида особых местностей: Отдаленные и труднодоступные местности.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/bezalcohol-napitki/kak-rabotat-s-bezalkogolnymi-napitkami-v-otdalennykh-i-trudnodostupnykh-mestnostyakh",
+      "sourceModified": "2026-12-29T11:05:11+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Сервисы ЦРПТ"
+    },
+    {
+      "id": "crpt-kb-0482f99b09a597dbdac9",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Больничная аптека получила спирт канистрой. Как она отчитывается в системе маркировки Честный знак для лекарственных препаратов по выбытию?",
+      "body": "Если больничная аптека получила спирт канистрой и выбытие может быть как на изготовление препаратов, так и на проведение процедур пациентам больницы, то отчитываться в систему маркировки Честный знак для лекарственных препаратов по выбытию спирта нужно согласно отдельному бизнес процессу…",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/lekarstva/vivod-iz-oborota-mdlp/bolnichnaya-apteka-poluchila-spirt-kanistroy-kak-ona-otchityvaetsya-v-sisteme-markirovki-chestnyy-znak-dlya-lekarstvennykh-preparatov-po-vybytiyu",
+      "sourceModified": "2026-12-29T12:34:12+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика",
+      "series": "МДЛП · Вывод из оборота"
+    },
+    {
+      "id": "crpt-kb-03acb9f678f7278d8332",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Как списать коды маркировки? (Радиоэлектроника)",
+      "body": "Ф ункционал создания документа «Списание» недоступен.",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronika/kak-spisat-kody-markirovki-radioelektronika",
+      "sourceModified": "2026-12-29T11:29:04+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-28",
+      "changedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "crpt-kb-029d4aea5537c2d95c13",
+      "published": "2026-12-29",
+      "kind": "База знаний ЦРПТ",
+      "title": "Что делать, если контрагент направил БАД без кодов маркировки?",
+      "body": "В соответствии с ПП РФ от 31.05.2023 № 886 с 1 октября 2023 года началась обязательная маркировка биологически активных добавок к пище (БАД).",
+      "publisher": "Честный знак",
+      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/badi/chto-delat-esli-kontragent-napravil-tovar-bez-kodov-markirovki-bad",
+      "sourceModified": "2026-12-29T14:32:50+03:00",
+      "indexedChange": "2026-12-29",
+      "addedAt": "2026-12-29",
+      "topic": "Практика"
+    },
+    {
+      "id": "bulletin-89145d5ab4741fbc4356",
+      "published": "2026-12-29",
+      "kind": "Правовой обзор",
+      "title": "Постановление Правительства РФ от 28.12.2026 N 1820 \"О внесении изменений в некоторые акты Правительства Российской Федерации\"",
+      "body": "Внесены изменения в правила маркировки кресел-колясок, лекарственных препаратов для ветеринарного применения, отдельных видов технических средств реабилитации, отдельных видов бакалейной и иной пищевой продукции, упакованной в потребительскую упаковку, пищевой продукции для питания…",
+      "publisher": "КонсультантПлюс",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_553043/",
+      "addedAt": "2026-12-29",
+      "topic": "Законодательство"
     },
     {
       "body": "Онлайн-встреча 28.01.2027 в 10:00 МСК. Спикер — Татьяна Колмакова.",
@@ -626,19 +1315,6 @@
       "publisher": "Честный знак",
       "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/titanovaya-metalloprodukcia/kak-spisat-kody-markirovki-titanovaya-metalloproduktsiya",
       "sourceModified": "2026-12-28T10:57:02+03:00",
-      "addedAt": "2026-12-28",
-      "topic": "Практика"
-    },
-    {
-      "id": "crpt-kb-b1ce589b94b09cf7a3e2",
-      "published": "2026-12-28",
-      "kind": "База знаний ЦРПТ",
-      "title": "Как списать коды маркировки? (Электронные системы доставки никотина)",
-      "body": "Ф ункционал создания документа «Списание» недоступен.",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronnaya-produkciya-elektronnye-sistemy-dostavki-nikotina/kak-spisat-kody-markirovki-noutbuki-i-smartfony-elektronnye-sistemy-dostavki-nikotina-",
-      "sourceModified": "2026-12-28T11:01:59+03:00",
-      "indexedChange": "2026-12-28",
       "addedAt": "2026-12-28",
       "topic": "Практика"
     },
@@ -1443,19 +2119,6 @@
       "publisher": "Честный знак",
       "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/ikra-lasosevyh-ryb/postavshchik-otpravil-upd-i-ne-ukazal-prichinu-vyvoda-iz-oborota-kak-vyvesti-ikru-ryb",
       "sourceModified": "2026-12-28T10:30:53+03:00",
-      "indexedChange": "2026-12-28",
-      "addedAt": "2026-12-28",
-      "topic": "Практика"
-    },
-    {
-      "id": "crpt-kb-03acb9f678f7278d8332",
-      "published": "2026-12-28",
-      "kind": "База знаний ЦРПТ",
-      "title": "Как списать коды маркировки? (Радиоэлектроника)",
-      "body": "Ф ункционал создания документа «Списание» недоступен.",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/radioelektronika/kak-spisat-kody-markirovki-radioelektronika",
-      "sourceModified": "2026-12-28T11:01:46+03:00",
       "indexedChange": "2026-12-28",
       "addedAt": "2026-12-28",
       "topic": "Практика"
@@ -9268,18 +9931,6 @@
       "series": "Начало работы с маркировкой"
     },
     {
-      "id": "crpt-kb-650d5b45aad45ee90a6b",
-      "published": "2026-12-09",
-      "kind": "База знаний ЦРПТ",
-      "title": "Нужно ли регистрировать лекарственные препараты, которые изначально производятся для клинических исследований?",
-      "body": "Лекарственные препараты, которые изначально производятся для клинических исследований, не подлежат госрегистрации и маркировке.",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/lekarstva/rabota-v-lk-mdlp/nuzhno-li-registrirovat-lekarstvennye-preparaty-kotorye-iznachalno-proizvodyatsya-dlya-klinicheskikh-issledovaniy",
-      "addedAt": "2026-12-16",
-      "topic": "Практика",
-      "series": "МДЛП · Личный кабинет"
-    },
-    {
       "id": "crpt-kb-61d4a7444edf3c4ef364",
       "published": "2026-12-09",
       "kind": "База знаний ЦРПТ",
@@ -9632,17 +10283,6 @@
       "body": "Список официально поддерживаемых производителей (брендов): Urovo, iData, Mertech, Point Mobile.",
       "publisher": "Честный знак",
       "url": "https://markirovka.ru/knowledge/obshchie-voprosi-markirovki/mp-chz-business/kak-na-terminale-sbora-dannykh-tsd-pereklyuchitsya-na-obychnuyu-kameru-v-mobilnom-prilozhenii-chestn",
-      "addedAt": "2026-12-16",
-      "topic": "Практика"
-    },
-    {
-      "id": "crpt-kb-daef5baf12e4aceb892f",
-      "published": "2026-12-08",
-      "kind": "База знаний ЦРПТ",
-      "title": "Что делать, если контрагент направил товар без кодов маркировки? (Легкая промышленность)",
-      "body": "В соответствии с ППРФ от 31.12.2019 № 1956, с ППРФ от 13.11.2023 № 1899 и с ППРФ от 29.06.2024 № 883 : с 1 января 2021 г. — наступила обязательная маркировка первой волны маркировки товаров легкой промышленности; с 1 апреля 2024 г. — введена обязательная маркировка второй волны маркировки…",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/tovarnye-gruppy/legkaya-promishlennost/chto-delat-esli-kontragent-napravil-tovar-bez-kodov-markirovki-legprom",
       "addedAt": "2026-12-16",
       "topic": "Практика"
     },
@@ -10654,18 +11294,6 @@
       "body": "Если отгрузка/приёмка по схеме 472/473 уже была подтверждена и необходим возврат товара, также используются схемы 472/473 с типом возврат.",
       "publisher": "Честный знак",
       "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/kak-osushchestvit-vozvrat-lp-peredannykh-po-skheme-472-473-i-aktseptovannogo-prinimayushchey-storonoy-po-701-skheme",
-      "addedAt": "2026-12-16",
-      "topic": "Практика",
-      "series": "МДЛП · Оборот лекарств"
-    },
-    {
-      "id": "crpt-kb-331386e7e893e62597a6",
-      "published": "2026-12-04",
-      "kind": "База знаний ЦРПТ",
-      "title": "Кто может пользоваться схемой 702?",
-      "body": "Использование схемы 702 (Регистрация сведений об оприходовании) доступно всем Участникам, включая дистрибьюторов, но с учётом ограничений, вступивших в силу 01.02.2022 г. (в соответствии с постановлением Правительства Российской Федерации от 31.01.2022 г. № 73): 1) Необходимость указания…",
-      "publisher": "Честный знак",
-      "url": "https://markirovka.ru/knowledge/lekarstva/oborot-tovara-mdlp/kto-mozhet-polzovatsya-skhemoy-702",
       "addedAt": "2026-12-16",
       "topic": "Практика",
       "series": "МДЛП · Оборот лекарств"
@@ -11704,8 +12332,9 @@
           "lawCheck": {
             "identity": "2025-05-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -11716,8 +12345,9 @@
           "lawCheck": {
             "identity": "2025-07-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -11728,8 +12358,9 @@
           "lawCheck": {
             "identity": "2026-09-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -11740,8 +12371,9 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой с 01.12.2027, указывают коды единиц или упаковок."
         }
@@ -11766,8 +12398,9 @@
           "lawCheck": {
             "identity": "2026-09-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -11778,8 +12411,9 @@
           "lawCheck": {
             "identity": "2026-12-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -11790,8 +12424,9 @@
           "lawCheck": {
             "identity": "2027-11-01",
             "point": "ПП РФ № 1682, п. 3, 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой по 30.04.2029 включительно, указывают код товара и количество."
         },
@@ -11803,8 +12438,9 @@
           "lawCheck": {
             "identity": "2029-05-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой с 01.05.2029, указывают коды единиц или упаковок."
         }
@@ -12158,8 +12794,9 @@
           "lawCheck": {
             "identity": "2026-08-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -12170,8 +12807,9 @@
           "lawCheck": {
             "identity": "2026-10-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -12182,8 +12820,9 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1682, п. 93",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой по 29.02.2028 включительно, указывают код товара, количество и номер партии."
         },
@@ -12195,8 +12834,9 @@
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1682, п. 93",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой с 01.03.2028, указывают коды единиц или упаковок."
         }
@@ -12356,8 +12996,9 @@
           "lawCheck": {
             "identity": "2025-12-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -12368,8 +13009,9 @@
           "lawCheck": {
             "identity": "2026-04-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -12380,8 +13022,9 @@
           "lawCheck": {
             "identity": "2026-06-01",
             "point": "ПП РФ № 1682, п. 3",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -12392,8 +13035,9 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1682, п. 3, 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           },
           "scope": "Для продукции, произведённой по 31.05.2027 включительно, указывают код товара и количество."
         },
@@ -12406,8 +13050,9 @@
           "lawCheck": {
             "identity": "2028-10-01",
             "point": "ПП РФ № 1682, п. 86",
-            "text": "https://www.alta.ru/tamdoc/24ps1682/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202411300041&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         }
       ],
@@ -12809,7 +13454,7 @@
             "identity": "2025-05-01",
             "point": "ПП РФ № 1681, п. 3",
             "text": "https://www.alta.ru/tamdoc/24ps1681/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -12821,7 +13466,7 @@
             "identity": "2025-07-01",
             "point": "ПП РФ № 1681, п. 3",
             "text": "https://www.alta.ru/tamdoc/24ps1681/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -12833,7 +13478,7 @@
             "identity": "2025-10-01",
             "point": "ПП РФ № 1681, п. 3",
             "text": "https://www.alta.ru/tamdoc/24ps1681/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -12845,7 +13490,7 @@
             "identity": "2026-07-01",
             "point": "ПП РФ № 1681, п. 118",
             "text": "https://www.alta.ru/tamdoc/24ps1681/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -12857,12 +13502,16 @@
             "identity": "2030-07-01",
             "point": "ПП РФ № 1681, п. 118",
             "text": "https://www.alta.ru/tamdoc/24ps1681/",
-            "state": "matched"
+            "state": "review"
           }
         }
       ],
       "catalogName": "Косметика, бытовая химия, бритвы и санитарно-хозяйственные товары",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/cosmetics/"
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/cosmetics/",
+      "lawWarnings": [
+        "ПП РФ № 1681, п. 118 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 1681, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ]
     },
     {
       "name": "Бритвы и лезвия",
@@ -12882,7 +13531,7 @@
             "identity": "2025-12-01",
             "point": "ПП РФ № 1681, п. 3",
             "text": "https://www.alta.ru/tamdoc/24ps1681/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -12895,7 +13544,7 @@
             "identity": "2027-01-31",
             "point": "ПП РФ № 1681, п. 6",
             "text": "https://www.alta.ru/tamdoc/24ps1681/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -12907,7 +13556,7 @@
             "identity": "2027-02-01",
             "point": "ПП РФ № 1681, п. 118",
             "text": "https://www.alta.ru/tamdoc/24ps1681/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -12919,12 +13568,17 @@
             "identity": "2030-07-01",
             "point": "ПП РФ № 1681, п. 118",
             "text": "https://www.alta.ru/tamdoc/24ps1681/",
-            "state": "matched"
+            "state": "review"
           }
         }
       ],
       "catalogName": "Косметика, бытовая химия, бритвы и санитарно-хозяйственные товары",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/cosmetics/"
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/cosmetics/",
+      "lawWarnings": [
+        "ПП РФ № 1681, п. 118 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 1681, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 1681, п. 6 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ]
     },
     {
       "name": "Санитарно-хозяйственные изделия",
@@ -12944,7 +13598,7 @@
             "identity": "2026-10-01",
             "point": "ПП РФ № 1681, п. 3",
             "text": "https://www.alta.ru/tamdoc/24ps1681/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -12956,7 +13610,7 @@
             "identity": "2027-10-01",
             "point": "ПП РФ № 1681, п. 118",
             "text": "https://www.alta.ru/tamdoc/24ps1681/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -12968,12 +13622,16 @@
             "identity": "2030-07-01",
             "point": "ПП РФ № 1681, п. 118",
             "text": "https://www.alta.ru/tamdoc/24ps1681/",
-            "state": "matched"
+            "state": "review"
           }
         }
       ],
       "catalogName": "Косметика, бытовая химия, бритвы и санитарно-хозяйственные товары",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/cosmetics/"
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/cosmetics/",
+      "lawWarnings": [
+        "ПП РФ № 1681, п. 118 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 1681, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ]
     },
     {
       "name": "Игрушки и игры",
@@ -12993,7 +13651,7 @@
             "identity": "2025-12-01",
             "point": "ПП РФ № 819, п. 3",
             "text": "https://www.alta.ru/tamdoc/25ps0819/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -13006,7 +13664,7 @@
             "identity": "2027-02-28",
             "point": "ПП РФ № 819, п. 3, 7",
             "text": "https://www.alta.ru/tamdoc/25ps0819/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -13019,12 +13677,17 @@
             "identity": "2027-03-01",
             "point": "ПП РФ № 819, п. 3, 90",
             "text": "https://www.alta.ru/tamdoc/25ps0819/",
-            "state": "matched"
+            "state": "review"
           }
         }
       ],
       "catalogName": "Игры и игрушки для детей",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/children/"
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/children/",
+      "lawWarnings": [
+        "ПП РФ № 819, п. 3, 90 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 819, п. 3, 7 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 819, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ]
     },
     {
       "name": "Спортивное питание",
@@ -13142,7 +13805,7 @@
             "identity": "2025-10-01",
             "point": "ПП РФ № 820, п. 3",
             "text": "https://www.alta.ru/tamdoc/25ps0820/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -13154,7 +13817,7 @@
             "identity": "2025-12-01",
             "point": "ПП РФ № 820, п. 3",
             "text": "https://www.alta.ru/tamdoc/25ps0820/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -13166,12 +13829,15 @@
             "identity": "2027-06-01",
             "point": "ПП РФ № 820, п. 3",
             "text": "https://www.alta.ru/tamdoc/25ps0820/",
-            "state": "matched"
+            "state": "review"
           }
         }
       ],
       "catalogName": "Строительные материалы",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/cement/"
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/cement/",
+      "lawWarnings": [
+        "ПП РФ № 820, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ]
     },
     {
       "name": "Радиоэлектроника",
@@ -13348,7 +14014,7 @@
             "identity": "2025-09-01",
             "point": "ПП РФ № 1683, п. 3",
             "text": "https://www.alta.ru/tamdoc/24ps1683/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -13360,7 +14026,7 @@
             "identity": "2026-04-01",
             "point": "ПП РФ № 1683, п. 3",
             "text": "https://www.alta.ru/tamdoc/24ps1683/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -13416,7 +14082,10 @@
         }
       ],
       "catalogName": "Моторные масла",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/autofluids/"
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/autofluids/",
+      "lawWarnings": [
+        "ПП РФ № 1683, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ]
     },
     {
       "name": "Велосипеды и рамы",
@@ -13689,7 +14358,7 @@
             "identity": "2020-10-01",
             "point": "ПП РФ № 1953, п. 2",
             "text": "https://www.alta.ru/tamdoc/19ps1953/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -13701,12 +14370,15 @@
             "identity": "2020-10-01",
             "point": "ПП РФ № 1953, п. 2",
             "text": "https://www.alta.ru/tamdoc/19ps1953/",
-            "state": "matched"
+            "state": "review"
           }
         }
       ],
       "catalogName": "Фотокамеры (кроме кинокамер), фотовспышки и лампы-вспышки",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/photo_cameras_and_flashbulbs/"
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/photo_cameras_and_flashbulbs/",
+      "lawWarnings": [
+        "ПП РФ № 1953, п. 2 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ]
     },
     {
       "name": "Натуральный мех",
@@ -13801,7 +14473,7 @@
             "identity": "2020-07-01",
             "point": "ПП РФ № 224, п. 5",
             "text": "https://www.alta.ru/tamdoc/19ps0224/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -13891,7 +14563,10 @@
         }
       ],
       "catalogName": "Табачная продукция",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/tobacco/"
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/tobacco/",
+      "lawWarnings": [
+        "ПП РФ № 224, п. 5 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ]
     },
     {
       "name": "Лекарства для человека",
@@ -14498,8 +15173,9 @@
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1630, п. 2",
-            "text": "https://www.alta.ru/tamdoc/26ps1630/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300132&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -14510,8 +15186,9 @@
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1630, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1630/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300132&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -14522,8 +15199,9 @@
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1630, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1630/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300132&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -14535,8 +15213,9 @@
           "lawCheck": {
             "identity": "2028-02-29",
             "point": "ПП РФ № 1630, п. 3, 6",
-            "text": "https://www.alta.ru/tamdoc/26ps1630/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300132&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         },
         {
@@ -14547,8 +15226,9 @@
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1630, п. 3",
-            "text": "https://www.alta.ru/tamdoc/26ps1630/",
-            "state": "matched"
+            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300132&ttl=3",
+            "state": "matched",
+            "source": "pravo"
           }
         }
       ],
@@ -15342,7 +16022,7 @@
             "identity": "2020-07-01",
             "point": "ПП РФ № 224, п. 9",
             "text": "https://www.alta.ru/tamdoc/19ps0224/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -15360,7 +16040,7 @@
             "identity": "2022-03-15",
             "point": "ПП РФ № 224, п. 6(1)",
             "text": "https://www.alta.ru/tamdoc/19ps0224/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -15450,7 +16130,11 @@
         }
       ],
       "catalogName": "Табачная продукция",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/tobacco/"
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/tobacco/",
+      "lawWarnings": [
+        "ПП РФ № 224, п. 9 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 224, п. 6(1) · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ]
     },
     {
       "name": "Жидкости для электронных сигарет",
@@ -15471,7 +16155,7 @@
             "identity": "2022-12-15",
             "point": "ПП РФ № 224, п. 9",
             "text": "https://www.alta.ru/tamdoc/19ps0224/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -15489,7 +16173,7 @@
             "identity": "2023-12-01",
             "point": "ПП РФ № 224, п. 10",
             "text": "https://www.alta.ru/tamdoc/19ps0224/",
-            "state": "matched"
+            "state": "review"
           }
         },
         {
@@ -15562,7 +16246,11 @@
         }
       ],
       "catalogName": "Табачная продукция",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/tobacco/"
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/tobacco/",
+      "lawWarnings": [
+        "ПП РФ № 224, п. 9 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 224, п. 10 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ]
     },
     {
       "name": "Фармацевтическое сырьё, лекарственные средства",
@@ -21402,8 +22090,11 @@
         "mode": "text"
       },
       "24ps1682": {
-        "source": "alta",
-        "mode": "text"
+        "source": "pravo",
+        "mode": "text",
+        "publication": "0001202411300041",
+        "edition": 496345,
+        "editionDate": "20260818"
       },
       "24ps1683": {
         "source": "alta",
@@ -21482,8 +22173,11 @@
         "mode": "text"
       },
       "26ps1630": {
-        "source": "alta",
-        "mode": "text"
+        "source": "pravo",
+        "mode": "text",
+        "publication": "0001202611300132",
+        "edition": 501096,
+        "editionDate": "20270301"
       },
       "26ps1631": {
         "source": "alta",
@@ -21516,22 +22210,27 @@
       }
     },
     "sourceCounts": {
-      "alta": 57,
-      "pravo": 3
+      "alta": 55,
+      "pravo": 5
     },
     "totalGroups": 57,
     "futureTotal": 115,
     "futureBound": 115,
-    "futureMatched": 86,
+    "futureMatched": 77,
     "checkedAt": "2026-12-16",
     "attemptedAt": "2026-12-29",
     "documentsRead": 60,
     "documentsTotal": 60,
     "rules": 225,
     "groups": 57,
-    "matched": 209,
+    "matched": 182,
     "history": {},
     "warnings": {
+      "Игрушки и игры": [
+        "ПП РФ № 819, п. 3, 90 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 819, п. 3, 7 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 819, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ],
       "Радиоэлектроника": [
         "ПП РФ № 1954, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
       ],
@@ -21539,13 +22238,46 @@
         "ПП РФ № 1954, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
         "ПП РФ № 1954, п. 2 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
       ],
+      "Строительные материалы": [
+        "ПП РФ № 820, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ],
+      "Косметика и бытовая химия": [
+        "ПП РФ № 1681, п. 118 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 1681, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ],
+      "Бритвы и лезвия": [
+        "ПП РФ № 1681, п. 118 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 1681, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 1681, п. 6 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ],
+      "Санитарно-хозяйственные изделия": [
+        "ПП РФ № 1681, п. 118 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 1681, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ],
       "Корма для животных": [
         "ПП РФ № 674, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
         "ПП РФ № 674, п. 88 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
       ],
+      "Моторные масла и спецжидкости": [
+        "ПП РФ № 1683, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ],
+      "Фототовары": [
+        "ПП РФ № 1953, п. 2 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ],
+      "Табак · сигареты и папиросы": [
+        "ПП РФ № 224, п. 5 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ],
       "Антисептики и дезсредства": [
         "ПП РФ № 870, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
         "ПП РФ № 870, п. 28 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ],
+      "Табачная продукция · другие виды": [
+        "ПП РФ № 224, п. 9 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 224, п. 6(1) · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ],
+      "Жидкости для электронных сигарет": [
+        "ПП РФ № 224, п. 9 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
+        "ПП РФ № 224, п. 10 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
       ]
     },
     "openActs": {},
@@ -21601,43 +22333,29 @@
     "seen": {
       "3f429266b94cd51ae001": "2026-12-28T14:51:40+03:00",
       "9af1b3dacd7d0de38580": "2026-12-28T13:12:40+03:00",
+      "1b147e02cc57f1778e55": "2026-12-29T08:32:02+03:00",
       "337fcfbb7d6b9e93970c": "2026-12-28T13:00:52+03:00",
-      "0aa57f70e197a4a0c8f1": "2026-12-25T15:03:23+03:00",
       "47e176943c583d7613df": "2026-12-28T10:03:48+03:00",
-      "4cd8a9f44109df48453c": "2026-12-25T15:54:24+03:00",
-      "cafb5c486a0b974a8f5c": "2026-12-25T15:26:56+03:00",
       "af11a32aba0c738d3593": "2026-12-28T13:25:14+03:00",
       "bfa35aca887d01b04219": "2026-12-28T13:45:27+03:00",
-      "b3264f06e66c5bfbbf4e": "2026-12-25T10:35:19+03:00",
-      "5cc4952a15a4e6d741ea": "2026-12-25T15:40:16+03:00",
       "f6cab32cc85b4ae90c10": "2026-12-28T13:37:32+03:00",
-      "86027335732a2cf71994": "2026-12-25T15:47:30+03:00",
       "f6b9c7f9df88a7fa7508": "2026-12-28T14:39:52+03:00",
-      "00420641fb36e4354229": "2026-12-25T15:44:17+03:00",
-      "d419ec5fdd79592990cd": "2026-12-25T09:11:22+03:00",
-      "7ab06cfba6486da5ef76": "2026-12-25T16:48:30+03:00",
       "a8090b8d891d208c2543": "2026-12-28T13:29:34+03:00",
+      "6b19f88cd0f79d90cb2d": "2026-12-29T08:39:19+03:00",
       "1849bb663bf5e52b2942": "2026-12-28T14:18:52+03:00",
-      "4739040774727beac04f": "2026-12-25T14:55:28+03:00",
       "316d06484805238d9574": "2026-12-28T16:45:59+03:00",
-      "fba03dc4fa09e6102c01": "2026-12-25T16:21:20+03:00",
-      "372c1b4ecd3a702d6de0": "2026-12-25T09:42:34+03:00",
+      "f6f9f7973010508949cd": "2026-12-29T08:37:00+03:00",
       "a5587de1daaa66f6ed2e": "2026-12-28T13:06:17+03:00",
       "f02efde6cead19ff10ae": "2026-12-28T13:10:00+03:00",
       "e61ccd650e73c64c79d1": "2026-12-28T13:54:48+03:00",
       "480d07dd6a266e18fc14": "2026-12-28T14:00:19+03:00",
+      "9c7b1277ade839a05e47": "2026-12-29T09:25:59+03:00",
       "3fce791557ab2189db7e": "2026-12-28T15:55:15+03:00",
       "3d137c072637c8d7ba34": "2026-12-28T16:21:41+03:00",
       "c977c39d7089676e57f7": "2026-12-28T12:06:49+03:00",
-      "1ae42f53c27eb3842ef4": "2026-12-25T13:29:13+03:00",
-      "bc2e3a15601be2b06138": "2026-12-25T17:03:36+03:00",
-      "c0773e2d3d1ed4f4aa0c": "2026-12-25T17:02:11+03:00",
       "6160b747c058fccd5c2f": "2026-12-28T11:50:28+03:00",
-      "f2857e10aaa7806795e7": "2026-12-25T11:07:23+03:00",
-      "827286dfd79f1d2e3a14": "2026-12-25T08:17:14+03:00",
       "abf15afcc40d067ba4ae": "2026-12-28T14:21:34+03:00",
       "0aee1e245c04ce4ca949": "2026-12-28T10:16:43+03:00",
-      "fe2668ec31c765e4b861": "2026-12-25T08:15:47+03:00",
       "45bbf68a88ded6c1316c": "2026-12-28T14:39:38+03:00",
       "7ac430bb186a43633fb4": "2026-12-28T14:20:06+03:00",
       "cb8fef9c9875e9e3878c": "2026-12-28T10:18:19+03:00",
@@ -21664,36 +22382,27 @@
       "2f54d11199d259f690f6": "2026-12-28T14:26:49+03:00",
       "ec2505d4925eafc6719c": "2026-12-28T11:54:51+03:00",
       "0a584a381ab8a381105b": "2026-12-28T10:20:27+03:00",
-      "19d306b7ba1758809149": "2026-12-25T08:18:31+03:00",
       "3c19b5ee0b0cc4489f22": "2026-12-28T14:29:12+03:00",
       "fff896b1ae4af80a4e9a": "2026-12-28T11:57:03+03:00",
       "87ddd7872d08612f8128": "2026-12-28T10:22:04+03:00",
       "f0aa28171a4ee37ae2e6": "2026-12-28T14:29:38+03:00",
       "aa57618fe847d236db26": "2026-12-28T14:11:32+03:00",
-      "d9ec4d0ba26420de5caf": "2026-12-25T08:27:52+03:00",
       "1c0541c7040c217296da": "2026-12-28T12:00:22+03:00",
       "1467d73ed8e55c6df8b0": "2026-12-28T10:24:39+03:00",
-      "a2a25024c1e644367ab2": "2026-12-25T08:20:46+03:00",
       "02882bf4eff728ed72c6": "2026-12-28T14:30:48+03:00",
       "ebf95d573b709cf966f4": "2026-12-28T13:52:27+03:00",
       "04c7210be7b29fbe8278": "2026-12-28T10:30:53+03:00",
       "d3924141ccaee77d1265": "2026-12-28T10:23:26+03:00",
       "e1ecc8e0e0d96bc182b5": "2026-12-28T11:58:37+03:00",
-      "b910ac4135c265695f58": "2026-12-25T08:19:49+03:00",
       "8f0c29a2c2950ce39e15": "2026-12-28T14:30:12+03:00",
       "bd303d5bd420697b7a7e": "2026-12-28T10:57:02+03:00",
-      "39983ed0f6fd996be40c": "2026-12-25T09:29:21+03:00",
       "e03351750e5c76524ef4": "2026-12-28T10:51:44+03:00",
       "3bb62bac022cf51f6bdc": "2026-12-28T11:15:36+03:00",
       "69df527dc56a1d915312": "2026-12-28T10:27:57+03:00",
       "c894e4a7d57b0fd1c634": "2026-12-28T13:58:17+03:00",
       "05cc50d9bc53caf21cc3": "2026-12-28T11:03:26+03:00",
-      "0987e7ef734da9338a9a": "2026-12-25T08:32:10+03:00",
-      "708a4262536e64f3057e": "2026-12-25T09:23:56+03:00",
       "d32030ae5e3786705c7b": "2026-12-28T10:08:59+03:00",
-      "03acb9f678f7278d8332": "2026-12-28T11:01:46+03:00",
       "35a52c0b4e703935bfbb": "2026-12-28T11:31:59+03:00",
-      "2e7f88e2bec3e9bacef8": "2026-12-25T13:33:48+03:00",
       "362416797e99ec76badd": "2026-12-28T17:02:35+03:00",
       "f0ebc2be56653321a74b": "2026-12-28T10:53:39+03:00",
       "4bff354b5129e5cc126e": "2026-12-28T16:52:17+03:00",
@@ -21701,26 +22410,21 @@
       "73e7b0b48efecf034ebc": "2026-12-28T10:50:59+03:00",
       "3066fbd1eb6609388581": "2026-12-28T16:56:07+03:00",
       "7b4f33ff35f7964cadf6": "2026-12-28T10:26:57+03:00",
-      "67fd8bb8770f078e18c3": "2026-12-25T08:11:22+03:00",
       "0f666d07fee53146eff3": "2026-12-28T14:19:11+03:00",
       "9a57840a241f4ea03da9": "2026-12-28T11:23:53+03:00",
       "e034dc931cda21f13156": "2026-12-28T17:03:21+03:00",
       "e3c5ee0c71308e173c0a": "2026-12-28T13:53:59+03:00",
       "8d352dcade77a5617314": "2026-12-28T10:32:00+03:00",
       "8369ec7b12a7dc6e311a": "2026-12-28T14:31:15+03:00",
-      "9a8fa89363d3d427a928": "2026-12-25T08:21:47+03:00",
-      "2e0fbd375e8d82d61c39": "2026-12-25T08:12:44+03:00",
       "f6b4b7ee23fed5fcbacd": "2026-12-28T10:15:08+03:00",
       "c54f88db37d6ca58f3f4": "2026-12-28T11:33:54+03:00",
       "d315acc1e603f193b7ef": "2026-12-28T14:10:22+03:00",
       "ff706d21d29ddf82dae6": "2026-12-28T10:33:39+03:00",
       "688484f147d58788a3c1": "2026-12-28T14:31:42+03:00",
-      "2e90f1594284120e1a9c": "2026-12-25T08:22:43+03:00",
       "822a4f99957b461025c7": "2026-12-28T10:49:18+03:00",
       "ca0de62c1ddd8c215112": "2026-12-28T11:18:16+03:00",
       "4e20b5e9634fd6f777dc": "2026-12-28T10:25:51+03:00",
       "e18051fe72a778563176": "2026-12-28T14:12:14+03:00",
-      "bac1dba439e193730044": "2026-12-25T08:14:00+03:00",
       "873013b245120f1fcdcf": "2026-12-28T10:55:07+03:00",
       "cd39a87083f5f1db2510": "2026-12-28T16:45:41+03:00",
       "021e55b7bfd452d2e614": "2026-12-28T14:10:52+03:00",
@@ -21730,18 +22434,66 @@
       "f7e4699323de760ab5c0": "2026-12-28T11:21:27+03:00",
       "c4f40d872b7e47793bec": "2026-12-28T10:11:58+03:00",
       "9fea100bd4d401fbb024": "2026-12-28T11:30:10+03:00",
-      "d840d5cb3d2ea94f3b0b": "2026-12-25T18:29:14+03:00",
-      "17006ba0a10d344bbbd8": "2026-12-25T13:36:18+03:00",
-      "b1ce589b94b09cf7a3e2": "2026-12-28T11:01:59+03:00",
-      "eeca34b264b6c4ac94d1": "2026-12-25T13:50:39+03:00",
       "d4b5561089d20d5699ea": "2026-12-28T10:07:35+03:00",
       "f27c76f45f2713f22da9": "2026-12-28T11:13:56+03:00",
-      "b8934c547fae53c02973": "2026-12-25T12:13:21+03:00",
-      "047ab03d20018dc60acc": "2026-12-25T12:51:14+03:00",
-      "1b147e02cc57f1778e55": "2026-12-29T08:32:02+03:00",
-      "6b19f88cd0f79d90cb2d": "2026-12-29T08:39:19+03:00",
-      "f6f9f7973010508949cd": "2026-12-29T08:37:00+03:00",
-      "9c7b1277ade839a05e47": "2026-12-29T09:25:59+03:00"
+      "4cd8a9f44109df48453c": "2026-12-25T15:54:24+03:00",
+      "00420641fb36e4354229": "2026-12-25T15:44:17+03:00",
+      "86027335732a2cf71994": "2026-12-25T15:47:30+03:00",
+      "fba03dc4fa09e6102c01": "2026-12-25T16:21:20+03:00",
+      "7ab06cfba6486da5ef76": "2026-12-25T16:48:30+03:00",
+      "bc2e3a15601be2b06138": "2026-12-25T17:03:36+03:00",
+      "c0773e2d3d1ed4f4aa0c": "2026-12-25T17:02:11+03:00",
+      "d840d5cb3d2ea94f3b0b": "2026-12-25T18:29:14+03:00",
+      "650d5b45aad45ee90a6b": "2026-12-29T12:56:10+03:00",
+      "6c27bd461a4329e32fc4": "2026-12-29T12:45:16+03:00",
+      "0eaa373e1a16fae09170": "2026-12-29T12:22:48+03:00",
+      "4e21f5bcd77cd706757e": "2026-12-29T13:27:10+03:00",
+      "331386e7e893e62597a6": "2026-12-29T12:39:52+03:00",
+      "55c02bfbb063b107e66d": "2026-12-29T12:28:56+03:00",
+      "c7fd79b5e1905c0a4a73": "2026-12-29T13:16:45+03:00",
+      "0482f99b09a597dbdac9": "2026-12-29T12:34:12+03:00",
+      "a82e8c7439e8c5bb7b9a": "2026-12-29T14:36:38+03:00",
+      "ba4dbe1e666979729f60": "2026-12-29T14:26:06+03:00",
+      "ea58434bf5e663196560": "2026-12-29T14:46:35+03:00",
+      "299b7e0b0360b8edf903": "2026-12-29T13:48:40+03:00",
+      "f8509a332484e94bfdae": "2026-12-29T10:46:16+03:00",
+      "ddf150fc56809bc4d231": "2026-12-29T14:33:59+03:00",
+      "aff3b87fc7d6f0efbe8a": "2026-12-29T14:14:50+03:00",
+      "35305593cf3ebb65c151": "2026-12-29T14:30:38+03:00",
+      "f40cf098e34560ea9955": "2026-12-29T14:31:56+03:00",
+      "daef5baf12e4aceb892f": "2026-12-29T14:24:21+03:00",
+      "c74fa12b4108aa335ce5": "2026-12-29T11:07:03+03:00",
+      "7206287e42e10c6fdeaf": "2026-12-29T14:22:17+03:00",
+      "421d17c13cef0b9c92a6": "2026-12-29T14:28:50+03:00",
+      "f15355d5301919e90e70": "2026-12-29T14:27:11+03:00",
+      "393e23042466f78076cf": "2026-12-29T14:26:08+03:00",
+      "029d4aea5537c2d95c13": "2026-12-29T14:32:50+03:00",
+      "1c2309a28689452af0a2": "2026-12-29T10:50:00+03:00",
+      "aa9f7c1a6ba88c4653f6": "2026-12-29T14:38:03+03:00",
+      "566c6382d437ca3665fa": "2026-12-29T11:01:59+03:00",
+      "ec613cf3435bfd8dcce3": "2026-12-29T14:42:14+03:00",
+      "42aab05ff2e40356e799": "2026-12-29T10:54:24+03:00",
+      "b435d330829625b77729": "2026-12-29T10:58:43+03:00",
+      "f20d3f003ca6f78182b2": "2026-12-29T14:48:12+03:00",
+      "248e915f7d853b4df5f1": "2026-12-29T14:41:19+03:00",
+      "fc63d3363b8b89f5115f": "2026-12-29T11:04:30+03:00",
+      "1b5cd1d889e9d79d994f": "2026-12-29T14:42:44+03:00",
+      "960573651f4d79cb91c0": "2026-12-29T10:42:26+03:00",
+      "921b3f03d52e169d289b": "2026-12-29T14:35:19+03:00",
+      "0baf80937428910bee15": "2026-12-29T11:05:11+03:00",
+      "9ad01a6e3c72686da093": "2026-12-29T10:58:06+03:00",
+      "3867264c4b04cf175fcf": "2026-12-29T14:46:33+03:00",
+      "03acb9f678f7278d8332": "2026-12-29T11:29:04+03:00",
+      "e5e3e6807da76dacbeac": "2026-12-29T14:45:35+03:00",
+      "f0fdaf1937306a9e9970": "2026-12-29T14:47:30+03:00",
+      "6f0e25dc7cc795b6bfc6": "2026-12-29T14:43:55+03:00",
+      "614d2b94104b74ffecad": "2026-12-29T10:53:34+03:00",
+      "5816ae8731b1b81e20a2": "2026-12-29T14:44:44+03:00",
+      "691b294814bad87b245f": "2026-12-29T10:41:28+03:00",
+      "3dcf4ae2df0345aee00c": "2026-12-29T11:05:31+03:00",
+      "c198c2fbf77ced996777": "2026-12-29T14:18:55+03:00",
+      "70d84ee611e4bbb838c0": "2026-12-29T14:19:05+03:00",
+      "b1ce589b94b09cf7a3e2": "2026-12-29T11:30:00+03:00"
     },
     "retry": {}
   }
