@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "revision": 54,
-  "checkedAt": "2027-01-01",
-  "calendarAsOf": "2027-01-01",
+  "revision": 55,
+  "checkedAt": "2027-01-02",
+  "calendarAsOf": "2027-01-02",
   "news": [
     {
       "body": "Онлайн-встреча 26.01.2027 в 10:00 МСК. Спикер — Александра Комкова.",
@@ -15863,39 +15863,36 @@
           "date": "2027-03-01",
           "t": "R",
           "detail": "Начало регистрации участников.",
-          "src": "law-0001202611300115",
+          "src": "fullcable",
           "lawCheck": {
             "identity": "2027-03-01",
             "point": "ПП РФ № 1633, п. 2",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300115&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1633/",
+            "state": "review"
           }
         },
         {
           "date": "2027-06-01",
           "t": "M",
           "detail": "Маркировка кабельно-проводниковой продукции из утверждённого перечня.",
-          "src": "law-0001202611300115",
+          "src": "fullcable",
           "lawCheck": {
             "identity": "2027-06-01",
             "point": "ПП РФ № 1633, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300115&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1633/",
+            "state": "review"
           }
         },
         {
           "date": "2027-12-01",
           "t": "P",
           "detail": "Передача кода идентификации продукции или транспортной упаковки в УПД.",
-          "src": "law-0001202611300115",
+          "src": "fullcable",
           "lawCheck": {
             "identity": "2027-12-01",
             "point": "ПП РФ № 1633, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300115&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1633/",
+            "state": "review"
           }
         },
         {
@@ -15903,31 +15900,33 @@
           "t": "L",
           "detail": "Последний день для маркировки нереализованных остатков, произведённых или ввезённых по 31 мая 2027 года включительно, и передачи сведений в систему.",
           "scope": "Срок маркировки остатков",
-          "src": "law-0001202611300115",
+          "src": "fullcable",
           "lawCheck": {
             "identity": "2028-02-29",
             "point": "ПП РФ № 1633, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300115&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1633/",
+            "state": "review"
           }
         },
         {
           "date": "2028-03-01",
           "t": "K",
           "detail": "Обязательная передача сведений при выводе, включая продажу через кассу.",
-          "src": "law-0001202611300115",
+          "src": "fullcable",
           "lawCheck": {
             "identity": "2028-03-01",
             "point": "ПП РФ № 1633, п. 3",
-            "text": "http://actual.pravo.gov.ru/content/content.html#pnum=0001202611300115&ttl=3",
-            "state": "matched",
-            "source": "pravo"
+            "text": "https://www.alta.ru/tamdoc/26ps1633/",
+            "state": "review"
           }
         }
       ],
       "catalogName": "Кабельно-проводниковая продукция",
-      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/cables/"
+      "catalogUrl": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/cables/",
+      "lawWarnings": [
+        "ПП РФ № 1633, п. 2 · Текст постановления недоступен. Срок требует сверки.",
+        "ПП РФ № 1633, п. 3 · Текст постановления недоступен. Срок требует сверки."
+      ]
     },
     {
       "name": "Оптоволокно",
@@ -17022,7 +17021,6 @@
     "law-0001202411300041": "http://publication.pravo.gov.ru/document/0001202411300041",
     "law-0001202611300125": "http://publication.pravo.gov.ru/document/0001202611300125",
     "law-0001202611300132": "http://publication.pravo.gov.ru/document/0001202611300132",
-    "law-0001202611300115": "http://publication.pravo.gov.ru/document/0001202611300115",
     "law-0001202511190031": "http://publication.pravo.gov.ru/document/0001202511190031",
     "law-0001202608290007": "http://publication.pravo.gov.ru/document/0001202608290007",
     "law-0001202612010031": "http://publication.pravo.gov.ru/document/0001202612010031",
@@ -22535,7 +22533,7 @@
     ]
   },
   "catalogueAudit": {
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "available": true,
     "mode": "snapshot",
     "projects": 53,
@@ -22778,13 +22776,6 @@
         "source": "alta",
         "mode": "text"
       },
-      "26ps1633": {
-        "source": "pravo",
-        "mode": "text",
-        "publication": "0001202611300115",
-        "edition": 501093,
-        "editionDate": "20270301"
-      },
       "26ps1634": {
         "source": "pravo",
         "mode": "text",
@@ -22802,25 +22793,29 @@
     },
     "sourceCounts": {
       "alta": 55,
-      "pravo": 5
+      "pravo": 4
     },
     "totalGroups": 57,
-    "futureTotal": 113,
-    "futureBound": 113,
-    "futureMatched": 75,
+    "futureTotal": 110,
+    "futureBound": 110,
+    "futureMatched": 70,
     "checkedAt": "2026-12-16",
-    "attemptedAt": "2027-01-01",
-    "documentsRead": 60,
+    "attemptedAt": "2027-01-02",
+    "documentsRead": 59,
     "documentsTotal": 60,
     "rules": 225,
     "groups": 57,
-    "matched": 182,
+    "matched": 177,
     "history": {},
     "warnings": {
       "Игрушки и игры": [
         "ПП РФ № 819, п. 3, 90 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
         "ПП РФ № 819, п. 3, 7 · Изменилась редакция правил или перечень товаров. Срок требует сверки.",
         "ПП РФ № 819, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
+      ],
+      "Кабели и провода": [
+        "ПП РФ № 1633, п. 2 · Текст постановления недоступен. Срок требует сверки.",
+        "ПП РФ № 1633, п. 3 · Текст постановления недоступен. Срок требует сверки."
       ],
       "Радиоэлектроника": [
         "ПП РФ № 1954, п. 3 · Изменилась редакция правил или перечень товаров. Срок требует сверки."
@@ -22872,7 +22867,7 @@
       ]
     },
     "openActs": {},
-    "futureEditorial": 23
+    "futureEditorial": 20
   },
   "legislation": {
     "checkedAt": "2026-12-21",
@@ -22883,43 +22878,43 @@
   },
   "newsSources": {
     "oneC": {
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "available": true
     },
     "documents": {
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "available": true
     },
     "webinars": {
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "available": true,
       "mode": "snapshot"
     },
     "videos": {
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "available": true,
       "mode": "snapshot"
     },
     "federal": {
       "checkedAt": "2026-12-21",
       "available": false,
-      "attemptedAt": "2027-01-01"
+      "attemptedAt": "2027-01-02"
     },
     "operator": {
       "available": true,
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "mode": "snapshot",
-      "attemptedAt": "2027-01-01"
+      "attemptedAt": "2027-01-02"
     },
     "info": {
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "available": true,
       "mode": "snapshot"
     }
   },
   "knowledgeNews": {
-    "checkedAt": "2027-01-01",
-    "attemptedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
+    "attemptedAt": "2027-01-02",
     "available": false,
     "seen": {
       "650d5b45aad45ee90a6b": "2026-12-29T12:56:10+03:00",
